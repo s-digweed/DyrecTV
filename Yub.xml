@@ -511,6 +511,7 @@
     <title lang="en">Fraggle Rock</title>
     <sub-title lang="en">Wembley and the Gorgs</sub-title>
     <desc lang="en">Wembley agrees with everyone, including the Gorgs, who decide he makes a great loyal subject.</desc>
+    <episode-num system="onscreen">S01 E02</episode-num>
     <episode-num system="xmltv_ns">0.1.</episode-num>
     <rating>
       <value>TV-G</value>
@@ -526,6 +527,7 @@
     <title lang="en">Inspector Gadget</title>
     <sub-title lang="en">Down on the Farm</sub-title>
     <desc lang="en">M.A.D. tries to do Gadget in by locking him in a missile hidden in a farm's grain silo.</desc>
+    <episode-num system="onscreen">S01 E02</episode-num>
     <episode-num system="xmltv_ns">0.1.</episode-num>
     <rating>
       <value>TV-G</value>
@@ -543,6 +545,7 @@
     <title lang="en">My Little Pony: Friendship Is Magic</title>
     <sub-title lang="en">Swarm of the Century</sub-title>
     <desc lang="en">Everypony is making sure things are perfect for an upcoming visit by Princess Celestia to Ponyville, especially Twilight Sparkle, but trouble arises when a swarm of parasprites, adorable insects with ravenous appetites, invades the town.</desc>
+    <episode-num system="onscreen">S01 E10</episode-num>
     <episode-num system="xmltv_ns">0.9.</episode-num>
     <rating>
       <value>TV-Y</value>
@@ -557,9 +560,8 @@
   <programme start="20261128210000 +0000" stop="20261128213000 +0000" channel="YubNetwork">
     <title lang="en">Atomic Betty</title>
     <sub-title lang="en">Atomic Roger / Toxic Talent</sub-title>
-    <desc lang="en">After Betty gets an embarrassing haircut from her mom, she gets called on a mission to stop Maximus from stealing the galaxy's gold resources to build a golden statue of himself. Although a new Galactic Guardian, Atomic Roger, keeps arriving and saving the day before she can and stealing all the glory. Will Betty lose the title of the Galaxy's greatest Galactic Guardian to Atomic Roger?
-
-Maximus is using sound waves to torture the residents of Coolosia - could this have anything to do with the horrible sound at Betty's school Talent Show?</desc>
+    <desc lang="en">After Betty gets an embarrassing haircut from her mom, she gets called on a mission to stop Maximus from stealing the galaxy's gold resources to build a golden statue of himself. Although a new Galactic Guardian, Atomic Roger, keeps arriving and saving the day before she can and stealing all the glory. Will Betty lose the title of the Galaxy's greatest Galactic Guardian to Atomic Roger? / Maximus is using sound waves to torture the residents of Coolosia - could this have anything to do with the horrible sound at Betty's school Talent Show?</desc>
+    <episode-num system="onscreen">S01 E01</episode-num>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <rating>
       <value>TV-Y7</value>
@@ -576,6 +578,7 @@ Maximus is using sound waves to torture the residents of Coolosia - could this h
     <title lang="en">The Looney Tunes Show</title>
     <sub-title lang="en">Fish and Visitors</sub-title>
     <desc lang="en">Bugs and Daffy quickly discover that Yosemite Sam is a less-than-perfect houseguest when they are forced to take him in during a rainstorm. But how to get him to leave?</desc>
+    <episode-num system="onscreen">S01 E04</episode-num>
     <episode-num system="xmltv_ns">0.3.</episode-num>
     <rating>
       <value>TV-Y7</value>
@@ -591,6 +594,7 @@ Maximus is using sound waves to torture the residents of Coolosia - could this h
     <title lang="en">Dan Vs.</title>
     <sub-title lang="en">The Neighbors</sub-title>
     <desc lang="en">Dan fears his new neighbors are cannibals plotting to eat him, so he tries to run them out of town.</desc>
+    <episode-num system="onscreen">S02 E03</episode-num>
     <episode-num system="xmltv_ns">1.2.</episode-num>
     <rating>
       <value>TV-PG</value>
@@ -605,6 +609,7 @@ Maximus is using sound waves to torture the residents of Coolosia - could this h
     <title lang="en">The Transformers</title>
     <sub-title lang="en">Roll for It</sub-title>
     <desc lang="en">Starscream is now in charge of the Decepticons, but all he does is lead them to defeat in battle against the Autobots. But things are about to get much worse when Megatron returns, setting his sights on a new and powerful anti-matter formula.</desc>
+    <episode-num system="onscreen">S01 E05</episode-num>
     <episode-num system="xmltv_ns">0.4.</episode-num>
     <rating>
       <value>TV-PG</value>
@@ -620,6 +625,7 @@ Maximus is using sound waves to torture the residents of Coolosia - could this h
     <title lang="en">Superman: The Animated Series</title>
     <sub-title lang="en">Fun and Games</sub-title>
     <desc lang="en">Superman rescues Metropolis thug Bruno Mannheim - and Lois - from the vengeful Toyman.</desc>
+    <episode-num system="onscreen">S01 E04</episode-num>
     <episode-num system="xmltv_ns">0.3.</episode-num>
     <rating>
       <value>TV-PG</value>
@@ -635,6 +641,7 @@ Maximus is using sound waves to torture the residents of Coolosia - could this h
     <title lang="en">Batman Beyond</title>
     <sub-title lang="en">Rebirth: Part 2</sub-title>
     <desc lang="en">Terry steals the Batsuit to pursue his father's killer, a professional bodyguard named Mr. Fixx (George Takei), whose employer, Derek Powers (Sherman Howard), the current CEO of Wayne-Powers, is secretly using the company's resources to develop a biological weapon. Bruce Wayne, discovering the theft, deactivates the suit, but when seeing the now-helpless Terry being punched out reactivates it so he can continue pursuing Fixx, and in the end Wayne appears at Terry's house to hire him as a "special assistant."</desc>
+    <episode-num system="onscreen">S01 E02</episode-num>
     <episode-num system="xmltv_ns">0.1.</episode-num>
     <rating>
       <value>TV-PG</value>
@@ -661,6 +668,7 @@ Maximus is using sound waves to torture the residents of Coolosia - could this h
     <title lang="en">Family Matters</title>
     <sub-title lang="en">Two-Income Family</sub-title>
     <desc lang="en">Hariette loses her job to automation, forcing the family into austerity measures while Carl stews over the family debts.</desc>
+    <episode-num system="onscreen">S01 E02</episode-num>
     <episode-num system="xmltv_ns">0.1.</episode-num>
     <rating>
       <value>TV-G</value>
