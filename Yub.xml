@@ -503,11 +503,174 @@
     <title lang="en">We're currently OFFLINE right now.</title>
     <desc lang="en">Yub Network is the place where pretty much everything comes together, from animated favorites to family game shows, alongside a few other classics! There's always something for everyone in the family.</desc>
   </programme>
-  <programme start="20261128120000 +0000" stop="20261129000000 +0000" channel="YubNetwork">
+  <programme start="20261128120000 +0000" stop="20261128193000 +0000" channel="YubNetwork">
     <title lang="en">We're currently OFFLINE right now.</title>
     <desc lang="en">Yub Network is the place where pretty much everything comes together, from animated favorites to family game shows, alongside a few other classics! There's always something for everyone in the family.</desc>
   </programme>
-  <programme start="20261129000000 +0000" stop="20261129120000 +0000" channel="YubNetwork">
+  <programme start="20261128193000 +0000" stop="20261128200000 +0000" channel="YubNetwork">
+    <title lang="en">Fraggle Rock</title>
+    <sub-title lang="en">Wembley and the Gorgs</sub-title>
+    <desc lang="en">Wembley agrees with everyone, including the Gorgs, who decide he makes a great loyal subject.</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <category lang="en">Series</category>
+    <category lang="en">Kids</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Family</category>
+    <category lang="en">Sci-Fi &amp; Fantasy</category>
+    <icon src="https://image.tmdb.org/t/p/original/rn5Oq9UthLil0HWfSM1lKX7gpFW.jpg" />
+  </programme>
+  <programme start="20261128200000 +0000" stop="20261128203000 +0000" channel="YubNetwork">
+    <title lang="en">Inspector Gadget</title>
+    <sub-title lang="en">Down on the Farm</sub-title>
+    <desc lang="en">M.A.D. tries to do Gadget in by locking him in a missile hidden in a farm's grain silo.</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Kids</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Family</category>
+    <category lang="en">Action &amp; Adventure</category>
+    <category lang="en">Sci-Fi &amp; Fantasy</category>
+    <icon src="https://image.tmdb.org/t/p/original/1Wcx99T1zbJzJXCqevOL4MNPdKz.jpg" />
+  </programme>
+  <programme start="20261128203000 +0000" stop="20261128210000 +0000" channel="YubNetwork">
+    <title lang="en">My Little Pony: Friendship Is Magic</title>
+    <sub-title lang="en">Swarm of the Century</sub-title>
+    <desc lang="en">Everypony is making sure things are perfect for an upcoming visit by Princess Celestia to Ponyville, especially Twilight Sparkle, but trouble arises when a swarm of parasprites, adorable insects with ravenous appetites, invades the town.</desc>
+    <episode-num system="xmltv_ns">0.9.</episode-num>
+    <rating>
+      <value>TV-Y</value>
+    </rating>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Sci-Fi &amp; Fantasy</category>
+    <category lang="en">Kids</category>
+    <icon src="https://image.tmdb.org/t/p/original/uvCchgn7uUUE2MJfhzg39M4RaZW.jpg" />
+  </programme>
+  <programme start="20261128210000 +0000" stop="20261128213000 +0000" channel="YubNetwork">
+    <title lang="en">Atomic Betty</title>
+    <sub-title lang="en">Atomic Roger / Toxic Talent</sub-title>
+    <desc lang="en">After Betty gets an embarrassing haircut from her mom, she gets called on a mission to stop Maximus from stealing the galaxy's gold resources to build a golden statue of himself. Although a new Galactic Guardian, Atomic Roger, keeps arriving and saving the day before she can and stealing all the glory. Will Betty lose the title of the Galaxy's greatest Galactic Guardian to Atomic Roger?
+
+Maximus is using sound waves to torture the residents of Coolosia - could this have anything to do with the horrible sound at Betty's school Talent Show?</desc>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <rating>
+      <value>TV-Y7</value>
+    </rating>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Action &amp; Adventure</category>
+    <category lang="en">Sci-Fi &amp; Fantasy</category>
+    <category lang="en">Kids</category>
+    <icon src="https://image.tmdb.org/t/p/original/gIuSbqPn0WRZauuYS1ij6kObZCk.jpg" />
+    <new />
+  </programme>
+  <programme start="20261128213000 +0000" stop="20261128220000 +0000" channel="YubNetwork">
+    <title lang="en">The Looney Tunes Show</title>
+    <sub-title lang="en">Fish and Visitors</sub-title>
+    <desc lang="en">Bugs and Daffy quickly discover that Yosemite Sam is a less-than-perfect houseguest when they are forced to take him in during a rainstorm. But how to get him to leave?</desc>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <rating>
+      <value>TV-Y7</value>
+    </rating>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Family</category>
+    <category lang="en">Kids</category>
+    <icon src="https://image.tmdb.org/t/p/original/bZWdejWhkgJmXjdQ70DjiJS7v7O.jpg" />
+  </programme>
+  <programme start="20261128220000 +0000" stop="20261128223000 +0000" channel="YubNetwork">
+    <title lang="en">Dan Vs.</title>
+    <sub-title lang="en">The Neighbors</sub-title>
+    <desc lang="en">Dan fears his new neighbors are cannibals plotting to eat him, so he tries to run them out of town.</desc>
+    <episode-num system="xmltv_ns">1.2.</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Family</category>
+    <icon src="https://image.tmdb.org/t/p/original/wdoklBmmKaP8LtlBWvtDeihlLlD.jpg" />
+  </programme>
+  <programme start="20261128223000 +0000" stop="20261128230000 +0000" channel="YubNetwork">
+    <title lang="en">The Transformers</title>
+    <sub-title lang="en">Roll for It</sub-title>
+    <desc lang="en">Starscream is now in charge of the Decepticons, but all he does is lead them to defeat in battle against the Autobots. But things are about to get much worse when Megatron returns, setting his sights on a new and powerful anti-matter formula.</desc>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Kids</category>
+    <category lang="en">Action &amp; Adventure</category>
+    <category lang="en">Sci-Fi &amp; Fantasy</category>
+    <icon src="https://image.tmdb.org/t/p/original/evcHcl8Q3hCRqEIiUHevrHj3B5p.jpg" />
+  </programme>
+  <programme start="20261128230000 +0000" stop="20261128233000 +0000" channel="YubNetwork">
+    <title lang="en">Superman: The Animated Series</title>
+    <sub-title lang="en">Fun and Games</sub-title>
+    <desc lang="en">Superman rescues Metropolis thug Bruno Mannheim - and Lois - from the vengeful Toyman.</desc>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Kids</category>
+    <category lang="en">Action &amp; Adventure</category>
+    <category lang="en">Sci-Fi &amp; Fantasy</category>
+    <icon src="https://image.tmdb.org/t/p/original/p7FauEh0yeZtIPWnD3pBvG6j8sd.jpg" />
+  </programme>
+  <programme start="20261128233000 +0000" stop="20261129000000 +0000" channel="YubNetwork">
+    <title lang="en">Batman Beyond</title>
+    <sub-title lang="en">Rebirth: Part 2</sub-title>
+    <desc lang="en">Terry steals the Batsuit to pursue his father's killer, a professional bodyguard named Mr. Fixx (George Takei), whose employer, Derek Powers (Sherman Howard), the current CEO of Wayne-Powers, is secretly using the company's resources to develop a biological weapon. Bruce Wayne, discovering the theft, deactivates the suit, but when seeing the now-helpless Terry being punched out reactivates it so he can continue pursuing Fixx, and in the end Wayne appears at Terry's house to hire him as a "special assistant."</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Action &amp; Adventure</category>
+    <category lang="en">Sci-Fi &amp; Fantasy</category>
+    <icon src="https://image.tmdb.org/t/p/original/qAcF9tpWip7BGNad0NtUdt2ZWAz.jpg" />
+  </programme>
+  <programme start="20261129000000 +0000" stop="20261129020000 +0000" channel="YubNetwork">
+    <title lang="en">Coyote vs. Acme (2026)</title>
+    <desc lang="en">After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.</desc>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Family</category>
+    <icon src="https://image.tmdb.org/t/p/original/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg" />
+  </programme>
+  <programme start="20261129020000 +0000" stop="20261129023000 +0000" channel="YubNetwork">
+    <title lang="en">Family Matters</title>
+    <sub-title lang="en">Two-Income Family</sub-title>
+    <desc lang="en">Hariette loses her job to automation, forcing the family into austerity measures while Carl stews over the family debts.</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Family</category>
+    <icon src="https://image.tmdb.org/t/p/original/tT7C8BLZSNQJnjNCz9ZLohIHJAz.jpg" />
+  </programme>
+  <programme start="20261129023000 +0000" stop="20261129120000 +0000" channel="YubNetwork">
     <title lang="en">We're currently OFFLINE right now.</title>
     <desc lang="en">Yub Network is the place where pretty much everything comes together, from animated favorites to family game shows, alongside a few other classics! There's always something for everyone in the family.</desc>
   </programme>
