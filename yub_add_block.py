@@ -9,8 +9,8 @@ Usage:  python3 yub_add_block.py Yub.xml Yub_Network_11-28-2026.xml
   (sub-title, desc, episode-num, rating, category, icon, new) kept as-is.
 - A programme from the upload replaces anything already in Yub.xml at that time.
 - House format on the upload's programmes: an on-screen "S01 E02" goes next to each
-  xmltv_ns number, and a description split into segments by a blank line is joined
-  with " / " on one line.
+  xmltv_ns number, and in a two-segment slot (sub-title "A / B") a description split
+  by a blank line is joined with " / " on one line.
 - Rebuilds the OFFLINE filler on the usual 12-hour grid (00:00 / 12:00 UTC),
   same title and description as before, over the file's existing span.
 - Fixes the source's broken "-0230" offset: Yub airs on US Eastern time,
@@ -89,8 +89,9 @@ def main(cur_path, src_path):
                 on = ET.Element("episode-num", {"system": "onscreen"})
                 on.text = f"S{int(m.group(1)) + 1:02d} E{int(m.group(2)) + 1:02d}"
                 q.insert(list(q).index(ns), on)
-        d = q.find("desc")                       # house style: segments joined with " / ", no blank line
-        if d is not None and d.text and re.search(r"\n\s*\n", d.text):
+        d = q.find("desc")                       # house style: two-segment slots join descs with " / "
+        if (st is not None and " / " in (st.text or "")
+                and d is not None and d.text and re.search(r"\n\s*\n", d.text)):
             d.text = re.sub(r"\s*\n\s*\n\s*", " / ", d.text.strip())
         new.append((a, b, q))
     if not new:
@@ -136,7 +137,7 @@ def main(cur_path, src_path):
 
     ET.indent(tv, space="  ")
     out = ET.tostring(tv, encoding="unicode")
-    if "�" in out:
+    if "\ufffd" in out:
         sys.exit("ABORT: garbled characters (U+FFFD) in the result. Nothing written.")
     with open(cur_path, "w", encoding="utf-8") as f:
         f.write("<?xml version='1.0' encoding='utf-8'?>\n" + out + "\n")
