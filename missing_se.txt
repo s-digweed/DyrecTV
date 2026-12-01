@@ -1,18 +1,18 @@
 # ============================================================
-# RUN STATUS  (2026-11-30 12:56 UTC)
+# RUN STATUS  (2026-12-01 20:25 UTC)
 #   SIMKL resolver   : ON — 0 extra S/E this run
 #   OMDb descriptions: ON
-#   descriptions     : 918 episode-specific, 14 fixed show-blurb, 89 generic, 4 none (see generic_desc.txt)
+#   descriptions     : 1045 episode-specific, 14 fixed show-blurb, 74 generic, 4 none (see generic_desc.txt)
 #   TAM index        : loaded
-#   S/E by name      : 571  (manual pins: 0)
+#   S/E by name      : 629  (manual pins: 2)
 #   S/E by absolute  : 13
-#   S/E + desc / TAM : 33  (name+S/E+synopsis taken straight from TAM)
-#   master map       : 16  (S/E from your hand-verified sheet)
-#   episode guide    : 165  (authoritative IMDb/TMDB/wiki guide, keyed by absolute #)
-#   abs-resolve Snick: 124  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
-#   repeat-fill      : 0  (re-airings backfilled from a named sibling by episodeNumber)
-#   names from TAM   : 190
-#   S/E withheld     : 59  (listed below)
+#   S/E + desc / TAM : 35  (name+S/E+synopsis taken straight from TAM)
+#   master map       : 22  (S/E from your hand-verified sheet)
+#   episode guide    : 199  (authoritative IMDb/TMDB/wiki guide, keyed by absolute #)
+#   abs-resolve Snick: 126  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
+#   repeat-fill      : 2  (re-airings backfilled from a named sibling by episodeNumber)
+#   names from TAM   : 236
+#   S/E withheld     : 55  (listed below)
 # ============================================================
 # NEEDS S/E: we have the correct episode NAME (from the feed or
 # TAM) + description, but couldn't confidently resolve a season/
@@ -24,14 +24,16 @@
 # ============================================================
     ("Cartoon Planet", "A Life in a Day"): (, ),   # epNum=16
     ("Cromartie High School", "Stone Cold Crazy"): (, ),   # epNum=23
+    ("Cyborg 009", "Black Ghost"): (, ),   # epNum=38
     ("Cyborg 009", "Pharaoh Virus"): (, ),   # epNum=34
+    ("Dexter's Laboratory", "Pain In The Mouth"): (, ),   # epNum=137
     ("Dragon Ball Z", "The Terror of Mr. Buu"): (, ),   # epNum=220
     ("Girls Und Panzer", "It's a Desperate Situation!"): (, ),   # epNum=9
     ("Girls Und Panzer", "It's a Fierce Battle!"): (, ),   # epNum=11
     ("Girls Und Panzer", "She's a Classmate!"): (, ),   # epNum=10
     ("Girls Und Panzer", "This Fight Won't Be Dismissed! (Finale)"): (, ),   # epNum=12
-    ("Initial D: First Stage", "A New Eight-Six Is Born"): (, ),   # epNum=37
-    ("Initial D: First Stage", "That Car, Gone Berserk"): (, ),   # epNum=36
+    ("Initial D: First Stage", "The Eight-Six Turbo Declares War"): (, ),   # epNum=38
+    ("Lupin the Third: Part II", "Emmanuelle in Bangkok"): (, ),   # epNum=52
     ("Lupin the Third: Part II", "Snake Charmer"): (, ),   # epNum=49
     ("Lupin the Third: Part II", "The Second Time Around - Part One"): (, ),   # epNum=50
     ("Lupin the Third: Part II", "The Second Time Around - Part Two"): (, ),   # epNum=51
@@ -39,10 +41,8 @@
     ("Sailor Moon", "An Uncharmed Life"): (, ),   # epNum=7
     ("Sailor Moon", "Cruise Blues"): (, ),   # epNum=9
     ("Sailor Moon", "Fight to the Finish"): (, ),   # epNum=10
-    ("Sailor Moon", "Moon Animate Make-Up "Fractious Frames""): (, ),   # epNum=160
+    ("Sailor Moon", "Match Point for Sailor Moon"): (, ),   # epNum=11
     ("Sailor Moon", "Nightmare in Dreamland"): (, ),   # epNum=8
-    ("Sailor Moon", "Time Bomb"): (, ),   # epNum=6
     ("ThunderCats", "Feliner - Part 2"): (, ),   # epNum=30
     ("Voltron", "Bad Birthday Party"): (, ),   # epNum=12
-    ("Voltron", "Secret of the White Lion"): (, ),   # epNum=10
     ("Voltron", "Surrender"): (, ),   # epNum=11
