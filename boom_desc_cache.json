@@ -2024,6 +2024,11 @@
   "show": "Yogi's First Christmas (1980)",
   "t": 1794931730.0820901
  },
+ "movie|Yogi’s First Christmas": {
+  "desc": "Yogi, Boo Boo and Cindy are awakened from hibernation and join their friends' Christmas activities while interfering with two villains' efforts to ruin the holiday.",
+  "show": "Yogi’s First Christmas (1980)",
+  "t": 1796159826.8731508
+ },
  "series|2 Stupid Dogs": {
   "desc": "A not-too-bright canine duo get into all sorts of mischief and trouble.",
   "show": "2 Stupid Dogs",
@@ -2038,6 +2043,11 @@
   "desc": "",
   "show": "A Chipmunk Celebration",
   "t": 1795880649.3430796
+ },
+ "series|A Flintstone Family Christmas": {
+  "desc": "",
+  "show": "A Flintstone Family Christmas",
+  "t": 1796159827.8779826
  },
  "series|Alvin and the Chipmunks": {
   "desc": "Three chipmunk brothers, Alvin, Simon, and Theodore are adopted by human, Dave.",
@@ -2083,6 +2093,11 @@
   "desc": "Following success as a late night talk show host, Space Ghost recruits Brak (now somewhat brain-damaged) to his cast for his very own variety show. Zorak (from Coast to Coast) serves as the third host.",
   "show": "Cartoon Planet",
   "t": 1793623421.6939924
+ },
+ "series|Casper's First Christmas": {
+  "desc": "",
+  "show": "Casper's First Christmas",
+  "t": 1796159826.7887175
  },
  "series|Centurions": {
   "desc": "The adventures of a unit of elite soldiers who wear special frames that accept various weapons and transportation equipment teleported from a space station.",
