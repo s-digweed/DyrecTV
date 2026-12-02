@@ -150,6 +150,10 @@ FIXED_DESC = {
     "Augie Doggie and Doggie Daddy": "The domestic adventures of Doggie Daddy, a single-parent dog raising his "
                    "son, Augie Doggie. Augie sometimes gets his dear old dad in trouble, but the love between "
                    "father and son usually wins out.",
+    # Top Cat (Jpuffle5, CN Classic, Boomerang Reborn) - Taqi's write-up
+    "Top Cat": "Top Cat, known as T.C. to his friends, is the fast-talking, streetwise leader of an alley cat "
+               "gang in New York City's Hoagy's Alley. Constantly chasing get-rich-quick schemes, he clashes "
+               "with local beat cop Officer Charlie Dibble while relying on his loyal crew.",
     "Snooper and Blabber": "Snooper and Blabber are a cat-and-mouse detective duo. Super Snooper, the cat, is "
                    "more or less in charge whenever they take on a case, while Blabber Mouse follows whatever "
                    "orders Snooper gives him.",
