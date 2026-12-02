@@ -1799,6 +1799,11 @@
   "desc": "A strange environmental phenomenon 22 years ago in the Kanazawa prefecture caused the land to split and protrude upwards reaching unprecedented heights, creating the secluded area known as The Lost Ground. Kazuma is a young mercen...",
   "t": 1793642113.1316953
  },
+ "movie|A Flintstone Christmas": {
+  "desc": "When Santa has an accident at Fred's house on Christmas Eve, Fred and Barney must continue his run for him.",
+  "show": "A Flintstone Christmas (1977)",
+  "t": 1796218169.6610763
+ },
  "movie|A Flintstones Christmas Carol": {
   "desc": "Fred is cast as Ebenezer Scrooge in a stage adaptation of the story, but is acting a bit stingy in real-life.",
   "show": "A Flintstones Christmas Carol (1994)",
@@ -2029,6 +2034,11 @@
   "show": "Yogi’s First Christmas (1980)",
   "t": 1796159826.8731508
  },
+ "series|12 Tiny Christmas Tales": {
+  "desc": "",
+  "show": "12 Tiny Christmas Tales",
+  "t": 1796218170.6953356
+ },
  "series|2 Stupid Dogs": {
   "desc": "A not-too-bright canine duo get into all sorts of mischief and trouble.",
   "show": "2 Stupid Dogs",
@@ -2043,6 +2053,11 @@
   "desc": "",
   "show": "A Chipmunk Celebration",
   "t": 1795880649.3430796
+ },
+ "series|A Christmas Story": {
+  "desc": "A strand of annual British short television adaptations of classic ghost stories, referencing the oral tradition of telling supernatural tales at Christmas.",
+  "show": "A Christmas Story",
+  "t": 1796218170.9319835
  },
  "series|A Flintstone Family Christmas": {
   "desc": "",
@@ -2084,6 +2099,11 @@
   "show": "Bugs Bunny's Thanksgiving Diet",
   "t": 1795880648.5740793
  },
+ "series|Cabbage Patch Kids' First Christmas": {
+  "desc": "",
+  "show": "Cabbage Patch Kids' First Christmas",
+  "t": 1796218171.6183453
+ },
  "series|Captain Caveman and the Teen Angels": {
   "desc": "The adventures of a superhero caveman and a trio of female amateur detectives.",
   "show": "Captain Caveman and the Teen Angels",
@@ -2103,6 +2123,11 @@
   "desc": "The adventures of a unit of elite soldiers who wear special frames that accept various weapons and transportation equipment teleported from a space station.",
   "show": "Centurions",
   "t": 1793577630.8596997
+ },
+ "series|Christmas Comes to Pac-Land": {
+  "desc": "",
+  "show": "Christmas Comes to Pac-Land",
+  "t": 1796218172.2876368
  },
  "series|Clarence": {
   "desc": "Life is just one big adventure for Clarence and his two best friends, Jeff &amp; Sumo.",
@@ -2578,6 +2603,11 @@
   "desc": "A variety show, with the main feature being the serialized adventures of the two title characters, the anthropomorphic moose Bullwinkle and flying squirrel Rocky. The main adversaries in most of their adventures are the Russian-like spies Boris Badenov and Natasha Fatale. Supporting segments include Dudley Do-Right, Peabody's Improbable History, and Fractured Fairy Tales, among others.",
   "show": "The Rocky and Bullwinkle Show",
   "t": 1793577627.9369097
+ },
+ "series|The Smurfs Christmas Special": {
+  "desc": "",
+  "show": "The Smurfs Christmas Special",
+  "t": 1796218172.999749
  },
  "series|The Snorks": {
   "desc": "",
