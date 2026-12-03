@@ -2004,6 +2004,11 @@
   "show": "The Prince of Egypt (1998)",
   "t": 1794838796.5403721
  },
+ "movie|Tom & Jerry: A Nutcracker Tale": {
+  "desc": "",
+  "show": "Tom & Jerry: A Nutcracker Tale",
+  "t": 1796307079.816293
+ },
  "movie|Top Cat and the Beverly Hills Cats": {
   "desc": "Top Cat and the gang help a teenager claim her inheritance.",
   "show": "Top Cat and the Beverly Hills Cats (1988)",
@@ -2033,6 +2038,11 @@
   "desc": "Yogi, Boo Boo and Cindy are awakened from hibernation and join their friends' Christmas activities while interfering with two villains' efforts to ruin the holiday.",
   "show": "Yogi’s First Christmas (1980)",
   "t": 1796159826.8731508
+ },
+ "series|'Tis the Season to Be Smurfy": {
+  "desc": "",
+  "show": "'Tis the Season to Be Smurfy",
+  "t": 1796307082.4094167
  },
  "series|12 Tiny Christmas Tales": {
   "desc": "",
@@ -2064,6 +2074,21 @@
   "show": "A Flintstone Family Christmas",
   "t": 1796159827.8779826
  },
+ "series|A Garfield Christmas": {
+  "desc": "",
+  "show": "A Garfield Christmas",
+  "t": 1796307084.2243147
+ },
+ "series|A Johnny Bravo Christmas": {
+  "desc": "",
+  "show": "A Johnny Bravo Christmas",
+  "t": 1796307083.0162387
+ },
+ "series|A Scooby-Doo Christmas": {
+  "desc": "",
+  "show": "A Scooby-Doo Christmas",
+  "t": 1796307081.8833272
+ },
  "series|Alvin and the Chipmunks": {
   "desc": "Three chipmunk brothers, Alvin, Simon, and Theodore are adopted by human, Dave.",
   "show": "Alvin and the Chipmunks",
@@ -2088,6 +2113,11 @@
   "desc": "The continuing adventures of Ben Tennyson (Yuri Lowenthal) and his new partner, Rook Blonko (Bumper Robinson).",
   "show": "Ben 10: Omniverse",
   "t": 1795101778.5230787
+ },
+ "series|Birdman and the Galaxy Trio": {
+  "desc": "Granted the power and wings of an eagle by high priests, Birdman defends the rights of mankind across the universe accompanied by his constant companion, an eagle named Avenger.",
+  "show": "Birdman and the Galaxy Trio",
+  "t": 1796307084.3642368
  },
  "series|Boruto: Naruto Next Generations": {
   "desc": "Son of Naruto Uzumaki, Boruto, follows his father's footsteps along with his friends to become great ninja. Throughout all their adventures, Boruto is determined to make his mark in the ninja world and live outside of his father's...",
@@ -2384,6 +2414,11 @@
   "show": "Scooby-Doo and Scrappy-Doo",
   "t": 1795101778.1359005
  },
+ "series|Scooby-Doo! Haunted Holidays": {
+  "desc": "",
+  "show": "Scooby-Doo! Haunted Holidays",
+  "t": 1796307081.126616
+ },
  "series|Sealab 2020": {
   "desc": "Cartoon adventure series that focused on a group of Oceanauts in their experimental complex on the ocean floor.",
   "show": "Sealab 2020",
@@ -2624,6 +2659,11 @@
   "show": "The Thanksgiving That Almost Wasn't",
   "t": 1795617280.5491276
  },
+ "series|The Town Santa Forgot": {
+  "desc": "",
+  "show": "The Town Santa Forgot",
+  "t": 1796307083.581238
+ },
  "series|Thundarr the Barbarian": {
   "desc": "Thundarr the Barbarian and his companions Ookla the Mok and Princess Ariel wander a devastated future Earth and fight evil wherever they find it.",
   "show": "Thundarr the Barbarian",
@@ -2633,6 +2673,11 @@
   "desc": "Follows a group of feline humanoids called the Thundercats, who have fled their destroyed home planet, Thundera, to seek refuge on the distant planet Third Earth (our earth in the far future) as they make new friends and enemies.",
   "show": "Thundercats",
   "t": 1794067315.0050366
+ },
+ "series|Tom & Jerry: Santa's Little Helpers": {
+  "desc": "",
+  "show": "Tom & Jerry: Santa's Little Helpers",
+  "t": 1796307080.514461
  },
  "series|Tom and Jerry": {
   "desc": "A weekly Saturday (later Sunday) Morning repackaged compilation with new wraparounds featuring two Tom and Jerry cartoons sandwiching other MGM animated theatrical shorts.",
