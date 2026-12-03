@@ -1,7 +1,7 @@
 # ============================================================
-# DESCRIPTION REPORT  (2026-12-01 20:25 UTC)
-#   episode-specific: 1045
-#   fixed show-blurb: 14  (hand-supplied, intentional)
+# DESCRIPTION REPORT  (2026-12-03 01:36 UTC)
+#   episode-specific: 943
+#   fixed show-blurb: 22  (hand-supplied, intentional)
 #   generic (blurb) : 74
 #   none            : 4
 # These programmes do NOT have an episode-specific description.
@@ -10,35 +10,34 @@
 # DESC_OVERRIDE (titles / sub-titles / S-E stay untouched):
 #   ("<show>", "<episode>"): "the real episode description",
 # ============================================================
+    ("5 Centimeters Per Second (2025)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("A Scooby Doo Christmas", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
+    ("Big O", "R.D."): "",   # epNum=13  no S/E resolved -> show-level blurb
     ("Birdman and the Galaxy Trio", "Murro, the Maurauder"): "",   # epNum=37  pinned cartoon: no synopsis supplied for this segment
     ("Broly - Second Coming", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
-    ("Cartoon Planet", "A Life in a Day"): "",   # epNum=16  no S/E resolved -> show-level blurb
-    ("Cromartie High School", "Stone Cold Crazy"): "",   # epNum=23  no S/E resolved -> show-level blurb
     ("Cyborg 009", "Black Ghost"): "",   # epNum=38  no S/E resolved -> show-level blurb
-    ("Cyborg 009", "Pharaoh Virus"): "",   # epNum=34  no S/E resolved -> show-level blurb
     ("Cyborg 009 Christmas Eve Mirage", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("Dexter's Laboratory", "Pain In The Mouth"): "",   # epNum=137  no S/E resolved -> show-level blurb
     ("Dragon Ball Z", "The Terror of Mr. Buu"): "",   # epNum=220  no S/E resolved -> show-level blurb
-    ("Family Double Dare", "Episode 22"): "",   # epNum=74  S/E set but no DB/OMDb/TAM episode overview
+    ("Fantastic Four", "The Terrible Tribunal"): "",   # epNum=17  no S/E resolved -> show-level blurb
+    ("Fighting Spirit", "Traces of Intense Battles (Recap)"): "",   # epNum=31  no S/E resolved -> show-level blurb
+    ("GaoGaiGar", "Gate of Izolude"): "",   # epNum=11  S/E set but no DB/OMDb/TAM episode overview
     ("GaoGaiGar", "The Lightless World"): "",   # epNum=10  S/E set but no DB/OMDb/TAM episode overview
-    ("Girls Und Panzer", "It's a Desperate Situation!"): "",   # epNum=9  no S/E resolved -> show-level blurb
+    ("Ghost in the Shell", "SA: Assassination Duet - LOST HERITAGE"): "",   # epNum=18  no S/E resolved -> show-level blurb
+    ("Ghost in the Shell", "SA: Chinks in the Armor of the Heart - Ag2O"): "",   # epNum=16  no S/E resolved -> show-level blurb
+    ("Ghost in the Shell", "SA: The True Reason For The Unfinished Love Affair - ANGELS' SHARE"): "",   # epNum=17  no S/E resolved -> show-level blurb
+    ("Ghost in the Shell", "SA: Time of the Machines - MACHINES DESIRANTES"): "",   # epNum=15  no S/E resolved -> show-level blurb
     ("Girls Und Panzer", "It's a Fierce Battle!"): "",   # epNum=11  no S/E resolved -> show-level blurb
-    ("Girls Und Panzer", "She's a Classmate!"): "",   # epNum=10  no S/E resolved -> show-level blurb
     ("Girls Und Panzer", "This Fight Won't Be Dismissed! (Finale)"): "",   # epNum=12  no S/E resolved -> show-level blurb
-    ("He-Man and She-Ra A Christmas Special", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
+    ("Initial D: First Stage", "Eight-Six Versus Eight-Six! Spiritual Battle!"): "",   # epNum=40  no S/E resolved -> show-level blurb
     ("Initial D: First Stage", "The Eight-Six Turbo Declares War"): "",   # epNum=38  no S/E resolved -> show-level blurb
+    ("Interstella 5555: The 5tory of the 5ecret 5tar 5ystem (2003)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
+    ("Iron Man", "The Cliffs of Doom!, The False Captain America, The Unmasking"): "",   # epNum=10  no S/E resolved -> show-level blurb
+    ("Jumanji (1995)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Lupin the Third: Part II", "Emmanuelle in Bangkok"): "",   # epNum=52  no S/E resolved -> show-level blurb
-    ("Lupin the Third: Part II", "Snake Charmer"): "",   # epNum=49  no S/E resolved -> show-level blurb
     ("Lupin the Third: Part II", "The Second Time Around - Part One"): "",   # epNum=50  no S/E resolved -> show-level blurb
     ("Lupin the Third: Part II", "The Second Time Around - Part Two"): "",   # epNum=51  no S/E resolved -> show-level blurb
-    ("Lupin the Third: Part II", "Vault Assault"): "",   # epNum=48  no S/E resolved -> show-level blurb
-    ("Sailor Moon", "Cruise Blues"): "",   # epNum=9  no S/E resolved -> show-level blurb
     ("Sailor Moon", "Fight to the Finish"): "",   # epNum=10  no S/E resolved -> show-level blurb
     ("Sailor Moon", "Match Point for Sailor Moon"): "",   # epNum=11  no S/E resolved -> show-level blurb
-    ("Sailor Moon", "Nightmare in Dreamland"): "",   # epNum=8  no S/E resolved -> show-level blurb
-    ("The Secret of Kells (2009)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
-    ("ThunderCats", "Feliner - Part 2"): "",   # epNum=30  no S/E resolved -> show-level blurb
     ("Voltron", "Bad Birthday Party"): "",   # epNum=12  no S/E resolved -> show-level blurb
-    ("Voltron", "Surrender"): "",   # epNum=11  no S/E resolved -> show-level blurb
     ("What Would You Do? (1991)", "Juggling"): "",   # epNum=14  S/E set but no DB/OMDb/TAM episode overview
