@@ -346,6 +346,7 @@
   </programme>
   <programme start="20261101030000 -0500" stop="20261101033000 -0500" channel="Jpuffle5">
     <title>The New Adventures of Flash Gordon</title>
+    <desc lang="en">The adventures of the comic strip space hero and his friends as they battle the tyranny of Ming the Merciless on the planet Mongo.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018022928306/9ADC63ADADCCCC7FB0FD0F66462E0D520B7D5A2E/" />
   </programme>
   <programme start="20261101033000 -0500" stop="20261101040000 -0500" channel="Jpuffle5">
@@ -530,6 +531,7 @@
   </programme>
   <programme start="20261102030000 -0500" stop="20261102033000 -0500" channel="Jpuffle5">
     <title>The New Adventures of Flash Gordon</title>
+    <desc lang="en">The adventures of the comic strip space hero and his friends as they battle the tyranny of Ming the Merciless on the planet Mongo.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018022928306/9ADC63ADADCCCC7FB0FD0F66462E0D520B7D5A2E/" />
   </programme>
   <programme start="20261102033000 -0500" stop="20261102040000 -0500" channel="Jpuffle5">
@@ -1532,26 +1534,32 @@
   </programme>
   <programme start="20261106170000 -0500" stop="20261106173000 -0500" channel="Jpuffle5">
     <title>Merry Madagascar</title>
+    <desc lang="en">When Santa and his reindeer crash onto Madagascar it's up to Alex, Marty, Gloria, Melvin and the penguins to save Christmas.</desc>
     <icon src="https://images.steamusercontent.com/ugc/13571137570764748479/2F7565421E8895ED7402940CB2235848DFB8297A/" />
   </programme>
   <programme start="20261106173000 -0500" stop="20261106180000 -0500" channel="Jpuffle5">
     <title>Dr. Seuss on the Loose</title>
+    <desc lang="en">Three Dr. Seuss stories hosted by the Cat in the Hat.</desc>
     <icon src="https://images.steamusercontent.com/ugc/13738680661935677899/0A71FABFA5D7B9E5FCC6ABD1BB40524CDB4B0972/" />
   </programme>
   <programme start="20261106180000 -0500" stop="20261106183000 -0500" channel="Jpuffle5">
     <title>Daisy-Head Mayzie</title>
+    <desc lang="en">The Cat in the Hat (the most famous Dr. Seuss character) narrates a story about a girl named Mayzie McGrew, who mysteriously has a daisy growing from her head. This happens during school hours, so she's ridiculed by her friends, a...</desc>
     <icon src="https://images.steamusercontent.com/ugc/12111567389575403981/1228B00FDE902DF21E37C0DBC0243B6DAEA6918C/" />
   </programme>
   <programme start="20261106183000 -0500" stop="20261106190000 -0500" channel="Jpuffle5">
     <title>The Grinch Grinches the Cat in the Hat</title>
+    <desc lang="en">The Grinch leaves home in a foul mood, looking for trouble. He runs into the Cat in the Hat and decides to make the cat's life unbearable.</desc>
     <icon src="https://images.steamusercontent.com/ugc/16365076058130176336/5C71854C6255E5DB582B4C0391A4B3654218B11C/" />
   </programme>
   <programme start="20261106190000 -0500" stop="20261106193000 -0500" channel="Jpuffle5">
     <title>Dr. Seuss' The Cat in the Hat</title>
+    <desc lang="en">The Cat in the Hat is back -- and this time, he's teaching Sally and her brother, Nick, some awfully nifty things to think about!</desc>
     <icon src="https://images.steamusercontent.com/ugc/11427178295575844049/017C4FCCF325ECD0311CC5AFED10B5F433B51C1B/" />
   </programme>
   <programme start="20261106193000 -0500" stop="20261106213000 -0500" channel="Jpuffle5">
-    <title>Dr. Seuss' The Cat in the Hat</title>
+    <title>Dr. Seuss' The Cat in the Hat (2003)</title>
+    <desc lang="en">Two bored children have their lives turned upside down when a talking cat comes to visit them.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018031032197/DEBC883A05E3FC514C47F02EF1988C9A19645BC2/" />
   </programme>
   <programme start="20261106213000 -0500" stop="20261106220000 -0500" channel="Jpuffle5">
@@ -1791,6 +1799,7 @@
   </programme>
   <programme start="20261108030000 -0500" stop="20261108033000 -0500" channel="Jpuffle5">
     <title>The New Adventures of Flash Gordon</title>
+    <desc lang="en">The adventures of the comic strip space hero and his friends as they battle the tyranny of Ming the Merciless on the planet Mongo.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018022928306/9ADC63ADADCCCC7FB0FD0F66462E0D520B7D5A2E/" />
   </programme>
   <programme start="20261108033000 -0500" stop="20261108040000 -0500" channel="Jpuffle5">
@@ -2005,6 +2014,7 @@
   </programme>
   <programme start="20261109030000 -0500" stop="20261109033000 -0500" channel="Jpuffle5">
     <title>The New Adventures of Flash Gordon</title>
+    <desc lang="en">The adventures of the comic strip space hero and his friends as they battle the tyranny of Ming the Merciless on the planet Mongo.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018022928306/9ADC63ADADCCCC7FB0FD0F66462E0D520B7D5A2E/" />
   </programme>
   <programme start="20261109033000 -0500" stop="20261109040000 -0500" channel="Jpuffle5">
@@ -2143,7 +2153,8 @@
     <icon src="https://images.steamusercontent.com/ugc/2489997299061411486/43E274B4F10DC9D248F46E9E0E2F77897062D0EA/" />
   </programme>
   <programme start="20261109170000 -0500" stop="20261109190000 -0500" channel="Jpuffle5">
-    <title>Dr. Seuss' The Cat in the Hat</title>
+    <title>Dr. Seuss' The Cat in the Hat (2003)</title>
+    <desc lang="en">Two bored children have their lives turned upside down when a talking cat comes to visit them.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018031032197/DEBC883A05E3FC514C47F02EF1988C9A19645BC2/" />
   </programme>
   <programme start="20261109190000 -0500" stop="20261109200000 -0500" channel="Jpuffle5">
@@ -2358,6 +2369,7 @@
   </programme>
   <programme start="20261110170000 -0500" stop="20261110173000 -0500" channel="Jpuffle5">
     <title>Dr. Seuss' The Cat in the Hat</title>
+    <desc lang="en">The Cat in the Hat is back -- and this time, he's teaching Sally and her brother, Nick, some awfully nifty things to think about!</desc>
     <icon src="https://images.steamusercontent.com/ugc/11427178295575844049/017C4FCCF325ECD0311CC5AFED10B5F433B51C1B/" />
   </programme>
   <programme start="20261110173000 -0500" stop="20261110200000 -0500" channel="Jpuffle5">
@@ -2772,6 +2784,7 @@
   </programme>
   <programme start="20261112170000 -0500" stop="20261112173000 -0500" channel="Jpuffle5">
     <title>Yogi Bear's All Star Comedy Christmas Caper</title>
+    <desc lang="en">In this Christmas Special, Yogi escapes from Jellystone and hides out in a department store, posing as the Store's Santa. He helps a little girl to rediscover her faith in Christmas.</desc>
     <icon src="https://images.steamusercontent.com/ugc/17077140876490229970/5D9E2EE22BFB967F55FE284BB9ADC0F21732B6C0/" />
   </programme>
   <programme start="20261112173000 -0500" stop="20261112180000 -0500" channel="Jpuffle5">
@@ -2781,6 +2794,7 @@
   </programme>
   <programme start="20261112180000 -0500" stop="20261112183000 -0500" channel="Jpuffle5">
     <title>Merry Madagascar</title>
+    <desc lang="en">When Santa and his reindeer crash onto Madagascar it's up to Alex, Marty, Gloria, Melvin and the penguins to save Christmas.</desc>
     <icon src="https://images.steamusercontent.com/ugc/13571137570764748479/2F7565421E8895ED7402940CB2235848DFB8297A/" />
   </programme>
   <programme start="20261112183000 -0500" stop="20261112203000 -0500" channel="Jpuffle5">
@@ -3120,6 +3134,7 @@
   </programme>
   <programme start="20261114163000 -0500" stop="20261114173000 -0500" channel="Jpuffle5">
     <title>Yogi's Ark Lark</title>
+    <desc lang="en">Yogi, Boo Boo and many of his friends including Huckleberry Hound, Snagglepuss, Magilla Gorilla among others decide to build an ark to look for the mythical Perfect Place which is peaceful and hasn't been affected by man and pollution. They hire the Jellystone's janitor Noah Smith to act as captain and travel throughout the world looking for such a place. Even though they think every place they land is a "Perfect place", they soon find out that there is definitely no place like home.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2431453855817613157/9EE4DBA8968145F39609A264D87EECF4F106AF11/" />
   </programme>
   <programme start="20261114173000 -0500" stop="20261114190000 -0500" channel="Jpuffle5">
@@ -3189,6 +3204,7 @@
   </programme>
   <programme start="20261115030000 -0500" stop="20261115033000 -0500" channel="Jpuffle5">
     <title>The New Adventures of Flash Gordon</title>
+    <desc lang="en">The adventures of the comic strip space hero and his friends as they battle the tyranny of Ming the Merciless on the planet Mongo.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018022928306/9ADC63ADADCCCC7FB0FD0F66462E0D520B7D5A2E/" />
   </programme>
   <programme start="20261115033000 -0500" stop="20261115040000 -0500" channel="Jpuffle5">
@@ -3398,6 +3414,7 @@
   </programme>
   <programme start="20261116030000 -0500" stop="20261116033000 -0500" channel="Jpuffle5">
     <title>The New Adventures of Flash Gordon</title>
+    <desc lang="en">The adventures of the comic strip space hero and his friends as they battle the tyranny of Ming the Merciless on the planet Mongo.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018022928306/9ADC63ADADCCCC7FB0FD0F66462E0D520B7D5A2E/" />
   </programme>
   <programme start="20261116033000 -0500" stop="20261116040000 -0500" channel="Jpuffle5">
@@ -3522,6 +3539,7 @@
   </programme>
   <programme start="20261116153000 -0500" stop="20261116163000 -0500" channel="Jpuffle5">
     <title>Yogi's Ark Lark</title>
+    <desc lang="en">Yogi, Boo Boo and many of his friends including Huckleberry Hound, Snagglepuss, Magilla Gorilla among others decide to build an ark to look for the mythical Perfect Place which is peaceful and hasn't been affected by man and pollution. They hire the Jellystone's janitor Noah Smith to act as captain and travel throughout the world looking for such a place. Even though they think every place they land is a "Perfect place", they soon find out that there is definitely no place like home.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2431453855817613157/9EE4DBA8968145F39609A264D87EECF4F106AF11/" />
   </programme>
   <programme start="20261116163000 -0500" stop="20261116180000 -0500" channel="Jpuffle5">
@@ -3726,6 +3744,7 @@
   </programme>
   <programme start="20261117190000 -0500" stop="20261117193000 -0500" channel="Jpuffle5">
     <title>Yogi Bear's All Star Comedy Christmas Caper</title>
+    <desc lang="en">In this Christmas Special, Yogi escapes from Jellystone and hides out in a department store, posing as the Store's Santa. He helps a little girl to rediscover her faith in Christmas.</desc>
     <icon src="https://images.steamusercontent.com/ugc/17077140876490229970/5D9E2EE22BFB967F55FE284BB9ADC0F21732B6C0/" />
   </programme>
   <programme start="20261117193000 -0500" stop="20261117213000 -0500" channel="Jpuffle5">
@@ -3924,7 +3943,8 @@
     <icon src="https://images.steamusercontent.com/ugc/17638996119346786850/5F0AC2C5D1BB212AC447529B6EC43A7F7A9F4AFD/" />
   </programme>
   <programme start="20261118180000 -0500" stop="20261118190000 -0500" channel="Jpuffle5">
-    <title>He-Man &amp; She-Ra: A Christmas Special</title>
+    <title>He-Man &amp; She-Ra: A Christmas Special (1985)</title>
+    <desc lang="en">He-Man and She-Ra join together to stop Horde Prime from ruining Christmas for some Earth children stranded on Eternia.</desc>
     <icon src="https://images.steamusercontent.com/ugc/9685269070724660791/E57969D97E4E5F2B3F73F300A514BDC5E75932A5/" />
   </programme>
   <programme start="20261118190000 -0500" stop="20261118203000 -0500" channel="Jpuffle5">
@@ -3938,7 +3958,8 @@
     <icon src="https://images.steamusercontent.com/ugc/17789946771487598181/8084E74664F8A7070568FF94A92C7E1338B3E63C/" />
   </programme>
   <programme start="20261118210000 -0500" stop="20261118230000 -0500" channel="Jpuffle5">
-    <title>Dr. Seuss' The Cat in the Hat</title>
+    <title>Dr. Seuss' The Cat in the Hat (2003)</title>
+    <desc lang="en">Two bored children have their lives turned upside down when a talking cat comes to visit them.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018031032197/DEBC883A05E3FC514C47F02EF1988C9A19645BC2/" />
   </programme>
   <programme start="20261118230000 -0500" stop="20261118233000 -0500" channel="Jpuffle5">
@@ -4532,7 +4553,8 @@
     <icon src="https://images.steamusercontent.com/ugc/2489997299061418003/503BEBD6C1FED319DC2D1344EBE4892579F734B5/" />
   </programme>
   <programme start="20261121160000 -0500" stop="20261121180000 -0500" channel="Jpuffle5">
-    <title>Dr. Seuss' The Cat in the Hat</title>
+    <title>Dr. Seuss' The Cat in the Hat (2003)</title>
+    <desc lang="en">Two bored children have their lives turned upside down when a talking cat comes to visit them.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018031032197/DEBC883A05E3FC514C47F02EF1988C9A19645BC2/" />
   </programme>
   <programme start="20261121180000 -0500" stop="20261121200000 -0500" channel="Jpuffle5">
@@ -4597,6 +4619,7 @@
   </programme>
   <programme start="20261122030000 -0500" stop="20261122033000 -0500" channel="Jpuffle5">
     <title>The New Adventures of Flash Gordon</title>
+    <desc lang="en">The adventures of the comic strip space hero and his friends as they battle the tyranny of Ming the Merciless on the planet Mongo.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018022928306/9ADC63ADADCCCC7FB0FD0F66462E0D520B7D5A2E/" />
   </programme>
   <programme start="20261122033000 -0500" stop="20261122040000 -0500" channel="Jpuffle5">
@@ -4806,6 +4829,7 @@
   </programme>
   <programme start="20261123030000 -0500" stop="20261123033000 -0500" channel="Jpuffle5">
     <title>The New Adventures of Flash Gordon</title>
+    <desc lang="en">The adventures of the comic strip space hero and his friends as they battle the tyranny of Ming the Merciless on the planet Mongo.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018022928306/9ADC63ADADCCCC7FB0FD0F66462E0D520B7D5A2E/" />
   </programme>
   <programme start="20261123033000 -0500" stop="20261123040000 -0500" channel="Jpuffle5">
@@ -5135,6 +5159,7 @@
   </programme>
   <programme start="20261124170000 -0500" stop="20261124180000 -0500" channel="Jpuffle5">
     <title>Yogi's Ark Lark</title>
+    <desc lang="en">Yogi, Boo Boo and many of his friends including Huckleberry Hound, Snagglepuss, Magilla Gorilla among others decide to build an ark to look for the mythical Perfect Place which is peaceful and hasn't been affected by man and pollution. They hire the Jellystone's janitor Noah Smith to act as captain and travel throughout the world looking for such a place. Even though they think every place they land is a "Perfect place", they soon find out that there is definitely no place like home.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2431453855817613157/9EE4DBA8968145F39609A264D87EECF4F106AF11/" />
   </programme>
   <programme start="20261124180000 -0500" stop="20261124183000 -0500" channel="Jpuffle5">
@@ -5349,6 +5374,7 @@
   </programme>
   <programme start="20261125180000 -0500" stop="20261125183000 -0500" channel="Jpuffle5">
     <title>The Thanksgiving That Almost Wasn't</title>
+    <desc lang="en">A talking squirrel must save the holiday by rescuing a young Pilgrim boy and a young Native American boy that has gone missing in the woods on Thanksgiving day.</desc>
     <icon src="https://images.steamusercontent.com/ugc/13253074949828564690/3F102ECAD971D471ED03180571699599539EBE53/" />
   </programme>
   <programme start="20261125183000 -0500" stop="20261125190000 -0500" channel="Jpuffle5">
@@ -5548,10 +5574,14 @@
   </programme>
   <programme start="20261126180000 -0500" stop="20261126183000 -0500" channel="Jpuffle5">
     <title>The Thanksgiving That Almost Wasn't</title>
+    <desc lang="en">A talking squirrel must save the holiday by rescuing a young Pilgrim boy and a young Native American boy that has gone missing in the woods on Thanksgiving day.</desc>
     <icon src="https://images.steamusercontent.com/ugc/13253074949828564690/3F102ECAD971D471ED03180571699599539EBE53/" />
   </programme>
   <programme start="20261126183000 -0500" stop="20261126193000 -0500" channel="Jpuffle5">
     <title>Boomerang Zoo</title>
+    <desc lang="en">Step right up to the Boomerang Zoo, where the classic cartoon critters roam free: bears, gorillas, gators, hippos and more from Hanna-Barbera's menagerie, all in one wild hour.
+
+Please don't feed the animals.</desc>
     <icon src="https://images.steamusercontent.com/ugc/13368895297835852204/BA5C6B648230C93662893593CAFBDE703E991E66/" />
   </programme>
   <programme start="20261126193000 -0500" stop="20261126200000 -0500" channel="Jpuffle5">
@@ -5581,10 +5611,12 @@
   </programme>
   <programme start="20261126220000 -0500" stop="20261126223000 -0500" channel="Jpuffle5">
     <title>A Charlie Brown Thanksgiving</title>
+    <desc lang="en">Peppermint Patty invites herself and her friends over to Charlie Brown's for Thanksgiving, and with Linus, Snoopy, and Woodstock, he attempts to throw together a Thanksgiving dinner.</desc>
     <icon src="https://images.steamusercontent.com/ugc/9625247508975439780/F01A81EE73C0163BA73AD3958CD954F82DA44C77/" />
   </programme>
   <programme start="20261126223000 -0500" stop="20261126230000 -0500" channel="Jpuffle5">
     <title>Garfield's Thanksgiving</title>
+    <desc lang="en">Jon falls for Garfield's veterinarian--who puts Garfield on a diet--and invites her to Thanksgiving dinner.</desc>
     <icon src="https://images.steamusercontent.com/ugc/14617024349949106041/6A0591D9DA3B193438FF35080D8350F3D38DCD6E/" />
   </programme>
   <programme start="20261126230000 -0500" stop="20261126233000 -0500" channel="Jpuffle5">
@@ -5769,6 +5801,7 @@
   </programme>
   <programme start="20261127170000 -0500" stop="20261127173000 -0500" channel="Jpuffle5">
     <title>A Charlie Brown Thanksgiving</title>
+    <desc lang="en">Peppermint Patty invites herself and her friends over to Charlie Brown's for Thanksgiving, and with Linus, Snoopy, and Woodstock, he attempts to throw together a Thanksgiving dinner.</desc>
     <icon src="https://images.steamusercontent.com/ugc/9625247508975439780/F01A81EE73C0163BA73AD3958CD954F82DA44C77/" />
   </programme>
   <programme start="20261127173000 -0500" stop="20261127180000 -0500" channel="Jpuffle5">
@@ -5948,14 +5981,17 @@
   </programme>
   <programme start="20261128140000 -0500" stop="20261128143000 -0500" channel="Jpuffle5">
     <title>Garfield's Thanksgiving</title>
+    <desc lang="en">Jon falls for Garfield's veterinarian--who puts Garfield on a diet--and invites her to Thanksgiving dinner.</desc>
     <icon src="https://images.steamusercontent.com/ugc/14617024349949106041/6A0591D9DA3B193438FF35080D8350F3D38DCD6E/" />
   </programme>
   <programme start="20261128143000 -0500" stop="20261128150000 -0500" channel="Jpuffle5">
     <title>Bugs Bunny's Thanksgiving Diet</title>
+    <desc lang="en">Bugs Bunny's Thanksgiving Diet is a 1979 Looney Tunes Thanksgiving television special. It premiered on CBS on November 15th, 1979.</desc>
     <icon src="https://images.steamusercontent.com/ugc/18182276148542933922/6A8A2F0B5CCB1CF34411D7F4BCAB50B1E8E59A68/" />
   </programme>
   <programme start="20261128150000 -0500" stop="20261128153000 -0500" channel="Jpuffle5">
     <title>A Chipmunk Celebration</title>
+    <desc lang="en">Alvin, Simon, and Theodore finish making invitations to send to their relatives and then leave to audition for the town play "Pilgrims Adventures in a New Land". Alvin trys for the role of the Lead, while Simon trys for Lighting a...</desc>
     <icon src="https://images.steamusercontent.com/ugc/10856848265292154006/0463FE31EC7D797E1652BC5627EBFE5A7CD5D13A/" />
   </programme>
   <programme start="20261128153000 -0500" stop="20261128160000 -0500" channel="Jpuffle5">
@@ -6030,6 +6066,7 @@
   </programme>
   <programme start="20261129030000 -0500" stop="20261129033000 -0500" channel="Jpuffle5">
     <title>The New Adventures of Flash Gordon</title>
+    <desc lang="en">The adventures of the comic strip space hero and his friends as they battle the tyranny of Ming the Merciless on the planet Mongo.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018022928306/9ADC63ADADCCCC7FB0FD0F66462E0D520B7D5A2E/" />
   </programme>
   <programme start="20261129033000 -0500" stop="20261129040000 -0500" channel="Jpuffle5">
@@ -6149,10 +6186,12 @@
   </programme>
   <programme start="20261129133000 -0500" stop="20261129140000 -0500" channel="Jpuffle5">
     <title>Bugs Bunny's Thanksgiving Diet</title>
+    <desc lang="en">Bugs Bunny's Thanksgiving Diet is a 1979 Looney Tunes Thanksgiving television special. It premiered on CBS on November 15th, 1979.</desc>
     <icon src="https://images.steamusercontent.com/ugc/18182276148542933922/6A8A2F0B5CCB1CF34411D7F4BCAB50B1E8E59A68/" />
   </programme>
   <programme start="20261129140000 -0500" stop="20261129143000 -0500" channel="Jpuffle5">
     <title>A Chipmunk Celebration</title>
+    <desc lang="en">Alvin, Simon, and Theodore finish making invitations to send to their relatives and then leave to audition for the town play "Pilgrims Adventures in a New Land". Alvin trys for the role of the Lead, while Simon trys for Lighting a...</desc>
     <icon src="https://images.steamusercontent.com/ugc/10856848265292154006/0463FE31EC7D797E1652BC5627EBFE5A7CD5D13A/" />
   </programme>
   <programme start="20261129143000 -0500" stop="20261129150000 -0500" channel="Jpuffle5">
@@ -6232,6 +6271,7 @@
   </programme>
   <programme start="20261130030000 -0500" stop="20261130033000 -0500" channel="Jpuffle5">
     <title>The New Adventures of Flash Gordon</title>
+    <desc lang="en">The adventures of the comic strip space hero and his friends as they battle the tyranny of Ming the Merciless on the planet Mongo.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018022928306/9ADC63ADADCCCC7FB0FD0F66462E0D520B7D5A2E/" />
   </programme>
   <programme start="20261130033000 -0500" stop="20261130040000 -0500" channel="Jpuffle5">
@@ -6580,6 +6620,7 @@
   </programme>
   <programme start="20261201173000 -0500" stop="20261201180000 -0500" channel="Jpuffle5">
     <title>Yogi Bear's All Star Comedy Christmas Caper</title>
+    <desc lang="en">In this Christmas Special, Yogi escapes from Jellystone and hides out in a department store, posing as the Store's Santa. He helps a little girl to rediscover her faith in Christmas.</desc>
     <icon src="https://images.steamusercontent.com/ugc/17077140876490229970/5D9E2EE22BFB967F55FE284BB9ADC0F21732B6C0/" />
   </programme>
   <programme start="20261201180000 -0500" stop="20261201200000 -0500" channel="Jpuffle5">
@@ -6806,6 +6847,7 @@
   </programme>
   <programme start="20261202203000 -0500" stop="20261202210000 -0500" channel="Jpuffle5">
     <title>Yogi Bear's All Star Comedy Christmas Caper</title>
+    <desc lang="en">In this Christmas Special, Yogi escapes from Jellystone and hides out in a department store, posing as the Store's Santa. He helps a little girl to rediscover her faith in Christmas.</desc>
     <icon src="https://images.steamusercontent.com/ugc/17077140876490229970/5D9E2EE22BFB967F55FE284BB9ADC0F21732B6C0/" />
   </programme>
   <programme start="20261202210000 -0500" stop="20261202213000 -0500" channel="Jpuffle5">
@@ -7013,7 +7055,8 @@
     <icon src="https://images.steamusercontent.com/ugc/14737312745905656254/879DDB074F5E83EC288D71CF7FDD19FBE32CA2B0/" />
   </programme>
   <programme start="20261203200000 -0500" stop="20261203203000 -0500" channel="Jpuffle5">
-    <title>A Johnny Bravo Christmas</title>
+    <title>A Johnny Bravo Christmas (2001)</title>
+    <desc lang="en">On Christmas Eve, Johnny realizes he forgot to mail his and Momma's wish lists to Santa. To make sure he gets all the "free stuff" he's been looking forward to, Johnny heads to the North Pole himself, has the holiday adventure of a lifetime and learns the true meaning of Christmas.</desc>
     <icon src="https://images.steamusercontent.com/ugc/17238323358433666148/706547125DD5EC1B4F3FBBC5BA973E328D2A3E6A/" />
   </programme>
   <programme start="20261203203000 -0500" stop="20261203210000 -0500" channel="Jpuffle5">

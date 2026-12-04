@@ -1855,9 +1855,9 @@
   "t": 1794577807.399205
  },
  "movie|Dr. Seuss' The Cat in the Hat": {
-  "desc": "",
-  "show": "Dr. Seuss' The Cat in the Hat",
-  "t": 1793975713.5225723
+  "desc": "Two bored children have their lives turned upside down when a talking cat comes to visit them.",
+  "show": "Dr. Seuss' The Cat in the Hat (2003)",
+  "t": 1796352330.462508
  },
  "movie|Dragon Ball Z: Cooler's Revenge": {
   "desc": "Frieza's older brother Cooler travels to Earth to take revenge against Goku for Frieza's defeat on planet Namek.",
@@ -1885,9 +1885,9 @@
   "t": 1793577627.0431745
  },
  "movie|He-Man & She-Ra: A Christmas Special": {
-  "desc": "",
-  "show": "He-Man & She-Ra: A Christmas Special",
-  "t": 1795025365.8614755
+  "desc": "He-Man and She-Ra join together to stop Horde Prime from ruining Christmas for some Earth children stranded on Eternia.",
+  "show": "He-Man & She-Ra: A Christmas Special (1985)",
+  "t": 1796352332.702897
  },
  "movie|Madagascar": {
   "desc": "A group of animals who have spent all their life in a New York zoo end up in the jungles of Madagascar, and must adjust to living in the wild.",
@@ -2025,9 +2025,9 @@
   "t": 1795701156.9334896
  },
  "movie|Yogi's Ark Lark": {
-  "desc": "",
+  "desc": "Yogi, Boo Boo and many of his friends including Huckleberry Hound, Snagglepuss, Magilla Gorilla among others decide to build an ark to look for the mythical Perfect Place which is peaceful and hasn't been affected by man and pollution. They hire the Jellystone's janitor Noah Smith to act as captain and travel throughout the world looking for such a place. Even though they think every place they land is a \"Perfect place\", they soon find out that there is definitely no place like home.",
   "show": "Yogi's Ark Lark",
-  "t": 1794577808.6851993
+  "t": 1796352332.6268418
  },
  "movie|Yogi's First Christmas": {
   "desc": "Yogi, Boo Boo and Cindy are awakened from hibernation and join their friends' Christmas activities while interfering with two villains' efforts to ruin the holiday.",
@@ -2055,14 +2055,14 @@
   "t": 1793577628.9923098
  },
  "series|A Charlie Brown Thanksgiving": {
-  "desc": "",
+  "desc": "Peppermint Patty invites herself and her friends over to Charlie Brown's for Thanksgiving, and with Linus, Snoopy, and Woodstock, he attempts to throw together a Thanksgiving dinner.",
   "show": "A Charlie Brown Thanksgiving",
-  "t": 1795701158.832273
+  "t": 1796352334.4947376
  },
  "series|A Chipmunk Celebration": {
-  "desc": "",
+  "desc": "Alvin, Simon, and Theodore finish making invitations to send to their relatives and then leave to audition for the town play \"Pilgrims Adventures in a New Land\". Alvin trys for the role of the Lead, while Simon trys for Lighting a...",
   "show": "A Chipmunk Celebration",
-  "t": 1795880649.3430796
+  "t": 1796352337.3038974
  },
  "series|A Christmas Story": {
   "desc": "A strand of annual British short television adaptations of classic ghost stories, referencing the oral tradition of telling supernatural tales at Christmas.",
@@ -2125,9 +2125,9 @@
   "t": 1794067314.6682239
  },
  "series|Bugs Bunny's Thanksgiving Diet": {
-  "desc": "",
+  "desc": "Bugs Bunny's Thanksgiving Diet is a 1979 Looney Tunes Thanksgiving television special. It premiered on CBS on November 15th, 1979.",
   "show": "Bugs Bunny's Thanksgiving Diet",
-  "t": 1795880648.5740793
+  "t": 1796352336.4482877
  },
  "series|Cabbage Patch Kids' First Christmas": {
   "desc": "",
@@ -2170,9 +2170,9 @@
   "t": 1793577629.2654414
  },
  "series|Daisy-Head Mayzie": {
-  "desc": "",
+  "desc": "The Cat in the Hat (the most famous Dr. Seuss character) narrates a story about a girl named Mayzie McGrew, who mysteriously has a daisy growing from her head. This happens during school hours, so she's ridiculed by her friends, a...",
   "show": "Daisy-Head Mayzie",
-  "t": 1793975710.9126754
+  "t": 1796352329.241028
  },
  "series|Dexter's Laboratory": {
   "desc": "The misadventures of a boy genius and his annoying sister.",
@@ -2180,14 +2180,14 @@
   "t": 1793577624.9813426
  },
  "series|Dr. Seuss on the Loose": {
-  "desc": "",
+  "desc": "Three Dr. Seuss stories hosted by the Cat in the Hat.",
   "show": "Dr. Seuss on the Loose",
-  "t": 1793975710.055364
+  "t": 1796352328.3809574
  },
  "series|Dr. Seuss' The Cat in the Hat": {
-  "desc": "",
+  "desc": "The Cat in the Hat is back -- and this time, he's teaching Sally and her brother, Nick, some awfully nifty things to think about!",
   "show": "Dr. Seuss' The Cat in the Hat",
-  "t": 1793975712.6811259
+  "t": 1796352330.3903215
  },
  "series|Dragon Ball Z Kai": {
   "desc": "Goku is settled with his family and is living in peace. Unfortunately, his peaceful time is momentary as a visitor crashes into the planet claiming to be his brother.",
@@ -2230,9 +2230,9 @@
   "t": 1793577632.213352
  },
  "series|Garfield's Thanksgiving": {
-  "desc": "",
+  "desc": "Jon falls for Garfield's veterinarian--who puts Garfield on a diet--and invites her to Thanksgiving dinner.",
   "show": "Garfield's Thanksgiving",
-  "t": 1795701159.5167828
+  "t": 1796352335.3183131
  },
  "series|Heathcliff and the Catillac Cats": {
   "desc": "Heathcliff knows he is the best cat around! Never have we seen such self-confidence topped off with a heavy dose of vanity, cunning, ruthlessness, and a mischievous love of gags. He cruises and struts down the street and watch out any person, cat, or dog who gets in his way! Although he may terrorize the neighborhood, let an outsider try to push anyone around and he is a veritable tiger of defense. On the other side of town are The Catillac Cats, which typically revolve around leader Riff-Raff's get-rich-quick schemes or searches for food.",
@@ -2315,9 +2315,9 @@
   "t": 1795701159.6955392
  },
  "series|Merry Madagascar": {
-  "desc": "",
+  "desc": "When Santa and his reindeer crash onto Madagascar it's up to Alex, Marty, Gloria, Melvin and the penguins to save Christmas.",
   "show": "Merry Madagascar",
-  "t": 1793975709.1927102
+  "t": 1796352327.522307
  },
  "series|Mighty Man and Yukk": {
   "desc": "Millionaire Brandon Brewster uses a machine to reduce himself to only a few inches in height and give himself superpowers, including super-strength and flight; in this form, he's the costumed crime fighter Mighty Man.",
@@ -2540,9 +2540,9 @@
   "t": 1793577629.1779077
  },
  "series|The Grinch Grinches the Cat in the Hat": {
-  "desc": "",
+  "desc": "The Grinch leaves home in a foul mood, looking for trouble. He runs into the Cat in the Hat and decides to make the cat's life unbearable.",
   "show": "The Grinch Grinches the Cat in the Hat",
-  "t": 1793975711.8373978
+  "t": 1796352330.155009
  },
  "series|The Herculoids": {
   "desc": "King Zandor and a group of bizarre creatures protect their futuristic kingdom from creatures from other galaxies.",
@@ -2580,9 +2580,9 @@
   "t": 1793577631.496044
  },
  "series|The New Adventures of Flash Gordon": {
-  "desc": "",
+  "desc": "The adventures of the comic strip space hero and his friends as they battle the tyranny of Ming the Merciless on the planet Mongo.",
   "show": "The New Adventures of Flash Gordon",
-  "t": 1793577631.3162105
+  "t": 1796352326.3460238
  },
  "series|The New Adventures of Jonny Quest": {
   "desc": "The story of the adventurous Jonny Quest who travels with his father and his friends around the world.",
@@ -2655,9 +2655,9 @@
   "t": 1793577630.507547
  },
  "series|The Thanksgiving That Almost Wasn't": {
-  "desc": "",
+  "desc": "A talking squirrel must save the holiday by rescuing a young Pilgrim boy and a young Native American boy that has gone missing in the woods on Thanksgiving day.",
   "show": "The Thanksgiving That Almost Wasn't",
-  "t": 1795617280.5491276
+  "t": 1796352333.5965362
  },
  "series|The Town Santa Forgot": {
   "desc": "",
@@ -2730,9 +2730,9 @@
   "t": 1793577625.5378058
  },
  "series|Yogi Bear's All Star Comedy Christmas Caper": {
-  "desc": "",
+  "desc": "In this Christmas Special, Yogi escapes from Jellystone and hides out in a department store, posing as the Store's Santa. He helps a little girl to rediscover her faith in Christmas.",
   "show": "Yogi Bear's All Star Comedy Christmas Caper",
-  "t": 1794502042.0737023
+  "t": 1796352331.386386
  },
  "series|Yogi's Gang": {
   "desc": "Spinning off of the smash hit ABC Saturday Superstar Movie, Yogi's Ark Lark, Yogi's Gang took Yogi Bear and crew to the airwaves weekly to continue their environmentally minded missions.",
