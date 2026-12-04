@@ -329,7 +329,7 @@
  },
  "cn|.hack//SIGN (and friends)": {
   "desc": "",
-  "t": 1796354694.0356996
+  "t": 1796412776.2760508
  },
  "cn|2 Stupid Dogs/Super Secret Secret Squirrel": {
   "desc": "“Two Stupid Dogs” follows the lives of two dogs: the overly excited Little Dog (the dachshund) and easy-paced Big Dog (the sheepdog). These crazy canines don't know how to fit in the world, and they definitely don't have any know-how. They often find themselves in commonplace situations (going to the drive-in, walking through the mall, working on the farm), some not so common situations (stuck on a space shuttle, a contestant on a game show, getting mistaken for the prime minister) and even in some familiar situations (little red riding hood, Noah's ark, and Hanzel and Gretel). But no matter the situation, their stupidity usually leads them to calamitous results.",
@@ -685,7 +685,7 @@
  },
  "cn|Dragon Ball Z: Ocean Dub": {
   "desc": "",
-  "t": 1796354672.0578372
+  "t": 1796412748.7345176
  },
  "cn|Dragonball": {
   "desc": "Dragonball Gohanverse is a web-animated series based on the Dragon Ball franchise, created by Daitomodachi. It revolves around Emo Gohan, a depressed, foul-mouthed and hard-drinking version of Gohan from Universe 7DT.",
@@ -1353,7 +1353,7 @@
  },
  "cn|Scary Godmother": {
   "desc": "",
-  "t": 1796354683.6081803
+  "t": 1796412763.3712223
  },
  "cn|Scooby-Doo and Scrappy-Doo": {
   "desc": "The adventures of the mystery solving dog and his nephew.",
@@ -1585,7 +1585,7 @@
  },
  "cn|The Grim & Evil Show": {
   "desc": "",
-  "t": 1796354693.4774716
+  "t": 1796412775.5790617
  },
  "cn|The Grim Adventures of Billy and Mandy": {
   "desc": "The exploits of the Grim Reaper, who has been forced into being the best friend of two children. A spin-off of the show Grim & Evil.",
@@ -1814,6 +1814,11 @@
   "show": "A Monsterous Holiday (2013)",
   "t": 1793888553.7663307
  },
+ "movie|A Space Ghost Christmas": {
+  "desc": "Space Ghost, Zorak, Moltar, and the Council of Doom unite for the festive season with altered variations of Christmas classics.",
+  "show": "A Space Ghost Christmas",
+  "t": 1796412692.258447
+ },
  "movie|Alvin and the Chipmunks": {
   "desc": "Three musical chipmunks are discovered by an aspiring songwriter who wants to use their amazing singing abilities to become famous.",
   "show": "Alvin and the Chipmunks (2007)",
@@ -1909,6 +1914,11 @@
   "show": "Monster House (2006)",
   "t": 1793577632.5025105
  },
+ "movie|My Little Pony: Best Gift Ever": {
+  "desc": "In this one-hour Christmas-themed special, the Mane Six and Spike are each hoping to find the best gift ever for Hearth's Warming.",
+  "show": "My Little Pony: Best Gift Ever (2018)",
+  "t": 1796412690.96353
+ },
  "movie|My Little Pony: Equestria Girls – Forgotten Friendship": {
   "desc": "When Sunset Shimmer finds out that her friends have no memory of her, Sunset is determined to recoup her friends' memories of her and find the perpetrator responsible.",
   "show": "My Little Pony: Equestria Girls – Forgotten Friendship (2018)",
@@ -1998,6 +2008,11 @@
   "desc": "On Christmas Eve, a young boy embarks on a magical adventure to the North Pole on the Polar Express, while learning about friendship, bravery, and the spirit of Christmas.",
   "show": "The Polar Express (2004)",
   "t": 1793577632.588776
+ },
+ "movie|The Powerpuff Girls: 'Twas the Fight Before Christmas": {
+  "desc": "Princess tries to steal Christmas from the children of the world, and the Powerpuff Girls are to the rescue.",
+  "show": "The Powerpuff Girls: 'Twas the Fight Before Christmas (2003)",
+  "t": 1796412691.0499048
  },
  "movie|The Prince of Egypt": {
   "desc": "Egyptian Prince Moses learns of his identity as a Hebrew and his destiny to become the chosen deliverer of his people.",
@@ -2184,6 +2199,11 @@
   "show": "Dr. Seuss on the Loose",
   "t": 1796352328.3809574
  },
+ "series|Dr. Seuss' How the Grinch Stole Christmas!": {
+  "desc": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
+  "show": "Dr. Seuss' How the Grinch Stole Christmas!",
+  "t": 1796412687.9041688
+ },
  "series|Dr. Seuss' The Cat in the Hat": {
   "desc": "The Cat in the Hat is back -- and this time, he's teaching Sally and her brother, Nick, some awfully nifty things to think about!",
   "show": "Dr. Seuss' The Cat in the Hat",
@@ -2218,6 +2238,11 @@
   "desc": "Three cartoons packed into one half hour. Frankenstein Jr. was a robot constructed by a boy-genius to fight crime, The Impossibles were undercover agents disguised as a rock group.",
   "show": "Frankenstein Jr. and the Impossibles",
   "t": 1793577630.417337
+ },
+ "series|Frosty the Snowman": {
+  "desc": "A living snowman and a little girl struggle to elude a greedy magician who is after the snowman's magic hat.",
+  "show": "Frosty the Snowman",
+  "t": 1796412688.7836123
  },
  "series|Galtar and the Golden Lance": {
   "desc": "Searching for the vile Tormak, the despot responsible for the deaths of his parents, Galtar aligned himself with beautiful princess Goleeta and her feisty younger telekinetic brother Zorn. Goleeta and Zorn also had a score to settle with Tormack, who'd stolen Goleeta's magical golden shield. Tormak in turn coveted Galtar's equally magical double-edged golden lance, for whosoever possessed both lance and shield would be all-powerful.",
@@ -2444,6 +2469,11 @@
   "show": "Shazzan",
   "t": 1795025366.176161
  },
+ "series|Shrek the Halls": {
+  "desc": "This half-hour animated TV special features the Shrek characters putting their own spin on holiday traditions.",
+  "show": "Shrek the Halls",
+  "t": 1796412690.8573325
+ },
  "series|Snagglepuss": {
   "desc": "The misadventures of a pink mountain lion.",
   "show": "Snagglepuss",
@@ -2578,6 +2608,11 @@
   "desc": "An updated iteration of the classic Looney Tunes characters focusing on their satirical misadventures living in suburbia.",
   "show": "The Looney Tunes Show",
   "t": 1793577625.718526
+ },
+ "series|The Madagascar Penguins in a Christmas Caper": {
+  "desc": "The penguins of the Central Park Zoo have an adventure in the city on Christmas Eve.",
+  "show": "The Madagascar Penguins in a Christmas Caper",
+  "t": 1796412689.8865168
  },
  "series|The Mighty Hercules": {
   "desc": "The adventures of the heroic demigod of Greek mythology.",
