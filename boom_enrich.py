@@ -81,6 +81,7 @@ FILM_YEAR = {
     "My Little Pony: Equestria Girls – Friendship Games": 2015,
     "It's the Great Pumpkin, Charlie Brown": 1966,
     "A Johnny Bravo Christmas": 2001,     # Johnny Bravo S03 E18, shown as a dated special
+    "Bugs Bunny's Thanksgiving Diet": 1979,
 }
 # long slots that are series, not films
 NOT_FILM = {"The New Scooby-Doo Movies", "Sign Off", "MGM", "MGM Cartoons"}
@@ -96,7 +97,7 @@ LOOKUP = {
     "He-Man & She-Ra: A Christmas Special": "He-Man and She-Ra: A Christmas Special",
 }
 # Half-hour TV specials (and odd short series) aired in 30-min slots: the year steers the
-# lookup to the right one. Titles stay as aired; only the description is filled.
+# lookup to the right one, and is shown in the title: "A Garfield Christmas (1987)".
 SPECIAL_YEAR = {
     "A Garfield Christmas": 1987, "Garfield's Thanksgiving": 1989,
     "A Charlie Brown Thanksgiving": 1973, "Dr. Seuss' The Cat in the Hat": 1971,
@@ -109,9 +110,11 @@ SPECIAL_YEAR = {
     "Cabbage Patch Kids' First Christmas": 1984, "Christmas Comes to Pac-Land": 1982,
     "The Smurfs Christmas Special": 1982, "'Tis the Season to Be Smurfy": 1987,
     "Scooby-Doo! Haunted Holidays": 2012, "The Town Santa Forgot": 1993,
-    "Tom & Jerry: A Nutcracker Tale": 2007, "The New Adventures of Flash Gordon": 1979,
+    "Tom & Jerry: A Nutcracker Tale": 2007,
 }
-EMPTY_RETRY = 3 * 86400      # a lookup that found nothing is tried again after 3 days (not 60)
+# series whose IMDb entry needs a year to find the right one (title shown without it)
+SERIES_YEAR = {"The New Adventures of Flash Gordon": 1979}
+EMPTY_RETRY = 0              # a lookup that found nothing is never reused: tried again on every run
 # Our own descriptions - win over every lookup, and replace any existing <desc>.
 # Same text is used on CCN (Whiplash generate.py FIXED_DESC).
 _TJ = ("Tom the cat and Jerry the mouse are frenemies whose small squabbles spiral into "
@@ -175,6 +178,9 @@ FIXED_DESC = {
     "Boomerang Zoo": ("Step right up to the Boomerang Zoo, where the classic cartoon critters roam free: "
                       "bears, gorillas, gators, hippos and more from Hanna-Barbera's menagerie, all in one "
                       "wild hour.\n\nPlease don't feed the animals."),
+    "Bugs Bunny's Thanksgiving Diet": ("Dr. Bugs Bunny, diet counselor, helps a parade of overstuffed Looney "
+                                       "Tunes patients survive the holiday feast, with classic cartoons served "
+                                       "up along the way."),
     "A Johnny Bravo Christmas": ("On Christmas Eve, Johnny realizes he forgot to mail his and Momma's wish "
                                  "lists to Santa. To make sure he gets all the \"free stuff\" he's been "
                                  "looking forward to, Johnny heads to the North Pole himself, has the holiday "
@@ -395,6 +401,18 @@ def resolve(title, mins):
     if base in NO_LOOKUP or base in FIXED_DESC:         # our own text covers it - no lookup
         yr = FILM_YEAR.get(base)                        # dated specials keep their (Year)
         return (f"{base} ({yr})" if yr and base not in NO_LOOKUP else base), FIXED_DESC.get(base, "")
+    if base in SPECIAL_YEAR:                            # a known special: special lookup FIRST
+        key = f"special|{base}"                         # (a series search finds the wrong show,
+        ent = cache.get(key)                            #  e.g. The Cat in the Hat Knows a Lot About That!)
+        name, yr = LOOKUP.get(base, base), SPECIAL_YEAR[base]
+        if ent and time.time() - ent.get("t", 0) < (TTL if ent.get("desc") else EMPTY_RETRY):
+            return f"{base} ({yr})", ent["desc"]
+        desc = special_plot(name, yr)
+        if not desc:
+            r = omdb_find(name, "series", yr)
+            desc = (r or {}).get("plot", "")
+        cache[key] = {"t": time.time(), "show": f"{base} ({yr})", "desc": desc}
+        return f"{base} ({yr})", desc                   # specials carry their year, like films
     film = mins >= 60 and base not in NOT_FILM
     key = f"{'movie' if film else 'series'}|{base}"
     ent = cache.get(key)
@@ -420,7 +438,7 @@ def resolve(title, mins):
         if film and not desc:
             desc = tmdb_plot(name, "movie", known)
     if not film:
-        yr = SPECIAL_YEAR.get(base)
+        yr = SERIES_YEAR.get(base)
         r = omdb_find(name, "series", yr)
         if r is None: return base, ""
         desc = r.get("plot", "") or series_rest(name) or special_plot(name, yr)
@@ -513,7 +531,13 @@ def resolve_ax(title, mins):
     return desc
 
 
+# slips in looked-up text, fixed on the way out
+DESC_FIX = {"Alex, Marty, Gloria, Melvin": "Alex, Marty, Gloria, Melman", "Alvin trys": "Alvin tries"}
+
+
 def set_desc(p, te, desc, force=False):
+    for _bad, _good in DESC_FIX.items():
+        desc = desc.replace(_bad, _good)
     de = p.find("desc")
     if de is not None and not force:
         return
