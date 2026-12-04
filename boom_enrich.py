@@ -113,7 +113,7 @@ SPECIAL_YEAR = {
     "Tom & Jerry: A Nutcracker Tale": 2007,
 }
 # series whose IMDb entry needs a year to find the right one (title shown without it)
-SERIES_YEAR = {"The New Adventures of Flash Gordon": 1979}
+SERIES_YEAR = {"The New Adventures of Flash Gordon": 1979, "Richie Rich": 1980}   # 1980 Hanna-Barbera, not the 2015 sitcom
 EMPTY_RETRY = 0              # a lookup that found nothing is never reused: tried again on every run
 # Our own descriptions - win over every lookup, and replace any existing <desc>.
 # Same text is used on CCN (Whiplash generate.py FIXED_DESC).
@@ -427,6 +427,8 @@ def resolve(title, mins):
         return f"{base} ({yr})", desc                   # specials carry their year, like films
     film = mins >= 60 and base not in NOT_FILM
     key = f"{'movie' if film else 'series'}|{base}"
+    if not film and base in SERIES_YEAR:
+        key += f"|{SERIES_YEAR[base]}"                  # year-pinned: don't reuse an older wrong match
     ent = cache.get(key)
     if ent and time.time() - ent.get("t", 0) < (TTL if _good(ent.get("desc")) else EMPTY_RETRY):
         return ent["show"], ent["desc"]
