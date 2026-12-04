@@ -80,6 +80,7 @@ FILM_YEAR = {
     "My Little Pony: Equestria Girls – Rainbow Rocks": 2014,
     "My Little Pony: Equestria Girls – Friendship Games": 2015,
     "It's the Great Pumpkin, Charlie Brown": 1966,
+    "A Johnny Bravo Christmas": 2001,     # Johnny Bravo S03 E18, shown as a dated special
 }
 # long slots that are series, not films
 NOT_FILM = {"The New Scooby-Doo Movies", "Sign Off", "MGM", "MGM Cartoons"}
@@ -90,7 +91,27 @@ LOOKUP = {
     "Tom and Jerry": "Tom and Jerry", "Looney Tunes": "Looney Tunes",
     "The Rocky and Bullwinkle Show": "Rocky and His Friends",
     "Pink Panther and Pals": "Pink Panther and Pals",
+    "Dr. Seuss' The Cat in the Hat": "The Cat in the Hat",
+    "The New Adventures of Flash Gordon": "Flash Gordon",
+    "He-Man & She-Ra: A Christmas Special": "He-Man and She-Ra: A Christmas Special",
 }
+# Half-hour TV specials (and odd short series) aired in 30-min slots: the year steers the
+# lookup to the right one. Titles stay as aired; only the description is filled.
+SPECIAL_YEAR = {
+    "A Garfield Christmas": 1987, "Garfield's Thanksgiving": 1989,
+    "A Charlie Brown Thanksgiving": 1973, "Dr. Seuss' The Cat in the Hat": 1971,
+    "Dr. Seuss on the Loose": 1973, "Daisy-Head Mayzie": 1995,
+    "The Grinch Grinches the Cat in the Hat": 1982, "Yogi's Ark Lark": 1972,
+    "Yogi Bear's All Star Comedy Christmas Caper": 1982, "Merry Madagascar": 2009,
+    "The Thanksgiving That Almost Wasn't": 1972, "Bugs Bunny's Thanksgiving Diet": 1979,
+    "Casper's First Christmas": 1979, "He-Man & She-Ra: A Christmas Special": 1985,
+    "A Flintstone Family Christmas": 1993, "12 Tiny Christmas Tales": 2001,
+    "Cabbage Patch Kids' First Christmas": 1984, "Christmas Comes to Pac-Land": 1982,
+    "The Smurfs Christmas Special": 1982, "'Tis the Season to Be Smurfy": 1987,
+    "Scooby-Doo! Haunted Holidays": 2012, "The Town Santa Forgot": 1993,
+    "Tom & Jerry: A Nutcracker Tale": 2007, "The New Adventures of Flash Gordon": 1979,
+}
+EMPTY_RETRY = 3 * 86400      # a lookup that found nothing is tried again after 3 days (not 60)
 # Our own descriptions - win over every lookup, and replace any existing <desc>.
 # Same text is used on CCN (Whiplash generate.py FIXED_DESC).
 _TJ = ("Tom the cat and Jerry the mouse are frenemies whose small squabbles spiral into "
@@ -150,6 +171,14 @@ FIXED_DESC = {
     "Augie Doggie and Doggie Daddy": "The domestic adventures of Doggie Daddy, a single-parent dog raising his "
                    "son, Augie Doggie. Augie sometimes gets his dear old dad in trouble, but the love between "
                    "father and son usually wins out.",
+    # Boomerang Zoo: an old Boomerang block, not a show - nothing to look up
+    "Boomerang Zoo": ("Step right up to the Boomerang Zoo, where the classic cartoon critters roam free: "
+                      "bears, gorillas, gators, hippos and more from Hanna-Barbera's menagerie, all in one "
+                      "wild hour.\n\nPlease don't feed the animals."),
+    "A Johnny Bravo Christmas": ("On Christmas Eve, Johnny realizes he forgot to mail his and Momma's wish "
+                                 "lists to Santa. To make sure he gets all the \"free stuff\" he's been "
+                                 "looking forward to, Johnny heads to the North Pole himself, has the holiday "
+                                 "adventure of a lifetime and learns the true meaning of Christmas."),
     # Top Cat (Jpuffle5, CN Classic, Boomerang Reborn) - Taqi's write-up
     "Top Cat": "Top Cat, known as T.C. to his friends, is the fast-talking, streetwise leader of an alley cat "
                "gang in New York City's Hoagy's Alley. Constantly chasing get-rich-quick schemes, he clashes "
@@ -338,6 +367,23 @@ def series_rest(name):
     return tmdb_plot(name, "tv") or tvmaze_plot(name) or tvdb_plot(name)
 
 
+def special_plot(name, year=None):
+    """A TV special is filed as a movie (or TV movie) on IMDb/TMDB, not a series."""
+    for nm in dict.fromkeys([name, name.replace(" & ", " and ")]):
+        if year:
+            r = omdb_find(nm, "movie", year)
+            if r is None: return ""
+            if r.get("plot"): return r["plot"]
+        j = omdb(t=nm, type="movie", plot="short")
+        if j is None: return ""
+        if j.get("Response") == "True" and norm(j.get("Title", "")) == norm(nm) \
+                and j.get("Plot") not in (None, "N/A"):
+            return j["Plot"].strip()
+        d = tmdb_plot(nm, "movie", year)
+        if d: return d
+    return ""
+
+
 def norm(s):
     return re.sub(r"[^a-z0-9]", "", s.lower())
 
@@ -347,11 +393,12 @@ def resolve(title, mins):
     Scooby-Doo air both as a 30-min series and as a film)."""
     base = YEAR_RE.sub("", title)                       # already has (Year) from an earlier run
     if base in NO_LOOKUP or base in FIXED_DESC:         # our own text covers it - no lookup
-        return base, FIXED_DESC.get(base, "")
+        yr = FILM_YEAR.get(base)                        # dated specials keep their (Year)
+        return (f"{base} ({yr})" if yr and base not in NO_LOOKUP else base), FIXED_DESC.get(base, "")
     film = mins >= 60 and base not in NOT_FILM
     key = f"{'movie' if film else 'series'}|{base}"
     ent = cache.get(key)
-    if ent and time.time() - ent.get("t", 0) < TTL:
+    if ent and time.time() - ent.get("t", 0) < (TTL if ent.get("desc") else EMPTY_RETRY):
         return ent["show"], ent["desc"]
     name, known = LOOKUP.get(base, base), FILM_YEAR.get(base)
     show, desc = base, ""
@@ -373,9 +420,12 @@ def resolve(title, mins):
         if film and not desc:
             desc = tmdb_plot(name, "movie", known)
     if not film:
-        r = omdb_find(name, "series")
+        yr = SPECIAL_YEAR.get(base)
+        r = omdb_find(name, "series", yr)
         if r is None: return base, ""
-        desc = r.get("plot", "") or series_rest(name)
+        desc = r.get("plot", "") or series_rest(name) or special_plot(name, yr)
+    if film and not desc:
+        desc = special_plot(name, known)
     cache[key] = {"t": time.time(), "show": show, "desc": desc}
     return show, desc
 
