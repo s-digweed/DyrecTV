@@ -298,6 +298,11 @@ def omdb(**q):
         return None
     if "limit" in str(j.get("Error", "")).lower():
         left = 0; return None
+    plot = (j.get("Plot") or "").rstrip()
+    if q.get("plot") != "full" and plot.endswith(("...", "\u2026")) and j.get("imdbID"):
+        f = omdb(i=j["imdbID"], plot="full") or {}           # IMDb cuts long short plots mid-word
+        full = (f.get("Plot") or "").strip()
+        j["Plot"] = full if full and full != "N/A" and not full.endswith(("...", "\u2026")) else "N/A"
     return j
 
 
@@ -373,6 +378,11 @@ def series_rest(name):
     return tmdb_plot(name, "tv") or tvmaze_plot(name) or tvdb_plot(name)
 
 
+def _good(desc):
+    """a cached description worth reusing: not blank, not cut off with '...'"""
+    return bool(desc) and not desc.rstrip().endswith(("...", "\u2026"))
+
+
 def special_plot(name, year=None):
     """A TV special is filed as a movie (or TV movie) on IMDb/TMDB, not a series."""
     for nm in dict.fromkeys([name, name.replace(" & ", " and ")]):
@@ -405,7 +415,9 @@ def resolve(title, mins):
         key = f"special|{base}"                         # (a series search finds the wrong show,
         ent = cache.get(key)                            #  e.g. The Cat in the Hat Knows a Lot About That!)
         name, yr = LOOKUP.get(base, base), SPECIAL_YEAR[base]
-        if ent and time.time() - ent.get("t", 0) < (TTL if ent.get("desc") else EMPTY_RETRY):
+        if ent and time.time() - ent.get("t", 0) < (TTL if _good(ent.get("desc")) else EMPTY_RETRY):
+            return f"{base} ({yr})", ent["desc"]
+        if ent and (not OMDB_KEY or left <= 0):
             return f"{base} ({yr})", ent["desc"]
         desc = special_plot(name, yr)
         if not desc:
@@ -416,7 +428,9 @@ def resolve(title, mins):
     film = mins >= 60 and base not in NOT_FILM
     key = f"{'movie' if film else 'series'}|{base}"
     ent = cache.get(key)
-    if ent and time.time() - ent.get("t", 0) < (TTL if ent.get("desc") else EMPTY_RETRY):
+    if ent and time.time() - ent.get("t", 0) < (TTL if _good(ent.get("desc")) else EMPTY_RETRY):
+        return ent["show"], ent["desc"]
+    if ent and (not OMDB_KEY or left <= 0):             # can't look up now: keep what we had (title year too)
         return ent["show"], ent["desc"]
     name, known = LOOKUP.get(base, base), FILM_YEAR.get(base)
     show, desc = base, ""
@@ -453,7 +467,9 @@ def resolve_cn(title, mins):
     there is usually two episodes), films only when OMDb has no show by that name."""
     key = f"cn|{title}"
     ent = cache.get(key)
-    if ent and time.time() - ent.get("t", 0) < TTL:
+    if ent and time.time() - ent.get("t", 0) < (TTL if _good(ent.get("desc")) else EMPTY_RETRY):
+        return ent["desc"]
+    if ent and (not OMDB_KEY or left <= 0):
         return ent["desc"]
     name = LOOKUP.get(title, YEAR_RE.sub("", title))
     r = omdb_find(name, "series")
@@ -508,7 +524,9 @@ def resolve_ax(title, mins):
     """Animax: description only. '(YYYY)' pins the year; a film is 80+ min with a year."""
     key = f"ax|{title}"
     ent = cache.get(key)
-    if ent and time.time() - ent.get("t", 0) < TTL:
+    if ent and time.time() - ent.get("t", 0) < (TTL if _good(ent.get("desc")) else EMPTY_RETRY):
+        return ent["desc"]
+    if ent and (not OMDB_KEY or left <= 0):
         return ent["desc"]
     look = AX_LOOKUP.get(title, title)
     ym = re.search(r"\((19|20)\d\d\)", look)
@@ -532,7 +550,8 @@ def resolve_ax(title, mins):
 
 
 # slips in looked-up text, fixed on the way out
-DESC_FIX = {"Alex, Marty, Gloria, Melvin": "Alex, Marty, Gloria, Melman", "Alvin trys": "Alvin tries"}
+DESC_FIX = {"Alex, Marty, Gloria, Melvin": "Alex, Marty, Gloria, Melman", "Alvin trys": "Alvin tries",
+            "Simon trys": "Simon tries"}
 
 
 def set_desc(p, te, desc, force=False):
@@ -596,7 +615,11 @@ def main():
             if base in FIXED_DESC:
                 set_desc(p, te, FIXED_DESC[base], force=True)
             elif desc:
-                set_desc(p, te, desc)
+                set_desc(p, te, desc, force=True)       # the file keeps earlier runs' text: newer lookup wins
+        de = p.find("desc")
+        if de is not None and de.text:                  # slips fixed in text already in the file too
+            for _bad, _good in DESC_FIX.items():
+                de.text = de.text.replace(_bad, _good)
         if p.find("desc") is not None:
             descs += 1
     if not (cn or ax):
