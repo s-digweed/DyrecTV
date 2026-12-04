@@ -2085,9 +2085,9 @@
   "t": 1796307083.0162387
  },
  "series|A Scooby-Doo Christmas": {
-  "desc": "",
+  "desc": "On the way to Daphne's relatives' condominium, the Mystery Inc. gang detours through the town of Winter Hollow, where the vengeful Headless Snowman has destroyed the town's Christmas spirit.",
   "show": "A Scooby-Doo Christmas",
-  "t": 1796307081.8833272
+  "t": 1796352980.8763163
  },
  "series|Alvin and the Chipmunks": {
   "desc": "Three chipmunk brothers, Alvin, Simon, and Theodore are adopted by human, Dave.",
@@ -2675,9 +2675,9 @@
   "t": 1794067315.0050366
  },
  "series|Tom & Jerry: Santa's Little Helpers": {
-  "desc": "",
+  "desc": "An all-new holiday special, Santa’s Little Helpers has Jerry and Tuffy living the good life in Santa’s workshop until the unfortunate day in which Tom is rescued by the Clause family. With Tom in the house, merry mayhem ensues at the North Pole, but when the dust settles, the destructive duo needs to work together to save Christmas and learn the true meaning of friendship.",
   "show": "Tom & Jerry: Santa's Little Helpers",
-  "t": 1796307080.514461
+  "t": 1796352979.8763845
  },
  "series|Tom and Jerry": {
   "desc": "A weekly Saturday (later Sunday) Morning repackaged compilation with new wraparounds featuring two Tom and Jerry cartoons sandwiching other MGM animated theatrical shorts.",
@@ -2748,5 +2748,115 @@
   "desc": "Yogi and the gang go on treasure hunts all around the world, as assigned by Top Cat. They travel on board their ship, the S.S. Jelly Roger. Dick Dastardly and Muttley follow them with their ship, the S.S. Dirty Tricks, and try to ...",
   "show": "Yogi's Treasure Hunt",
   "t": 1794067314.356103
+ },
+ "special|'Tis the Season to Be Smurfy": {
+  "desc": "The Smurfs set out to help out an elderly human couple.",
+  "show": "'Tis the Season to Be Smurfy (1987)",
+  "t": 1796352980.9642978
+ },
+ "special|12 Tiny Christmas Tales": {
+  "desc": "A grandmother tells increasing bizarre stories of Christmas to her three grandchildren. The stories are based on eight-panel sequences from Christmas cards Plympton began drawing for his parents in 1964. The segments of the shortf...",
+  "show": "12 Tiny Christmas Tales (2001)",
+  "t": 1796352977.994206
+ },
+ "special|A Charlie Brown Thanksgiving": {
+  "desc": "Peppermint Patty invites herself and her friends over to Charlie Brown's for Thanksgiving, and with Linus, Snoopy, and Woodstock, he attempts to throw together a Thanksgiving dinner.",
+  "show": "A Charlie Brown Thanksgiving (1973)",
+  "t": 1796352977.65747
+ },
+ "special|A Flintstone Family Christmas": {
+  "desc": "Fred and Wilma try to teach values to a wayward boy.",
+  "show": "A Flintstone Family Christmas (1993)",
+  "t": 1796352977.917248
+ },
+ "special|A Garfield Christmas": {
+  "desc": "Garfield, Jon, and Odie go to Jon's grandmother's house for Christmas, where Garfield finds a present for Grandma.",
+  "show": "A Garfield Christmas (1987)",
+  "t": 1796352981.124302
+ },
+ "special|Cabbage Patch Kids' First Christmas": {
+  "desc": "The Cabbage Patch Kids go to the big city so that they can find the Christmas Spirit.",
+  "show": "Cabbage Patch Kids' First Christmas (1984)",
+  "t": 1796352978.0746531
+ },
+ "special|Casper's First Christmas": {
+  "desc": "Yogi Bear, Boo Boo, Huckleberry Hound and more Hanna-Barbera characters get lost and decide to spend Christmas by vising Casper, the friendly ghost. But soon they encounter a not-so-friendly ghost.",
+  "show": "Casper's First Christmas (1979)",
+  "t": 1796352977.83998
+ },
+ "special|Christmas Comes to Pac-Land": {
+  "desc": "Pac-Man and friends try to help Santa fix his sleigh and save Christmas!",
+  "show": "Christmas Comes to Pac-Land (1982)",
+  "t": 1796352978.4606106
+ },
+ "special|Daisy-Head Mayzie": {
+  "desc": "The Cat in the Hat (the most famous Dr. Seuss character) narrates a story about a girl named Mayzie McGrew, who mysteriously has a daisy growing from her head. This happens during school hours, so she's ridiculed by her friends, a...",
+  "show": "Daisy-Head Mayzie (1995)",
+  "t": 1796352976.8321152
+ },
+ "special|Dr. Seuss on the Loose": {
+  "desc": "Three Dr. Seuss stories hosted by the Cat in the Hat.",
+  "show": "Dr. Seuss on the Loose (1973)",
+  "t": 1796352976.7529836
+ },
+ "special|Dr. Seuss' The Cat in the Hat": {
+  "desc": "A red and white-striped top-hatted cat visits two children left home alone.",
+  "show": "Dr. Seuss' The Cat in the Hat (1971)",
+  "t": 1796352976.995323
+ },
+ "special|Garfield's Thanksgiving": {
+  "desc": "Jon falls for Garfield's veterinarian--who puts Garfield on a diet--and invites her to Thanksgiving dinner.",
+  "show": "Garfield's Thanksgiving (1989)",
+  "t": 1796352977.7617302
+ },
+ "special|He-Man & She-Ra: A Christmas Special": {
+  "desc": "He-Man and She-Ra join together to stop Horde Prime from ruining Christmas for some Earth children stranded on Eternia.",
+  "show": "He-Man & She-Ra: A Christmas Special (1985)",
+  "t": 1796352977.4927368
+ },
+ "special|Merry Madagascar": {
+  "desc": "When Santa and his reindeer crash onto Madagascar it's up to Alex, Marty, Gloria, Melvin and the penguins to save Christmas.",
+  "show": "Merry Madagascar (2009)",
+  "t": 1796352976.6761866
+ },
+ "special|Scooby-Doo! Haunted Holidays": {
+  "desc": "An evil snowman comes to life threatening to shut down as toy store. Scooby and the gang to the rescue",
+  "show": "Scooby-Doo! Haunted Holidays (2012)",
+  "t": 1796352979.9529471
+ },
+ "special|The Grinch Grinches the Cat in the Hat": {
+  "desc": "The Grinch leaves home in a foul mood, looking for trouble. He runs into the Cat in the Hat and decides to make the cat's life unbearable.",
+  "show": "The Grinch Grinches the Cat in the Hat (1982)",
+  "t": 1796352976.918262
+ },
+ "special|The Smurfs Christmas Special": {
+  "desc": "At Christmas, the Smurfs and Gargamel cross paths with two children and a stranger out to kidnap them. Can the magic of Christmas prevail?",
+  "show": "The Smurfs Christmas Special (1982)",
+  "t": 1796352978.5453036
+ },
+ "special|The Thanksgiving That Almost Wasn't": {
+  "desc": "A talking squirrel must save the holiday by rescuing a young Pilgrim boy and a young Native American boy that has gone missing in the woods on Thanksgiving day.",
+  "show": "The Thanksgiving That Almost Wasn't (1972)",
+  "t": 1796352977.5785873
+ },
+ "special|The Town Santa Forgot": {
+  "desc": "A spoiled brat sends a very long list to Santa Claus who misdelivers the gifts to a town with the same name as the boy, who learns it's better to give than receive.",
+  "show": "The Town Santa Forgot (1993)",
+  "t": 1796352981.048596
+ },
+ "special|Tom & Jerry: A Nutcracker Tale": {
+  "desc": "Tom and his army of stray cats take over Jerry's magical kingdom of living toys. Chased by Tom and his cronies, Jerry must find the Toymaker and get help to win his kingdom back before sunrise when the window of opportunity closes.",
+  "show": "Tom & Jerry: A Nutcracker Tale (2007)",
+  "t": 1796352978.800367
+ },
+ "special|Yogi Bear's All Star Comedy Christmas Caper": {
+  "desc": "In this Christmas Special, Yogi escapes from Jellystone and hides out in a department store, posing as the Store's Santa. He helps a little girl to rediscover her faith in Christmas.",
+  "show": "Yogi Bear's All Star Comedy Christmas Caper (1982)",
+  "t": 1796352977.0837677
+ },
+ "special|Yogi's Ark Lark": {
+  "desc": "Yogi, Boo Boo and many of his friends including Huckleberry Hound, Snagglepuss, Magilla Gorilla among others decide to build an ark to look for the mythical Perfect Place which is peaceful and hasn't been affected by man and pollution. They hire the Jellystone's janitor Noah Smith to act as captain and travel throughout the world looking for such a place. Even though they think every place they land is a \"Perfect place\", they soon find out that there is definitely no place like home.",
+  "show": "Yogi's Ark Lark (1972)",
+  "t": 1796352977.415672
  }
 }
