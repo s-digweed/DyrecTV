@@ -1,8 +1,8 @@
 # ============================================================
-# DESCRIPTION REPORT  (2026-12-03 01:36 UTC)
-#   episode-specific: 943
-#   fixed show-blurb: 22  (hand-supplied, intentional)
-#   generic (blurb) : 74
+# DESCRIPTION REPORT  (2026-12-04 03:55 UTC)
+#   episode-specific: 912
+#   fixed show-blurb: 19  (hand-supplied, intentional)
+#   generic (blurb) : 78
 #   none            : 4
 # These programmes do NOT have an episode-specific description.
 # Reason is given after each line, with the feed episodeNumber
@@ -12,10 +12,12 @@
 # ============================================================
     ("5 Centimeters Per Second (2025)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("A Scooby Doo Christmas", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
+    ("Batman Beyond Return of the Joker (2000)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Big O", "R.D."): "",   # epNum=13  no S/E resolved -> show-level blurb
     ("Birdman and the Galaxy Trio", "Murro, the Maurauder"): "",   # epNum=37  pinned cartoon: no synopsis supplied for this segment
     ("Broly - Second Coming", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Cyborg 009", "Black Ghost"): "",   # epNum=38  no S/E resolved -> show-level blurb
+    ("Cyborg 009", "The New Assassins (Mutant Warriors Arc)"): "",   # epNum=39  no S/E resolved -> show-level blurb
     ("Cyborg 009 Christmas Eve Mirage", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("Dexter's Laboratory", "Pain In The Mouth"): "",   # epNum=137  no S/E resolved -> show-level blurb
     ("Dragon Ball Z", "The Terror of Mr. Buu"): "",   # epNum=220  no S/E resolved -> show-level blurb
@@ -27,7 +29,6 @@
     ("Ghost in the Shell", "SA: Chinks in the Armor of the Heart - Ag2O"): "",   # epNum=16  no S/E resolved -> show-level blurb
     ("Ghost in the Shell", "SA: The True Reason For The Unfinished Love Affair - ANGELS' SHARE"): "",   # epNum=17  no S/E resolved -> show-level blurb
     ("Ghost in the Shell", "SA: Time of the Machines - MACHINES DESIRANTES"): "",   # epNum=15  no S/E resolved -> show-level blurb
-    ("Girls Und Panzer", "It's a Fierce Battle!"): "",   # epNum=11  no S/E resolved -> show-level blurb
     ("Girls Und Panzer", "This Fight Won't Be Dismissed! (Finale)"): "",   # epNum=12  no S/E resolved -> show-level blurb
     ("Initial D: First Stage", "Eight-Six Versus Eight-Six! Spiritual Battle!"): "",   # epNum=40  no S/E resolved -> show-level blurb
     ("Initial D: First Stage", "The Eight-Six Turbo Declares War"): "",   # epNum=38  no S/E resolved -> show-level blurb
@@ -35,9 +36,11 @@
     ("Iron Man", "The Cliffs of Doom!, The False Captain America, The Unmasking"): "",   # epNum=10  no S/E resolved -> show-level blurb
     ("Jumanji (1995)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Lupin the Third: Part II", "Emmanuelle in Bangkok"): "",   # epNum=52  no S/E resolved -> show-level blurb
-    ("Lupin the Third: Part II", "The Second Time Around - Part One"): "",   # epNum=50  no S/E resolved -> show-level blurb
+    ("Lupin the Third: Part II", "I Melt with You"): "",   # epNum=53  no S/E resolved -> show-level blurb
     ("Lupin the Third: Part II", "The Second Time Around - Part Two"): "",   # epNum=51  no S/E resolved -> show-level blurb
-    ("Sailor Moon", "Fight to the Finish"): "",   # epNum=10  no S/E resolved -> show-level blurb
-    ("Sailor Moon", "Match Point for Sailor Moon"): "",   # epNum=11  no S/E resolved -> show-level blurb
-    ("Voltron", "Bad Birthday Party"): "",   # epNum=12  no S/E resolved -> show-level blurb
+    ("Sailor Moon", "An Unnatural Phenomena"): "",   # epNum=12  no S/E resolved -> show-level blurb
+    ("Sailor Moon", "Shutter Bugged"): "",   # epNum=14  no S/E resolved -> show-level blurb
+    ("Sailor Moon", "Wedding Day Blues"): "",   # epNum=13  no S/E resolved -> show-level blurb
+    ("Voltron", "Yurak Gets His Pink Slip"): "",   # epNum=14  no S/E resolved -> show-level blurb
     ("What Would You Do? (1991)", "Juggling"): "",   # epNum=14  S/E set but no DB/OMDb/TAM episode overview
+    ("What Would You Do? (1991)", "Kiss a Frog or Kiss a Snake"): "",   # epNum=15  S/E set but no DB/OMDb/TAM episode overview
