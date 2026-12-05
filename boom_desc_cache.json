@@ -329,7 +329,7 @@
  },
  "cn|.hack//SIGN (and friends)": {
   "desc": "",
-  "t": 1796461465.2065935
+  "t": 1796490035.1629422
  },
  "cn|2 Stupid Dogs/Super Secret Secret Squirrel": {
   "desc": "“Two Stupid Dogs” follows the lives of two dogs: the overly excited Little Dog (the dachshund) and easy-paced Big Dog (the sheepdog). These crazy canines don't know how to fit in the world, and they definitely don't have any know-how. They often find themselves in commonplace situations (going to the drive-in, walking through the mall, working on the farm), some not so common situations (stuck on a space shuttle, a contestant on a game show, getting mistaken for the prime minister) and even in some familiar situations (little red riding hood, Noah's ark, and Hanzel and Gretel). But no matter the situation, their stupidity usually leads them to calamitous results.",
@@ -685,7 +685,7 @@
  },
  "cn|Dragon Ball Z: Ocean Dub": {
   "desc": "",
-  "t": 1796461445.367937
+  "t": 1796490006.2539475
  },
  "cn|Dragonball": {
   "desc": "Dragonball Gohanverse is a web-animated series based on the Dragon Ball franchise, created by Daitomodachi. It revolves around Emo Gohan, a depressed, foul-mouthed and hard-drinking version of Gohan from Universe 7DT.",
@@ -1353,7 +1353,7 @@
  },
  "cn|Scary Godmother": {
   "desc": "",
-  "t": 1796461455.7375789
+  "t": 1796490021.524403
  },
  "cn|Scooby-Doo and Scrappy-Doo": {
   "desc": "The adventures of the mystery solving dog and his nephew.",
@@ -1585,7 +1585,7 @@
  },
  "cn|The Grim & Evil Show": {
   "desc": "",
-  "t": 1796461464.6880448
+  "t": 1796490034.4240243
  },
  "cn|The Grim Adventures of Billy and Mandy": {
   "desc": "The exploits of the Grim Reaper, who has been forced into being the best friend of two children. A spin-off of the show Grim & Evil.",
@@ -1829,6 +1829,11 @@
   "show": "Alvin and the Chipmunks Meet Frankenstein (1999)",
   "t": 1796354205.3164067
  },
+ "movie|Bah, Humduck! A Looney Tunes Christmas": {
+  "desc": "In this adaptation of Charles Dickens' A Christmas Carol, Daffy Duck is the greedy proprietor of the Lucky Duck Mega-Mart and all he can think about is the money to be made during the holiday season.",
+  "show": "Bah, Humduck! A Looney Tunes Christmas",
+  "t": 1796489945.8701534
+ },
  "movie|Boomerang Zoo": {
   "desc": "",
   "show": "Boomerang Zoo",
@@ -1873,6 +1878,11 @@
   "desc": "Cooler has resurrected himself as a robot and is enslaving the people of New Namek. Goku and the gang must help.",
   "show": "Dragon Ball Z: The Return of Cooler (2002)",
   "t": 1794577809.0325663
+ },
+ "movie|Elf": {
+  "desc": "A man raised by Santa's elves travels from the North Pole to New York City to meet his biological father, who doesn't know he exists and is in desperate need of some Christmas spirit.",
+  "show": "Elf (2003)",
+  "t": 1796489945.954278
  },
  "movie|Evan Almighty": {
   "desc": "God contacts Congressman Evan Baxter and tells him to build an ark in preparation for a great flood.",
@@ -2202,7 +2212,7 @@
  "series|Dr. Seuss' How the Grinch Stole Christmas!": {
   "desc": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
   "show": "Dr. Seuss' How the Grinch Stole Christmas!",
-  "t": 1796461404.1996846
+  "t": 1796489944.6861799
  },
  "series|Dr. Seuss' The Cat in the Hat": {
   "desc": "The Cat in the Hat is back -- and this time, he's teaching Sally and her brother, Nick, some awfully nifty things to think about!",
@@ -2243,6 +2253,11 @@
   "desc": "A living snowman and a little girl struggle to elude a greedy magician who is after the snowman's magic hat.",
   "show": "Frosty the Snowman",
   "t": 1796412688.7836123
+ },
+ "series|Frosty's Winter Wonderland": {
+  "desc": "Frosty's kind of lonely, so the kids think of making him a wife, Crystal. But will Jack Frost let them be happy?",
+  "show": "Frosty's Winter Wonderland",
+  "t": 1796489946.8583186
  },
  "series|Galtar and the Golden Lance": {
   "desc": "Searching for the vile Tormak, the despot responsible for the deaths of his parents, Galtar aligned himself with beautiful princess Goleeta and her feisty younger telekinetic brother Zorn. Goleeta and Zorn also had a score to settle with Tormack, who'd stolen Goleeta's magical golden shield. Tormak in turn coveted Galtar's equally magical double-edged golden lance, for whosoever possessed both lance and shield would be all-powerful.",
