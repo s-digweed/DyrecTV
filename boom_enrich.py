@@ -185,6 +185,9 @@ FIXED_DESC = {
                                  "lists to Santa. To make sure he gets all the \"free stuff\" he's been "
                                  "looking forward to, Johnny heads to the North Pole himself, has the holiday "
                                  "adventure of a lifetime and learns the true meaning of Christmas."),
+    # Richie Rich: the 1980 Hanna-Barbera cartoon (lookups kept finding the 2015 sitcom)
+    "Richie Rich": ("The world's richest boy uses his fortune, gadgets, and friends to stop criminals, "
+                    "thwart his rival cousin, and go on global adventures."),
     # Top Cat (Jpuffle5, CN Classic, Boomerang Reborn) - Taqi's write-up
     "Top Cat": "Top Cat, known as T.C. to his friends, is the fast-talking, streetwise leader of an alley cat "
                "gang in New York City's Hoagy's Alley. Constantly chasing get-rich-quick schemes, he clashes "
