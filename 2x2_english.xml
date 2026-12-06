@@ -1506,13 +1506,90 @@ Check the latest in 2x2 news on our Discord server.</desc>
 
 Check the latest in 2x2 news on our Discord server.</desc>
   </programme>
-  <programme start="20261211160000 +0000" stop="20261212040000 +0000" channel="2x2_english">
+  <programme start="20261211160000 +0000" stop="20261212000000 +0000" channel="2x2_english">
     <title lang="en">DO NOT DISTURB!</title>
     <desc lang="en">2x2's resting now.
 
 Check the latest in 2x2 news on our Discord server.</desc>
   </programme>
-  <programme start="20261212040000 +0000" stop="20261212160000 +0000" channel="2x2_english">
+  <programme start="20261212000000 +0000" stop="20261212003000 +0000" channel="2x2_english">
+    <title lang="en">Adventure Time</title>
+    <sub-title lang="en">The Chamber of Frozen Blades / Her Parents</sub-title>
+    <desc lang="en">Whilst the Ice King goes out to take Gunther to the hospital, Finn and Jake decide to sneak inside his lair and flex their ninja skills. / Jake's relationship with Lady Rainicorn is in danger when he promises to meet with her parents, as both species had a long history of war with each other. However, thanks to Jake's shape-shifting powers, they mistake the dog as one of their own, but for how long?</desc>
+    <episode-num system="onscreen">S02 E11-E12</episode-num>
+  </programme>
+  <programme start="20261212003000 +0000" stop="20261212010000 +0000" channel="2x2_english">
+    <title lang="en">The Powerpuff Girls</title>
+    <sub-title lang="en">Slave the Day / Los Dos Mojos</sub-title>
+    <desc lang="en">Big Billy from the Gang Green Gang gets saved from the train tracks by The Powerpuff Girls. Now he becomes their slave for life. / Bubbles gets hit on the head by Mojo and gets amnesia.</desc>
+    <episode-num system="onscreen">S02 E06</episode-num>
+    <episode-num system="xmltv_ns">1.5.</episode-num>
+  </programme>
+  <programme start="20261212010000 +0000" stop="20261212013000 +0000" channel="2x2_english">
+    <title lang="en">One Piece - East Blue</title>
+    <sub-title lang="en">Explosion! Fishman Arlong's Fierce Assault From the Sea!</sub-title>
+    <desc lang="en">Nami's courage ignites the crew as Luffy smashes Arlong's chart room, erasing years of her bondage; the tyrant falls and Cocoyashi is finally liberated.</desc>
+    <episode-num system="onscreen">S01 E42</episode-num>
+    <episode-num system="xmltv_ns">0.41.</episode-num>
+  </programme>
+  <programme start="20261212013000 +0000" stop="20261212020000 +0000" channel="2x2_english">
+    <title lang="en">One Piece - East Blue</title>
+    <sub-title lang="en">End of the Fishman Empire! Nami's My Friend!</sub-title>
+    <desc lang="en">While the village celebrates freedom, Luffy's first bounty, 30 million berries, arrives, painting a target on the Straw Hats and alerting foes across the seas.</desc>
+    <episode-num system="onscreen">S01 E43</episode-num>
+    <episode-num system="xmltv_ns">0.42.</episode-num>
+  </programme>
+  <programme start="20261212020000 +0000" stop="20261212023000 +0000" channel="2x2_english">
+    <title lang="en">Bob's Burgers</title>
+    <sub-title lang="en">Bad Tina</sub-title>
+    <desc lang="en">Tina pals around with a bad girl.</desc>
+    <episode-num system="onscreen">S02 E08</episode-num>
+    <episode-num system="xmltv_ns">1.7.</episode-num>
+  </programme>
+  <programme start="20261212023000 +0000" stop="20261212030000 +0000" channel="2x2_english">
+    <title lang="en">The Simpsons</title>
+    <desc lang="en">The satiric half-hour adventures of a working-class family in the misfit city of Springfield.</desc>
+  </programme>
+  <programme start="20261212030000 +0000" stop="20261212032500 +0000" channel="2x2_english">
+    <title lang="en">The Venture Bros.</title>
+    <sub-title lang="en">Eeney, Meeney, Miney... Magic!</sub-title>
+    <desc lang="en">Dr. Venture's new experiment has the entire family interested—not to mention trapped inside! The Ventures' strange new neighbor, master of mysticism Dr. Orpheus, may be the only one who can help them escape.</desc>
+    <episode-num system="onscreen">S01 E05</episode-num>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+  </programme>
+  <programme start="20261212032500 +0000" stop="20261212035000 +0000" channel="2x2_english">
+    <title lang="en">Common Side Effects</title>
+    <sub-title lang="en">Amelia &amp; Wyatt</sub-title>
+    <desc lang="en">After being declared dead, Marshall Cuso and Amelia must resolve unfinished business by staying hidden. Francis deals with his supposed loss while facing unexpected changes in the development of Reutical mushrooms.</desc>
+    <episode-num system="onscreen">S01 E08</episode-num>
+    <episode-num system="xmltv_ns">0.7.</episode-num>
+  </programme>
+  <programme start="20261212035000 +0000" stop="20261212041500 +0000" channel="2x2_english">
+    <title lang="en">FLCL</title>
+    <sub-title lang="en">Brittle Bullet</sub-title>
+    <desc lang="en">Love begins to blossom as Nazis, robots, and aliens battle.</desc>
+    <episode-num system="onscreen">S01 E05</episode-num>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+  </programme>
+  <programme start="20261212041500 +0000" stop="20261212044000 +0000" channel="2x2_english">
+    <title lang="en">Fullmetal Alchemist: Brotherhood</title>
+    <sub-title lang="en">Miracle at Rush Valley</sub-title>
+    <desc lang="en">The Elrics, realizing alchemy has yet to unlock the mysteries of creating life, feel powerless when a new friend goes into labor. Winry, however, jumps into action with a young thief named Paninya.</desc>
+    <episode-num system="onscreen">S01 E11</episode-num>
+    <episode-num system="xmltv_ns">0.10.</episode-num>
+  </programme>
+  <programme start="20261212044000 +0000" stop="20261212050500 +0000" channel="2x2_english">
+    <title lang="en">Revolutionary Girl Utena</title>
+    <sub-title lang="en">End of the World</sub-title>
+    <desc lang="en">Utena has decided to follow the letter's instructions and proceeds to the dueling arena to meet her prince.</desc>
+    <episode-num system="onscreen">S01 E38</episode-num>
+    <episode-num system="xmltv_ns">0.37.</episode-num>
+  </programme>
+  <programme start="20261212050500 +0000" stop="20261212053000 +0000" channel="2x2_english">
+    <title lang="en">SpongeBob SquarePants</title>
+    <desc lang="en">The mishaps of a talking sea sponge who works at a fast food restaurant, attends a boating school, and lives in a pineapple under the sea.</desc>
+  </programme>
+  <programme start="20261212053000 +0000" stop="20261212160000 +0000" channel="2x2_english">
     <title lang="en">DO NOT DISTURB!</title>
     <desc lang="en">2x2's resting now.
 
@@ -1590,13 +1667,93 @@ Check the latest in 2x2 news on our Discord server.</desc>
 
 Check the latest in 2x2 news on our Discord server.</desc>
   </programme>
-  <programme start="20261218160000 +0000" stop="20261219040000 +0000" channel="2x2_english">
+  <programme start="20261218160000 +0000" stop="20261219000000 +0000" channel="2x2_english">
     <title lang="en">DO NOT DISTURB!</title>
     <desc lang="en">2x2's resting now.
 
 Check the latest in 2x2 news on our Discord server.</desc>
   </programme>
-  <programme start="20261219040000 +0000" stop="20261219160000 +0000" channel="2x2_english">
+  <programme start="20261219000000 +0000" stop="20261219003000 +0000" channel="2x2_english">
+    <title lang="en">Adventure Time</title>
+    <sub-title lang="en">The Pods / The Silent King</sub-title>
+    <desc lang="en">Finn and Jake discover a box containing three beans. Planting them causes three pods to grow. Two of them are good and one is evil, but which is which? / After defeating an evil king of goblins, Finn finds himself crowned as their new king. Unfortunately, he's bound by the previous king's rules and can't do anything for them.</desc>
+    <episode-num system="onscreen">S02 E13-E14</episode-num>
+  </programme>
+  <programme start="20261219003000 +0000" stop="20261219010000 +0000" channel="2x2_english">
+    <title lang="en">The Powerpuff Girls</title>
+    <sub-title lang="en">A Very Special Blossom / Daylight Savings</sub-title>
+    <desc lang="en">Blossom steals a set of $2000 golf clubs for Father's Day for the Professor. / The Powerpuff Girls save the day before and after their bedtime, and by the time they're at school they always sleep in class. Annoyed by this, Ms. Keane talks to the Professor and he gives them a curfew.</desc>
+    <episode-num system="onscreen">S02 E07</episode-num>
+    <episode-num system="xmltv_ns">1.6.</episode-num>
+  </programme>
+  <programme start="20261219010000 +0000" stop="20261219013000 +0000" channel="2x2_english">
+    <title lang="en">One Piece - East Blue</title>
+    <sub-title lang="en">Setting Out with a Smile! Farewell, Hometown Cocoyashi Village!</sub-title>
+    <desc lang="en">The crew departs Cocoyashi, sharing dreams aboard the newly named Going Merry, unaware that Marine Captain Smoker is already tracking the infamous rookie.</desc>
+    <episode-num system="onscreen">S01 E44</episode-num>
+    <episode-num system="xmltv_ns">0.43.</episode-num>
+  </programme>
+  <programme start="20261219013000 +0000" stop="20261219020000 +0000" channel="2x2_english">
+    <title lang="en">One Piece - East Blue</title>
+    <sub-title lang="en">Bounty! Straw Hat Luffy Becomes Known to the World!</sub-title>
+    <desc lang="en">Stranded and tiny, Buggy teams up with iron-mace Alvida to hunt Luffy, stealing a Loguetown map and setting sail in comically improvised fashion.</desc>
+    <episode-num system="onscreen">S01 E45</episode-num>
+    <episode-num system="xmltv_ns">0.44.</episode-num>
+  </programme>
+  <programme start="20261219020000 +0000" stop="20261219023000 +0000" channel="2x2_english">
+    <title lang="en">Bob's Burgers</title>
+    <sub-title lang="en">Beefsquatch</sub-title>
+    <desc lang="en">Bob is thrilled when he's offered a cooking segment on a local morning show, but when Gene steals the spotlight, the audience loves him more than Bob.</desc>
+    <episode-num system="onscreen">S02 E09</episode-num>
+    <episode-num system="xmltv_ns">1.8.</episode-num>
+  </programme>
+  <programme start="20261219023000 +0000" stop="20261219030000 +0000" channel="2x2_english">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Sweet Seymour Skinner's Baadasssss Song</sub-title>
+    <desc lang="en">Bart accidentally gets Principal Skinner fired on inspection day, with Ned Flanders taking over as his replacement.</desc>
+    <episode-num system="onscreen">S05 E19</episode-num>
+    <episode-num system="xmltv_ns">4.18.</episode-num>
+  </programme>
+  <programme start="20261219030000 +0000" stop="20261219032500 +0000" channel="2x2_english">
+    <title lang="en">The Venture Bros.</title>
+    <sub-title lang="en">Ghosts of the Sargasso</sub-title>
+    <desc lang="en">On a scientific expedition in the Bermuda Triangle, Doc's experimental equipment awakens and possibly enrages the submerged ghost of Major Tom, a test pilot who crashed in an experimental aircraft designed by Doc's father.</desc>
+    <episode-num system="onscreen">S01 E06</episode-num>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+  </programme>
+  <programme start="20261219032500 +0000" stop="20261219035000 +0000" channel="2x2_english">
+    <title lang="en">Common Side Effects</title>
+    <sub-title lang="en">Cliff's Edge</sub-title>
+    <desc lang="en">Marshall discovers what Hildy has been up to, but obstacles remain. Copano and Harrington zero in on Marshall's location.</desc>
+    <episode-num system="onscreen">S01 E09</episode-num>
+    <episode-num system="xmltv_ns">0.8.</episode-num>
+  </programme>
+  <programme start="20261219035000 +0000" stop="20261219042000 +0000" channel="2x2_english">
+    <title lang="en">FLCL</title>
+    <sub-title lang="en">FLCLimax</sub-title>
+    <desc lang="en">The Giant Hand gets a giant hand.</desc>
+    <episode-num system="onscreen">S01 E06</episode-num>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+  </programme>
+  <programme start="20261219042000 +0000" stop="20261219044500 +0000" channel="2x2_english">
+    <title lang="en">Fullmetal Alchemist: Brotherhood</title>
+    <sub-title lang="en">One is All, All is One</sub-title>
+    <desc lang="en">While visiting Izumi, their childhood teacher, the Elrics recall the early difficulties of grasping equivalent exchange. They also discover she shares their intimate knowledge of alchemy's greatest taboo.</desc>
+    <episode-num system="onscreen">S01 E12</episode-num>
+    <episode-num system="xmltv_ns">0.11.</episode-num>
+  </programme>
+  <programme start="20261219044500 +0000" stop="20261219050900 +0000" channel="2x2_english">
+    <title lang="en">Revolutionary Girl Utena</title>
+    <sub-title lang="en">And Someday, Together, We'll Shine</sub-title>
+    <desc lang="en">Utena's once again betrayed by Anthy. With the prince's sword in hand, Akio attempts to open the doors of revolution while the fallen prince contemplates her and Anthy's fate.</desc>
+    <episode-num system="onscreen">S01 E39</episode-num>
+    <episode-num system="xmltv_ns">0.38.</episode-num>
+  </programme>
+  <programme start="20261219050900 +0000" stop="20261219053400 +0000" channel="2x2_english">
+    <title lang="en">SpongeBob SquarePants</title>
+    <desc lang="en">The mishaps of a talking sea sponge who works at a fast food restaurant, attends a boating school, and lives in a pineapple under the sea.</desc>
+  </programme>
+  <programme start="20261219053400 +0000" stop="20261219160000 +0000" channel="2x2_english">
     <title lang="en">DO NOT DISTURB!</title>
     <desc lang="en">2x2's resting now.
 
@@ -1674,13 +1831,97 @@ Check the latest in 2x2 news on our Discord server.</desc>
 
 Check the latest in 2x2 news on our Discord server.</desc>
   </programme>
-  <programme start="20261225160000 +0000" stop="20261226040000 +0000" channel="2x2_english">
+  <programme start="20261225160000 +0000" stop="20261226000000 +0000" channel="2x2_english">
     <title lang="en">DO NOT DISTURB!</title>
     <desc lang="en">2x2's resting now.
 
 Check the latest in 2x2 news on our Discord server.</desc>
   </programme>
-  <programme start="20261226040000 +0000" stop="20261226160000 +0000" channel="2x2_english">
+  <programme start="20261226000000 +0000" stop="20261226003000 +0000" channel="2x2_english">
+    <title lang="en">Adventure Time</title>
+    <sub-title lang="en">Holly Jolly Secrets</sub-title>
+    <desc lang="en">When Finn and Jake dig up a box of old video tapes that once belonged to The Ice King, they host a watch party to try and see if they can decipher a secret hidden within the tapes.</desc>
+    <episode-num system="onscreen">S03 E19</episode-num>
+    <episode-num system="xmltv_ns">2.18.</episode-num>
+  </programme>
+  <programme start="20261226003000 +0000" stop="20261226011400 +0000" channel="2x2_english">
+    <title lang="en">The Powerpuff Girls: 'Twas the Fight Before Christmas (2003)</title>
+    <desc lang="en">Princess tries to steal Christmas from the children of the world, and the Powerpuff Girls come to the rescue.</desc>
+  </programme>
+  <programme start="20261226011400 +0000" stop="20261226014400 +0000" channel="2x2_english">
+    <title lang="en">SpongeBob SquarePants</title>
+    <sub-title lang="en">Christmas Who?</sub-title>
+    <desc lang="en">After SpongeBob learns about the traditions of Christmas, he wants to share the joys of the holiday with all the residents of Bikini Bottom.
+
+Featuring commentary from Stephen Hillenburg and Tom Kenny.</desc>
+    <episode-num system="onscreen">S02 E08</episode-num>
+    <episode-num system="xmltv_ns">1.7.</episode-num>
+  </programme>
+  <programme start="20261226014400 +0000" stop="20261226021400 +0000" channel="2x2_english">
+    <title lang="en">A Charlie Brown Christmas (1965)</title>
+    <desc lang="en">Feeling down about the commercialism of Christmas, Charlie Brown becomes the director of the gang's holiday play. Can he overcome his friends' preference for dancing over acting, find the "perfect" tree, and discover the true meaning of Christmas?</desc>
+  </programme>
+  <programme start="20261226021400 +0000" stop="20261226024400 +0000" channel="2x2_english">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">The Unbearable Blindness of Laying</sub-title>
+    <desc lang="en">Hank's mother brings home her new boyfriend, an affectionate Jewish man named Gary. After Hank sees the two of them having relations, he goes blind.</desc>
+    <episode-num system="onscreen">S02 E11</episode-num>
+    <episode-num system="xmltv_ns">1.10.</episode-num>
+  </programme>
+  <programme start="20261226024400 +0000" stop="20261226031400 +0000" channel="2x2_english">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Simpsons Roasting on an Open Fire</sub-title>
+    <desc lang="en">Homer is forced to become a department store Santa when his Christmas bonus is canceled and Marge spends the rainy-day funds on Bart's tattoo removal.</desc>
+    <episode-num system="onscreen">S01 E01</episode-num>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+  </programme>
+  <programme start="20261226031400 +0000" stop="20261226033900 +0000" channel="2x2_english">
+    <title lang="en">Futurama</title>
+    <sub-title lang="en">Xmas Story</sub-title>
+    <desc lang="en">Fry learns how Christmas has changed and remained the same over the last 1000 years when a Robot Santa terrorizes New New York.</desc>
+    <episode-num system="onscreen">S02 E04</episode-num>
+    <episode-num system="xmltv_ns">1.3.</episode-num>
+  </programme>
+  <programme start="20261226033900 +0000" stop="20261226040400 +0000" channel="2x2_english">
+    <title lang="en">The Boondocks</title>
+    <sub-title lang="en">A Huey Freeman Christmas</sub-title>
+    <desc lang="en">Huey's teacher gives him full creative control over the school's Christmas play.</desc>
+    <episode-num system="onscreen">S01 E07</episode-num>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+  </programme>
+  <programme start="20261226040400 +0000" stop="20261226041500 +0000" channel="2x2_english">
+    <title lang="en">Aqua Teen Hunger Force</title>
+    <sub-title lang="en">Cybernetic Ghost of Christmas Past from the Future</sub-title>
+    <desc lang="en">A robot that claims to be a ghost from the future (or possibly the past) arrives to lecture Carl and the Aqua Teen Hunger Force about how Christmas was celebrated in the past (or possibly the future).</desc>
+    <episode-num system="onscreen">S01 E18</episode-num>
+    <episode-num system="xmltv_ns">0.17.</episode-num>
+  </programme>
+  <programme start="20261226041500 +0000" stop="20261226042900 +0000" channel="2x2_english">
+    <title lang="en">The Venture Bros.</title>
+    <sub-title lang="en">A Very Venture Christmas</sub-title>
+    <desc lang="en">It's Christmas and the Ventures are having their annual party. But the festivities are interrupted by the Dean who accidentally summons a Christmas demon, and the Monarch who plans to blow up the Venture home.</desc>
+    <episode-num system="onscreen">S01 E14</episode-num>
+    <episode-num system="xmltv_ns">0.13.</episode-num>
+  </programme>
+  <programme start="20261226042900 +0000" stop="20261226045400 +0000" channel="2x2_english">
+    <title lang="en">Fullmetal Alchemist: Brotherhood</title>
+    <sub-title lang="en">Beasts of Dublith</sub-title>
+    <desc lang="en">Al is abducted by chimeras led by the seemingly indestructible Homunculus known as Greed. When Ed's rescue attempt falls short, Izumi proves once more that she's got the brothers' best interests in mind.</desc>
+    <episode-num system="onscreen">S01 E13</episode-num>
+    <episode-num system="xmltv_ns">0.12.</episode-num>
+  </programme>
+  <programme start="20261226045400 +0000" stop="20261226051900 +0000" channel="2x2_english">
+    <title lang="en">Fullmetal Alchemist: Brotherhood</title>
+    <sub-title lang="en">Those Who Lurk Underground</sub-title>
+    <desc lang="en">In a violent clash with Greed, King Bradley proves to be a brutal opponent. But the man who finally destroys the Ultimate Shield is more powerful than even the Fuhrer himself.</desc>
+    <episode-num system="onscreen">S01 E14</episode-num>
+    <episode-num system="xmltv_ns">0.13.</episode-num>
+  </programme>
+  <programme start="20261226051900 +0000" stop="20261226065100 +0000" channel="2x2_english">
+    <title lang="en">Tokyo Godfathers (2003)</title>
+    <desc lang="en">On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.</desc>
+  </programme>
+  <programme start="20261226065100 +0000" stop="20261226160000 +0000" channel="2x2_english">
     <title lang="en">DO NOT DISTURB!</title>
     <desc lang="en">2x2's resting now.
 
