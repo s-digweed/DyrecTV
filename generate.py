@@ -37,6 +37,36 @@ WL_CHANNEL_MAP = {
     "C6.1.151.ersatztv.org": ("whiplashbiwi",    "BIWI"),
     "zenith":                ("whiplashzenith",  "ZÉN!TH"),
 }
+# Dec 2026: whiplash.cc's schedule.xml dropped the ErsatzTV ids for plain names.
+# Feed id -> our source key above, plus a display-name fallback for future renames.
+WL_SRC_ALIASES = {
+    "whiplash": "C1.1.146.ersatztv.org", "whiplash2": "C2.1.147.ersatztv.org",
+    "whiplashcinema": "C3.1.148.ersatztv.org", "atlas": "C7.151.ersatztv.org",
+    "windowtv": "C3.147.ersatztv.org", "biwi": "C6.1.151.ersatztv.org",
+}
+WL_NAME_HINTS = [  # (words in the feed's display-name, our source key), most specific first
+    ("whiplash ii", "C2.1.147.ersatztv.org"), ("whiplash 2", "C2.1.147.ersatztv.org"),
+    ("cinema", "C3.1.148.ersatztv.org"), ("atlas", "C7.151.ersatztv.org"),
+    ("window", "C3.147.ersatztv.org"), ("biwi", "C6.1.151.ersatztv.org"),
+    ("zen", "zenith"), ("z\u00e9n", "zenith"), ("whiplash", "C1.1.146.ersatztv.org"),
+]
+
+def _wl_resolve(root):
+    """feed channel id -> our source key, whatever ids the feed uses this week."""
+    out = {k: k for k in WL_CHANNEL_MAP}
+    out.update(WL_SRC_ALIASES)
+    for c in root.findall("channel"):
+        cid = c.get("id")
+        if cid in out:
+            continue
+        name = (c.findtext("display-name") or "").lower()
+        for hint, key in WL_NAME_HINTS:
+            if hint in name:
+                out[cid] = key
+                print(f"  WHIPLASH: new feed id {cid!r} ({name}) matched by name -> {WL_CHANNEL_MAP[key][0]}")
+                break
+    return out
+
 WL_LOGOS = {
     "whiplash":        "https://whiplash.cc/assets/img/channels/whiplash.png",
     "whiplash2":       "https://whiplash.cc/assets/img/channels/whiplash2.png",
@@ -179,10 +209,21 @@ _TOON_DISNEY_DESC = "Timeless theatrical animated shorts from Disney's golden ag
 # Typos in looked-up descriptions (TMDB/IMDb text, cached in desc_cache.json), fixed when written
 DESC_TYPOS = {
     "joumey": "journey",          # The Adam and Joe Show S01 E02 (TMDB)
+    "Seinfeld - Ace And Main Man": "Seinfeld - Ace and Main Man",   # In Living Color S05 E01
+    "Vera De Milo": "Vera DeMilo",                                  # In Living Color (feed spells it both ways)
+    "What If Barbra Streisand was Black?": "What If Barbra Streisand Was Black?",   # In Living Color S04 E24
 }
 
 FIXED_DESC = {
     "Ed, Edd n Eddy's Boo Haw Haw (2005)": "The Eds trick-or-treat on Halloween.",
+    "The Sex Pistols at Winterland (1978)": ("The Sex Pistols' last show of the original era, filmed on January "
+                              "14, 1978, before a sold-out crowd at San Francisco's Winterland Ballroom at the end of "
+                              "their only U.S. tour. Johnny Rotten closes the chaotic night with the infamous sign-off: "
+                              "\"Ever get the feeling you've been cheated?\""),
+    "It's Spring Training, Charlie Brown (1992)": ("Charlie Brown kicks off spring training while there's still "
+                              "snow on the ground. The local hardware store agrees to sponsor the struggling team "
+                              "with new uniforms, but only if they win their first game, and Frieda's little "
+                              "brother Leland may be the key to victory."),
     "Black Flag: Live at The Stone (1984)": ("Hardcore punk pioneers Black Flag tear through a blistering set "
                               "at The Stone in San Francisco, California, captured live in 1984 with Henry Rollins "
                               "on vocals."),
@@ -356,7 +397,14 @@ FIXED_DESC = {
         "An after-school reel of theatrical shorts: Tom and Jerry, Looney Tunes, Tex Avery, Walter Lantz "
         "Cartunes and Fleischer classics, cut with international gems from NFB/ONF Canada and Zagreb Film."
         "\n\n"
-        "Homework can wait.",
+        "Homework can wait.",                 # Dec 2026: off the grid (replaced by Evening Shuffle); kept in case it returns
+    "Streetlight Shorts":                     # feed: "Evening Shuffle", Toon Diggity 6:30-7:30 PM ET (Dec 7 2026 grid)
+        "Last call before the night crew clocks in."
+        "\n\n"
+        "An hour of classic cartoon shorts pulled at random: studio greats, forgotten treasures and a few "
+        "strays that wandered in from faraway places."
+        "\n\n"
+        "No requests.",
     # ── one-off specials ──
     "Bad Religion: Live at the Palladium (2006)":
         "Live at the Palladium is a live concert DVD by the punk band Bad Religion, released in "
@@ -510,20 +558,103 @@ AD02_SYNOPSES = {
 EPISODE_PINS = {
     ("Digimon Adventure 02", 1, 2): ("The Digiteam Complete", AD02_SYNOPSES[2]),   # TMDB name, IMDb synopsis
     ("Digimon Adventure 02", 1, 3): ("A New Digitude", AD02_SYNOPSES[3]),          # TMDB came back empty
+    # Nightmare Ned: TMDB has no episode text (our write-ups from IMDb/TV Guide plots)
+    ("Nightmare Ned", 1, 3): ("Robot Ned", "Ned and his dad build a robot kit, but Dad refuses to read the "
+        "instructions. That night, Ned dreams the robot is introduced as his new brother, and while it charms "
+        "the rest of the family, Ned discovers its real plan and must destroy it before it destroys him."),
+    ("Nightmare Ned", 1, 5): ("Monster Ned", "When Ned tells his class that if he could be anyone, he'd be "
+        "Gorpulon, a Godzilla-like monster, everyone laughs, and he's sent to the corner. In his dream he becomes "
+        "the monster, terrorizing his classmates and battling a giant Abraham Lincoln, William Shakespeare and even "
+        "Florence Henderson."),
+    ("Nightmare Ned", 1, 6): ("Ants", "Ned's dad tries to get him excited about an old ant farm. Bored, Ned "
+        "dozes off and dreams that he and his dad shrink down inside the colony, where Dad falls for the ant "
+        "queen and Ned has to save them both from the ants' obsession with conformity."),
 }
 
 # Eel shows that keep S/E and a description but never show an episode name (sub-title)
-# Sketch shows whose descriptions list sketches with "—" / "•" between them: join with " / "
-SKETCH_SPLIT = {"The Kids in the Hall"}
+# SEGMENT STANDARD for sketch shows: segments joined with " / "; a sentence keeps its period,
+# a bare name doesn't; one period closes the list.
+#   "Intro.Sketches include:   A   Cops In Egypt"  ->  "Intro: A / Cops in Egypt."
+#   "Sketches: — A: x — B: y."                      ->  "A: x. / B: y."
+# In Living Color has its own form (_ilc_split): "Sketches include: A / B / Close featuring X."
+# The feed separates segments with "•", line breaks / runs of spaces, or a spaced dash.
+SKETCH_SPLIT = {"The Kids in the Hall", "The Ben Stiller Show"}
+
+def _segment_case(item):
+    """Bare sketch names get title-case small words ('Cops In Ancient Egypt' -> 'Cops in Ancient Egypt')."""
+    if re.search(r"[.!?:;]", item[:-1]):
+        return item                                    # a sentence, not a name: leave it alone
+    w = item.split(" ")
+    return " ".join(x.lower() if 0 < i < len(w) - 1 and x.lower() in _SMALL and x[:1].isupper()
+                    and x[1:].islower() else x for i, x in enumerate(w))
 
 def _sketch_split(desc):
-    """'Sketches: — A: x. — B: y.' -> 'A: x. / B: y.'  ('A • B — C' keeps the dash inside a sketch name)."""
-    # runs before the em-dash pass, so the feed's separators are still plain " - " here
+    """Apply the segment standard (above). Runs before the em-dash pass, so separators are still " - "."""
     d = re.sub(r"^.*?\n\s*\n(?=(?:Sketches|Skits):)", "", desc, flags=re.S)   # drop a bare name list first
-    d = re.sub(r"^(?:Sketches|Skits):\s*(?:[—–-]\s*)?", "", d.strip())
-    if "•" in d:
-        return re.sub(r"\s*•\s*", " / ", d)
-    return re.sub(r"\s+[—–-]\s+", " / ", d)
+    m = re.search(r"(?i)\b(?:sketches|segments|skits)(?:\s+include)?\s*:", d)
+    intro, body = (d[:m.start()].strip(), d[m.end():]) if m else ("", d)
+    body = re.sub(r"^\s*[—–-]\s+", "", body.strip())
+    if "•" in body:
+        parts = re.split(r"\s*•\s*", body)
+    elif re.search(r"\n|\s{3,}", body):
+        parts = re.split(r"\s*\n\s*|\s{3,}", body)
+    else:
+        parts = re.split(r"\s+[—–-]\s+", body)
+    parts = [_segment_case(p.strip()) for p in parts if p.strip()]
+    # sentences keep a period; bare names don't; one period closes the whole list
+    _end = r"[.!?…]['\"”’)]*$"
+    parts = [p if re.search(_end, p) or not re.search(r"[:;]|\.\s", p) else p + "." for p in parts]
+    parts = [p.rstrip(".") if i < len(parts) - 1 and not re.search(r"[:;]|\.\s", p) and not p.endswith("..")
+             and not re.search(r"\b[A-Z][a-z]?\.$", p) else p for i, p in enumerate(parts)]
+    if parts and not re.search(_end, parts[-1]):
+        parts[-1] += "."
+    if intro and parts:                                # "Intro: First. / Second."
+        return re.sub(r"[.:;,\s]+$", "", intro) + ": " + " / ".join(parts)
+    return " / ".join(([intro] if intro else []) + parts)
+
+def _ilc_split(desc):
+    """In Living Color: 'Sketches include: "A" (cut from DVD) "B" "C" in "D" Close featuring X performing "S"'
+    -> 'Sketches include: A / B / "C" in "D" / Close featuring X performing "S."'
+    Drops (repeat from ...) / (cut from DVD) notes; keeps other notes such as guest stars."""
+    m = re.match(r"(?is)\s*sketches\s+include\s*:?\s*(.*)$", desc)
+    if not m:
+        return desc
+    body = re.sub(r"\s*\((?:[^()]*?(?:repeat|cut from|dvd)[^()]*)\)", "", m.group(1), flags=re.I).strip()
+    if " / " in body:
+        items = [x.strip() for x in body.split(" / ")]
+    elif '"' in body:
+        items, cur = [], ""
+        for tok in re.split(r'("[^"]*")', body):
+            if not tok.strip():
+                continue
+            if tok.startswith('"'):
+                if cur and re.search(r"\b[a-z]+$", cur):       # ... in "X" / performing "Song"
+                    cur += " " + tok
+                else:
+                    if cur: items.append(cur)
+                    cur = tok
+            else:
+                g = tok.strip()
+                pm = re.match(r"(\([^()]*\))\s*(.*)$", g)     # a note "(with guest star ...)" stays with its sketch
+                if pm and cur:
+                    cur += " " + pm.group(1); g = pm.group(2).strip()
+                    if not g:
+                        continue
+                if g[:1].islower() or g[:1] in "(,;:":          # continues the current sketch
+                    cur = (cur + " " + g).replace(" ,", ",") if cur else g
+                else:                                         # "Close featuring ..." starts a new one
+                    if cur: items.append(cur)
+                    cur = g
+        if cur: items.append(cur)
+    else:
+        return desc
+    items = [re.sub(r'^"([^"]*)"(\s*\([^()]*\))?$', r"\1\2", x.strip()).rstrip(".") for x in items if x.strip()]
+    out = "Sketches include: " + " / ".join(items)
+    if re.search(r'"$', out) and not re.search(r'[.!?…]"$', out):
+        out = out[:-1] + '."'                                # American style: period inside the quote
+    elif not re.search(r'[.!?…]["”’)]*$', out):
+        out += "."
+    return out
 
 NO_SUBTITLE = {"The State (1994)", "The Adam and Joe Show", "The Kids in the Hall"}
 
@@ -569,6 +700,8 @@ def _eel_segment_rename(title, start, channel=None):
         return "Breakfast Shorts"
     if channel == "toon-diggity" and title == "Late Morning Shuffle":
         return "Technicolor Toybox"
+    if channel == "toon-diggity" and title == "Evening Shuffle":     # Dec 2026: 6:30-7:30 PM (old Afternoon Shuffle slot)
+        return "Streetlight Shorts"
     # Nov 26 2026 eToons grid: studio segments (blurbs in FIXED_DESC).
     if channel == "toon-diggity" and title == "Terry Toons":
         return "Terrytoons"
@@ -1672,6 +1805,44 @@ SIFL_OLLY = {
 }
 SIFL_OLLY_SHOW = "Sock puppets Sifl and Olly parody popular songs."
 
+# The Tom Green Show (MTV, 1999-2000), Moviefone episode guide S1-S3. Comma-joined segment
+# names -> " / ". No episode text (or an episode not listed) -> TOM_GREEN_SHOW.
+TOM_GREEN = {
+    (1, 1): ("The First Episode / Slut Mobile", "Host Tom Green buys condoms with ease, brings loose women home to meet the folks and visits with a cow."),
+    (1, 2): ("Phil's Balls", "Tom challenges MTV's moral standards executive, invades an art gallery and tries to revive some sick pets."),
+    (1, 3): ("Mustard Inspector", "Tom sees co-host Glenn Humplik's skin, examines the contents of a briefcase and goes on a date."),
+    (1, 4): ("Sickly Man Magazine", "Tom tries to break a world record, becomes a magazine \"cover boy\" and solicits some tips from an actor."),
+    (1, 5): ("Last Will and Testament / Tom Wopat", "Guest: Tom Wopat / Mall security / Tom interrupts a soccer game / Dead pigeon."),
+    (1, 6): ("Spring Break Special", "On the MTV cruise to Cancun."),
+    (1, 7): ("Glenn and Phil via Satellite", "Tom falls in love / Interview with a stinky microphone / Grocery shopping with a cow / Glenn via satellite."),
+    (1, 8): ("Glenn's Red Carpet Treatment", "Glenn gets the red-carpet treatment / Tom makes an adult movie / Tom gets drunk / Glenn via satellite."),
+    (1, 9): ("Parent Statues", "Tom's parents threaten to sue after he gives them two statues / Tom swims in porridge / Guest: Janeane Garofalo."),
+    (1, 10): ("Swimming Across Lake Washington", None),
+    (2, 1): ("Bum Leg / Driving the Audience Home", "Tom drives a scooter through a grocery store / Glenn's home movies."),
+    (2, 2): ("Jr. Reporter", "Tom helps Seattle policemen make arrests / Tom interviews his parents."),
+    (2, 3): ("The Extra Clips Show", "Screening leftover footage from the show's cutting room floor."),
+    (2, 4): ("The Bahamas Special", None),
+    (2, 5): ("Musical Special", None),
+    (2, 6): ("Phil Is a Freak", None),
+    (2, 7): ("Los Angeles / Burning of Canadian Flag", None),
+    (2, 8): ("Fitness Show", None),
+    (2, 9): ("The Las Vegas Special", "An avid skateboarder, Tom brings his unique humor to Las Vegas to hang out with Sports & Musical Festival athletes."),
+    (2, 10): ("The UFO-Roswell Special", None),
+    (2, 11): ("Best of Special", "The best of the program."),
+    (3, 1): ("Date with Phil's Girlfriend", None),
+    (3, 2): ("Bookshelf Across Golden Gate Bridge", None),
+    (3, 3): ("Slaughter of Cardboard Audience", None),
+    (3, 4): ("Monica Lewinsky Special", "Tom Green and former White House intern Monica Lewinsky pull various pranks in Ottawa."),
+    (3, 5): ("Tom Soup", None),
+    (3, 6): ("History Show", None),
+    (3, 7): ("Old Clip Shows", None),
+    (3, 8): ("The Cancer Special", None),
+}
+TOM_GREEN_SHOW = ("Presented like a talk show, this series is anything but. Host Tom Green, playing "
+    "himself, pulls pranks on ordinary folks, films them and replays the footage with narration. His "
+    "friends Glenn Humplik and Phil Giroux co-host.")
+_TOM_GREEN_RE = re.compile(r"^(?:the\s+)?tom\s+green\s+show(?:\s*\((?:19|20)\d\d\))?$", re.I)
+
 # The Ping Pong Club (1995), TMDB; two segments per episode. No episode text -> show synopsis.
 PING_PONG_CLUB = {
     (1, 1): ('The Six School Boys / An Evil Plot', 'This episode introduces the members of the Ping Pong Club. The teacher in charge of the girls ping pong club tries to take over the boys training room.'),
@@ -1776,6 +1947,7 @@ GUNSMITH_CATS = [  # index = episode - 1: (name, synopsis)
 # Per-episode sub-titles the feed doesn't carry: (show, season, episode) -> sub-title
 EPISODE_SUBS = {
     ("Homeless in Denton", 2, 5): "Fry St. Fair '06",
+    ("In Living Color", 4, 24): "What If Barbra Streisand Was Black?",   # feed: "What if Barbara Streisand was Black?"
 }
 
 # Eel shows the feed sends with no episode number: fetch a SHOW-level synopsis
@@ -2484,22 +2656,28 @@ WL_FILLER_MERGE = {
                          "title": "Programmes start at 6AM",       # British channel: British spelling
                          "desc":  "We'll be back at 6AM.",
                          "block_h": None},
-    "whiplashcinema":   {"match": "programming has been suspended",
-                         "title": None,                     # keep feed title
+    "whiplashcinema":   {"match": ("programming has been suspended", "channel off-air"),   # Dec 2026 wording
+                         "title": "CHANNEL OFF-AIR",
                          "desc":  "Programming on Whiplash Cinema is currently suspended."
                                   "\n\n"
                                   "We hope to return in a hopefully much improved state soon.",
                          "block_h": 12},
 }
 
-def _wl_t(s):  return datetime.strptime(s[:14], "%Y%m%d%H%M%S")
+def _wl_t(s):
+    """feed time -> naive UTC (the feed now carries local offsets like -0500, not just +0000)"""
+    s = s.strip()
+    if len(s) > 14 and s[14:].strip():
+        return datetime.strptime(s[:20].replace("  ", " "), "%Y%m%d%H%M%S %z").astimezone(timezone.utc).replace(tzinfo=None)
+    return datetime.strptime(s[:14], "%Y%m%d%H%M%S")
 def _wl_s(dt): return dt.strftime("%Y%m%d%H%M%S") + " +0000"
 
 def _merge_fillers(local_id, progs):
     cfg = WL_FILLER_MERGE.get(local_id)
     if not cfg:
         return progs
-    is_fill = lambda p: cfg["match"] in (p.findtext("title") or "").lower()
+    keys = cfg["match"] if isinstance(cfg["match"], tuple) else (cfg["match"],)
+    is_fill = lambda p: any(k in (p.findtext("title") or "").lower() for k in keys)
     out, i = [], 0
     while i < len(progs):
         if not is_fill(progs[i]):
@@ -2525,10 +2703,11 @@ def _merge_fillers(local_id, progs):
     return out
 
 def copy_whiplash(tv, root):
+    resolve = _wl_resolve(root)
     for src_id, (local_id, _) in WL_CHANNEL_MAP.items():
         progs = []
         for prog in root.findall("programme"):
-            if prog.get("channel") != src_id: continue
+            if resolve.get(prog.get("channel")) != src_id: continue
             np = ET.fromstring(ET.tostring(prog)); np.set("channel", local_id)
             _strip_local_images(np); _space_onscreen(np); _add_fixed_desc(np)
             progs.append(np)
@@ -2701,6 +2880,24 @@ def build_eel(tv, root, cache):
             elif (title, season, ep) in EPISODE_PINS:        # single episodes the lookups come back empty for
                 sub, _syn = EPISODE_PINS[(title, season, ep)]
                 ep_end, pinned = None, True
+            elif re.match(r"^billy (?:&|and) mandy save christmas(?: \(2005\))?$", raw_title.strip(), re.I):
+                title, sub = "The Grim Adventures of Billy & Mandy", "Billy & Mandy Save Christmas"
+                season, ep, ep_end, pinned = 4, 14, None, True
+                _syn = BILLY_MANDY_XMAS
+            elif re.match(r"^kenny vs\.? spenny:? pilot$", raw_title.strip(), re.I):
+                title, sub = "Kenny vs. Spenny", "Who Can Gain the Most Weight?"
+                season, ep, ep_end, pinned = 1, 0, None, True
+                _syn = ("Kenny swaps Spenny's protein powder for weight-loss powder, causing Spenny to lose "
+                        "weight. Kenny also crushes up laxatives and mixes them into the weight-loss "
+                        "milkshake powder.")
+            elif _TOM_GREEN_RE.match(title.strip()):
+                title = "The Tom Green Show (1999)"      # Moviefone S1-S3; show synopsis where it has no text
+                if ep and (season or 1, ep) in TOM_GREEN:
+                    season = season or 1
+                    sub, _syn = TOM_GREEN[(season, ep)]
+                    ep_end = None
+                _syn = _syn if (ep and (season or 1, ep) in TOM_GREEN and _syn) else TOM_GREEN_SHOW
+                pinned = True
             elif title == "The Sifl & Olly Show" and ep and (season or 1, ep) in SIFL_OLLY:
                 season = season or 1                     # TheTVDB S1-S2, TMDB S3, IMDb S4
                 sub, _syn = SIFL_OLLY[(season, ep)]
@@ -2844,6 +3041,8 @@ def build_eel(tv, root, cache):
                     desc = desc.replace(_bad, _good)
                 if title in SKETCH_SPLIT:
                     desc = _sketch_split(desc)
+                elif title == "In Living Color":
+                    desc = _ilc_split(desc)
                 ET.SubElement(np, "desc", {"lang": "en"}).text = desc
                 got_desc += 1
             if season is not None:
@@ -2853,7 +3052,8 @@ def build_eel(tv, root, cache):
                         f"+E{e:02d}" if s_ == joint_se[0][0] else f"+S{s_:02d} E{e:02d}"
                         for s_, e in joint_se[1:])
                 ET.SubElement(np, "episode-num", {"system": "onscreen"}).text = onscr
-                ET.SubElement(np, "episode-num", {"system": "xmltv_ns"}).text = f"{season-1}.{ep-1}."
+                if ep >= 1:                            # E00 (a pilot): xmltv_ns has no episode 0
+                    ET.SubElement(np, "episode-num", {"system": "xmltv_ns"}).text = f"{season-1}.{ep-1}."
             tv.append(np); n += 1
         if n: print(f"  {local_id}: {n} programmes (normalized)")
     if TMDB_KEY: print(f"  descriptions attached: {got_desc} | episode names added: {got_sub}")
@@ -3065,6 +3265,43 @@ RB_DAYS       = 30                      # rolling window (Fall weekly grid, US E
 # One-off airings on specific (Eastern) dates, laid over the weekly grid. Rows are
 # [start_min, stop_min, title, desc, sub-title(optional)]; any grid show they overlap
 # is trimmed or dropped. Times are minutes from local midnight of that date.
+JOHNNY_BRAVO_XMAS = ("On Christmas Eve, Johnny realizes he forgot to mail his and Momma's wish lists "
+    "to Santa. To make sure he gets all the \"free stuff\" he's been looking forward to, Johnny heads to "
+    "the North Pole himself, has the holiday adventure of a lifetime and learns the true meaning of "
+    "Christmas.")
+ADULT_XMAS = ("For the insomniacs, the night owls and anyone hiding from their in-laws: Santa's "
+    "naughty list gets its own time slot. Futurama, Robot Chicken, Family Guy, Aqua Teen and the rest "
+    "of the after-hours crew unwrap their twisted Christmas episodes, served after bedtime."
+    "\n\nLights low, eggnog spiked.")
+JINGLE_JANGLE = ("After discovering he's getting clothes for Christmas, Eddy tries to weasel his way "
+    "into the holidays of the other children to ensure he gets good presents. Meanwhile, the Kanker "
+    "sisters follow a light reminiscent of the Star of Bethlehem, while Ed and Edd try to teach Eddy "
+    "the true spirit of Christmas.")
+POWERPUFF_XMAS = ("Princess tries to steal Christmas from the children of the world, and the Powerpuff "
+    "Girls come to the rescue.")
+BILLY_MANDY_XMAS = ("Santa has been turned into a vampire, and only Billy and Mandy can turn him back "
+    "and save Christmas.")
+FOSTERS_XMAS = ("When various imaginary Santa Clauses are brought to Foster's, Mac begins to lose faith "
+    "in Santa's existence. It's up to Bloo and the others to help restore Mac's belief in him. "
+    "Meanwhile, Bloo learns that Mr. Herriman is only giving one present to everyone and, in typical "
+    "Bloo fashion, tries to make him hand out more presents.")
+GRANDMA_XMAS = "A young boy sets out to find his missing grandmother and prove that Santa Claus is real."
+FALALA_ED = "Ed becomes convinced that Santa Claus is watching him and refuses to do anything naughty."
+POKEMON_XMAS = ("Ash, Brock and Misty try to get a Jynx back to its trainer at the North Pole. Meanwhile, "
+    "Team Rocket try to capture the Jynx and steal all of the Christmas presents.")
+BATMAN_XMAS = ("On Christmas Eve, the Joker hijacks Gotham's airwaves for a twisted holiday special, "
+    "forcing Batman and Robin to race to rescue his hostages before midnight.")
+NUTCRACKER_SCOOB = ("Everyone is excited for the school Christmas pageant until a ghost starts haunting the "
+    "rehearsals.")
+TJ_XMAS = ("It's snowy and cold outside, and warm inside where Jerry squeezes past a mousetrap to cavort "
+    "under a present-laden Christmas tree. Mistaking the sleeping Tom for a plush toy, Jerry wakes him "
+    "and a mad chase ensues.")
+DEXTER_XMAS = ("Dee Dee uses the lab computer to send her wish list to Santa Claus, but Dexter mocks her "
+    "because he doesn't believe in Santa.")
+XMAS_STREAM = ("Two days, no breaks, all Christmas. RetroBlast runs a nonstop holiday marathon from "
+    "Christmas Eve through Christmas Day, packed with cartoon classics, holiday specials and the movies "
+    "that make the season."
+    "\n\nPull up a blanket. We'll take it from here.")
 RB_SPECIALS = {
     # Mon Nov 2, from 7 PM: Looney Tunes Cartoons mini marathon, then X-Men (2000)
     "2026-11-02": [
@@ -3131,8 +3368,269 @@ RB_SPECIALS = {
          "the outrageous Dr. Frank-N-Furter."],
         [730, 855, "The Polar Express (2004)",
          "On Christmas Eve, a young boy boards a mysterious train bound for the North Pole."],
+    ],    # Saturday Midnight Movies (Sat night 12 AM = Sunday 00:00), full runtimes
+    "2026-12-06": [
+        [0, 126, "Batman Returns (1992)",
+         "While Batman deals with a deformed man calling himself the Penguin wreaking havoc across "
+         "Gotham with the help of a cruel businessman, a female employee of the latter becomes the "
+         "Catwoman with her own vendetta."],
+        # Holiday Rush (Sundays from 6:50 PM): first special stretched back to the block start
+        [1130, 1180, "Batman: The Animated Series: Christmas with the Joker (1992)",
+         "On Christmas Eve, the Joker hijacks Gotham's airwaves for a twisted holiday special, "
+         "forcing Batman and Robin to race to rescue his hostages before midnight."],
+        [1180, 1205, "X-Men: The Animated Series: Have Yourself a Morlock Little X-Mas (1995)",
+         "Storm and a grouchy, humbug Wolverine go last-minute shopping in Manhattan, only to be "
+         "caught in a life-or-death crisis involving Leech, the littlest Morlock."],
+        [1205, 1230, "Pokémon: Holiday Hi-Jynx (1998)",
+         "Ash, Brock and Misty try to get a Jynx back to its trainer at the North Pole. Meanwhile, "
+         "Team Rocket try to capture the Jynx and steal all of the Christmas presents."],
+        [1230, 1325, "Tokyo Godfathers (2003)",
+         "On Christmas Eve, three homeless people living on the streets of Tokyo discover a "
+         "newborn baby among the trash and set out to find its parents."],
+        [1325, 1350, "Digimon Adventure 02: A Very Digi Christmas (2000)",
+         "As Christmas approaches, the DigiDestined take on a festive mood. Ken goes so far as to "
+         "throw a party, the first time he's been truly happy in a long time. The younger group "
+         "brings the Digimon partners of the original DigiDestined into the real world. However, "
+         "their holiday cheer ends when control spires and rampaging Digimon appear worldwide."],
+        [1350, 1380, "Hamtaro: Merry Christmas! (2000)",
+         "It's Christmastime! Boss and Snoozer want to get a gift from Santa. The Ham-Hams decide "
+         "to help and everyone gets gifts from the hamster-Santa. Meanwhile, Laura wants a "
+         "dollhouse for her gift."],
     ],
+    "2026-12-07": [
+        [1155, 1260, "The Polar Express (2004)",
+         "On Christmas Eve, a young boy embarks on a magical adventure to the North Pole on the "
+         "Polar Express, while learning about friendship, bravery, and the spirit of Christmas."],
+        [1260, 1305, "The Powerpuff Girls: 'Twas the Fight Before Christmas (2003)", POWERPUFF_XMAS],
+        [1305, 1316, "Ed, Edd n Eddy: Fa, La, La, La, Ed (2000)",
+         "Ed becomes convinced that Santa Claus is watching him and refuses to do anything naughty."],
+    ],
+    "2026-12-08": [
+        [1155, 1200, "The Grim Adventures of Billy & Mandy: Billy & Mandy Save Christmas (2005)", BILLY_MANDY_XMAS],
+        [1200, 1225, "Class of 3000 Christmas Special (2007)",
+         "Li'l D tries to get off Santa's naughty list just in time for Christmas."],
+        [1225, 1236, "Dexter's Laboratory: Dexter vs. Santa's Claws (1998)",
+         "Dee Dee uses the lab computer to send her wish list to Santa Claus, but Dexter mocks her "
+         "because he doesn't believe in Santa."],
+        [1236, 1358, "Home Alone 2: Lost in New York (1992)",
+         "Kevin is separated from his family again when he accidentally boards a flight to New "
+         "York City during a Christmas trip to Miami. However, he crosses paths with the same "
+         "burglars, who now plan to rob a toy store on Christmas Eve."],
+    ],
+    # Christmas specials, from 7:15 PM. Specials REPLACE grid time (nothing is pushed back):
+    # the grid show they overlap is trimmed and resumes when the last special ends
+    "2026-12-09": [
+        [1155, 1210, "Rudolph the Red-Nosed Reindeer (1964)",
+         "A young reindeer, Rudolph, lives at the North Pole. His father is one of Santa's reindeer "
+         "and it is expected that Rudolph will eventually be one too. However, he has a feature "
+         "which is a setback and causes him to be ostracized: his red nose."],
+        [1210, 1235, "Frosty the Snowman (1969)",
+         "A living snowman and a little girl struggle to elude a greedy magician who is after the "
+         "snowman's magic hat."],
+        [1235, 1305, "The Year Without a Santa Claus (1974)",
+         "When a weary and discouraged Santa Claus considers skipping his Christmas Eve run one "
+         "year, Mrs. Claus and his elves set out to change his mind."],
+    ],
+    "2026-12-10": [
+        [1155, 1277, "Home Alone 2: Lost in New York (1992)",
+         "Kevin is separated from his family again when he accidentally boards a flight to New "
+         "York City during a Christmas trip to Miami. However, he crosses paths with the same "
+         "burglars, who now plan to rob a toy store on Christmas Eve."],
+        [1277, 1302, "Foster's Home for Imaginary Friends: A Lost Claus (2005)",
+         "When various imaginary Santa Clauses are brought to Foster's, Mac begins to lose faith "
+         "in Santa's existence. It's up to Bloo and the others to help restore Mac's belief in "
+         "him. Meanwhile, Bloo learns that Mr. Herriman is only giving one present to everyone "
+         "and, in typical Bloo fashion, tries to make him hand out more presents."],
+        [1302, 1323, "Johnny Bravo: A Johnny Bravo Christmas (2001)", JOHNNY_BRAVO_XMAS],
+    ],
+    "2026-12-11": [
+        [1155, 1170, "Tom and Jerry: The Night Before Christmas (1941)",
+         "It's snowy and cold outside, and warm inside where Jerry squeezes past a mousetrap to "
+         "cavort under a present-laden Christmas tree. Mistaking the sleeping Tom for a plush toy, "
+         "Jerry wakes him and a mad chase ensues."],
+        [1170, 1200, "Johnny Bravo: A Johnny Bravo Christmas (2001)", JOHNNY_BRAVO_XMAS],
+        [1200, 1215, "Dexter's Laboratory: Dexter vs. Santa's Claws (1998)",
+         "Dee Dee uses the lab computer to send her wish list to Santa Claus, but Dexter mocks her "
+         "because he doesn't believe in Santa."],
+        [1215, 1260, "The Powerpuff Girls: 'Twas the Fight Before Christmas (2003)", POWERPUFF_XMAS],
+        [1260, 1290, "Ed, Edd n Eddy's Jingle Jingle Jangle (2004)",
+         "After discovering he's getting clothes for Christmas, Eddy tries to weasel his way into "
+         "the holidays of the other children to ensure he gets good presents. Meanwhile, the "
+         "Kanker sisters follow a light reminiscent of the Star of Bethlehem, while Ed and Edd "
+         "try to teach Eddy the true spirit of Christmas."],
+        [1290, 1320, "Sheep in the Big City: Home for the Baa-lidays (2000)",
+         "Sheep returns to the farm for the holidays."],
+        [1320, 1350, "Courage the Cowardly Dog: The Snowman Cometh (2000)",
+         "Courage, Muriel and Eustace take an Arctic vacation. Under the threat of global warming, "
+         "an evil snowman tries to save himself by stealing the human \"anti-melting\" gene from "
+         "them."],
+        [1350, 1380, "Ed, Edd n Eddy: Fa, La, La, La, Ed / Look Before You Ed (2000 / 2008)",
+         "Ed becomes convinced that Santa Claus is watching him and refuses to do anything "
+         "naughty. / Jimmy and Double D start a safety club."],
+    ],
+    "2026-12-13": [
+        [0, 106, "Gremlins (1984)",
+         "After receiving an exotic small animal as a Christmas gift, a young man inadvertently "
+         "breaks three important rules concerning his new pet, which unleashes a horde of "
+         "malevolently mischievous creatures on a small town."],
+        [1130, 1186, "The Powerpuff Girls: 'Twas the Fight Before Christmas (2003)", POWERPUFF_XMAS],
+        [1186, 1200, "Courage the Cowardly Dog: The Nutcracker (2002)",
+         "Courage, Muriel, and Eustace get locked inside a junkyard at night. Courage finds a "
+         "nutcracker toy and uses it to fight off two ballet-dancing rats trying to cook and eat "
+         "Muriel and Eustace."],
+        [1200, 1225, "The New Scooby-Doo Mysteries: The Nutcracker Scoob (1984)",
+         "Everyone is excited for the school Christmas pageant until a ghost starts haunting the "
+         "rehearsals."],
+        [1225, 1323, "Yogi's First Christmas (1980)",
+         "Yogi, Boo Boo and Cindy are awakened from hibernation and join their friends' Christmas "
+         "activities while interfering with two villains' efforts to ruin the holiday."],
+        [1323, 1345, "Ed, Edd n Eddy's Jingle Jingle Jangle (2004)", JINGLE_JANGLE],
+        [1345, 1380, "Camp Lazlo: Kamp Kringle (2007)",
+         "Santa vacations at Camp Kidney after his workshop is destroyed, but soon decides not to "
+         "return home or resume toy making."],
+    ],
+    "2026-12-14": [
+        [1155, 1180, "Rugrats: Passover (1995)",
+         "Boris, Tommy's grandfather, tells the kids the story of Passover when they become locked "
+         "in the attic during a Seder."],
+        [1180, 1205, "Rugrats: A Rugrats Kwanzaa (2001)",
+         "When Aunt T. visits the Carmichaels to celebrate Kwanzaa, she tells Susie the holiday is "
+         "a time to honor the legacy of our great people."],
+        [1205, 1230, "SpongeBob SquarePants: It's a SpongeBob Christmas! (2012)",
+         "Plankton, Mr. Krabs' nemesis, vows to get his Christmas wish, the Krusty Krab's secret "
+         "Krabby Patty formula, by turning everyone in Bikini Bottom bad with the help of his "
+         "special jerktonium-laced fruitcake."],
+        [1230, 1260, "The Fairly OddParents: Christmas Every Day! (2001)",
+         "Everyone loves Christmas. Who wouldn't want to celebrate it every day? Apparently the "
+         "whole world, that's who."],
+        [1260, 1305, "Danny Phantom: The Fright Before Christmas (2005)",
+         "When Danny destroys the only copy of a ghostly Christmas story, the book's author turns "
+         "him into the main character of a new Yuletide tale, making Danny hate Christmas even more."],
+    ],
+    "2026-12-15": [
+        [1155, 1200, "Grandma Got Run Over by a Reindeer (2000)",
+         "A young boy sets out to find his missing grandmother and prove that Santa Claus is real."],
+        [1200, 1230, "A Charlie Brown Christmas (1965)",
+         "Depressed at the commercialism he sees around him, Charlie Brown tries to find a deeper "
+         "meaning to Christmas."],
+        [1230, 1260, "How the Grinch Stole Christmas! (1966)",
+         "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville."],
+        [1260, 1305, "Animaniacs: Very Special Opening / A Christmas Plotz / Little Drummer Warners (1993)",
+         "The Warners do their version of Charles Dickens' A Christmas Carol. / The Warners act out "
+         "the nativity story to the tunes of \"Silent Night\", \"We Three Kings\", \"O Little Town "
+         "of Bethlehem\", \"Away in a Manger\" and \"The Little Drummer Boy\"."],
+    ],
+    "2026-12-16": [
+        [1155, 1180, "Ed, Edd n Eddy's Jingle Jingle Jangle (2004)", JINGLE_JANGLE],
+        [1180, 1305, "How the Grinch Stole Christmas (2000)",
+         "On the outskirts of Whoville lives a green, revenge-seeking Grinch who plans to ruin "
+         "Christmas for all of the citizens of the town."],
+    ],
+    "2026-12-17": [
+        [1155, 1180, "The Town Santa Forgot (1993)",
+         "Dick Van Dyke narrates the story of Jeremy Creek, a spoiled boy who has more toys than "
+         "anyone in his neighborhood but always wants more. When his parents tell him he has too "
+         "many, he writes Santa the longest Christmas list St. Nick has ever received. Santa decides "
+         "no child could want that much and takes \"Jeremy Creek\" for a place, and on Christmas Eve "
+         "he delivers every toy to an impoverished swamp town of that name that had never been on "
+         "his route. Jeremy doesn't get a single thing he asked for, but he gets something far "
+         "better when he learns that giving beats receiving."],
+        [1180, 1230, "The Christmas Dinosaur (2004)",
+         "Dinosaur-obsessed Jason Barnes can't wait for Christmas, so he sneaks open a present "
+         "early, hoping for the robotic dinosaur toy he's been dreaming of. Instead, he finds a "
+         "petrified dinosaur egg. It hatches, and the baby dinosaur starts growing at an alarming "
+         "rate. Now Jason has to keep it hidden from his parents and find it a bigger home, all "
+         "while racing to reunite it with its family before Christmas."],
+        [1230, 1305, "The Grim Adventures of Billy & Mandy: Billy & Mandy Save Christmas (2005)", BILLY_MANDY_XMAS],
+    ],
+    # Fridays Christmas: starts 6:50 PM, so Naruto/Shippuden does not air (this Friday only)
+    "2026-12-18": [
+        [1130, 1155, "Codename: Kids Next Door: Operation N.A.U.G.H.T.Y. (2005)",
+         "When the Kids Next Door discover a plan to ruin Christmas, they must team up with Elfa "
+         "Strike to save the day."],
+        [1155, 1180, "Foster's Home for Imaginary Friends: A Lost Claus (2005)", FOSTERS_XMAS],
+        [1180, 1205, "Hi Hi Puffy AmiYumi",
+         "Japanese rock stars Ami and Yumi deal with fame, their fans and the wild adventures that "
+         "come with life on the road."],
+        [1205, 1255, "Olive, the Other Reindeer (1999)",
+         "When an injured reindeer threatens to ground Santa's Christmas flight, a young, "
+         "Christmas-loving dog named Olive becomes convinced she has what it takes to join the team "
+         "and save Christmas."],
+        [1255, 1305, "Grandma Got Run Over by a Reindeer (2000)", GRANDMA_XMAS],
+        [1305, 1330, "Ed, Edd n Eddy: Fa, La, La, La, Ed / Look Before You Ed (2000 / 2008)",
+         FALALA_ED + " / Jimmy and Double D start a safety club."],
+        [1330, 1380, "The Powerpuff Girls: 'Twas the Fight Before Christmas (2003)", POWERPUFF_XMAS],
+    ],
+    "2026-12-20": [
+        [1130, 1180, "Pokémon: Holiday Hi-Jynx (1998)", POKEMON_XMAS],
+        [1180, 1205, "Batman: The Animated Series: Christmas with the Joker (1992)", BATMAN_XMAS],
+        [1205, 1325, "The Star Wars Holiday Special (1978)",
+         "Han Solo and Chewbacca dodge the Empire to get Chewie home to Kashyyyk, where his family "
+         "is waiting to celebrate Life Day, the Wookiees' most important holiday."],
+        [1325, 1380, "The Grim Adventures of Billy & Mandy: Billy & Mandy Save Christmas (2005)", BILLY_MANDY_XMAS],
+    ],
+    # TODO(Taqi): check Dec 21 visually later (Tom and Jerry short stretched to 9:45)
+    "2026-12-21": [
+        [1155, 1245, "Casper's Haunted Christmas (2000)",
+         "Ordered by Kibosh, king of the ghosts, to scare at least one person before Christmas Day, "
+         "Casper would rather celebrate the holiday with the Jollimore family, so the Ghostly Trio "
+         "call in his look-alike cousin Spooky to do the scaring for him."],
+        [1245, 1270, "The New Scooby-Doo Mysteries: The Nutcracker Scoob (1984)", NUTCRACKER_SCOOB],
+        [1270, 1281, "Ed, Edd n Eddy: Fa, La, La, La, Ed (2000)", FALALA_ED],
+        [1281, 1305, "Tom and Jerry: The Night Before Christmas (1941)", TJ_XMAS],
+    ],
+    "2026-12-22": [
+        [1155, 1245, "Mobile Suit Gundam Wing: Endless Waltz (1998)",
+         "A year after the war, the Gundam pilots send their mobile suits into the sun, believing "
+         "peace has finally come. But when Relena is kidnapped and a secret army rises behind "
+         "Mariemaia, the young heir of Treize Khushrenada, the pilots must suit up for one last "
+         "battle."],
+        [1245, 1305, "The Powerpuff Girls: 'Twas the Fight Before Christmas (2003)", POWERPUFF_XMAS],
+    ],
+    "2026-12-23": [
+        [1155, 1252, "Elf (2003)",
+         "Raised by Papa Elf at the North Pole, Buddy comes to realize he doesn't fit in with the "
+         "other elves. Determined to find where he belongs, he heads to New York City in search of "
+         "his birth father. With help from Jovie, a department store elf, Buddy sets out to teach "
+         "his dad and the whole city the true meaning of Christmas, and to prove that Santa really "
+         "exists."],
+        [1252, 1294, "Elf: Buddy's Musical Christmas (2014)",
+         "Raised at the North Pole, Buddy heads to New York City in search of the human father he "
+         "never knew, spreading Christmas joy and inspiring everyone he meets along the way. This "
+         "stop-motion musical features the voices of Jim Parsons and Mark Hamill."],
+        [1294, 1305, "Dexter's Laboratory: Dexter vs. Santa's Claws (1998)", DEXTER_XMAS],
+        [1380, 1405, "Seinfeld: The Strike (1997)",
+         "Kramer heads back to work after a 12-year bagel strike, Frank Costanza revives Festivus, "
+         "the holiday he invented, and Elaine tries to get back the nearly full free-sub card she "
+         "handed a man along with a fake phone number."],
+    ],
+    # Holiday Rush: 48 Hours of Christmas (sheet: "48 Hour Christmas Stream"): placeholder (start time unconfirmed), Christmas Eve + Day, 12h blocks
+    "2026-12-24": [[0, 720, "Holiday Rush: 48 Hours of Christmas", XMAS_STREAM],
+                   [720, 1440, "Holiday Rush: 48 Hours of Christmas", XMAS_STREAM]],
+    "2026-12-25": [[0, 720, "Holiday Rush: 48 Hours of Christmas", XMAS_STREAM],
+                   [720, 1440, "Holiday Rush: 48 Hours of Christmas", XMAS_STREAM]],
 }
+
+# December 2026 sheet: "Christmas Adult Specials" replace the grid at 11 PM (Mon-Thu 25 min,
+# Fri to midnight) and at 2:05 AM Tue-Fri. Added per date so January falls back to the grid.
+def _rb_adult_xmas(first, last, skip=(), skip_late=()):
+    d = first
+    while d <= last:
+        key, wd = d.isoformat(), d.weekday()
+        if key in skip:
+            d += timedelta(days=1); continue
+        add = []
+        if key not in skip_late:
+            if wd <= 3: add.append([1380, 1405, "Christmas Adult Specials", ADULT_XMAS])
+            if wd == 4: add.append([1380, 1440, "Christmas Adult Specials", ADULT_XMAS])
+        if 1 <= wd <= 4: add.append([125, 150, "Christmas Adult Specials", ADULT_XMAS])
+        if add:
+            RB_SPECIALS[key] = sorted(RB_SPECIALS.get(key, []) + add, key=lambda r: r[0])
+        d += timedelta(days=1)
+
+_rb_adult_xmas(datetime(2026, 12, 7).date(), datetime(2026, 12, 31).date(),
+               skip={"2026-12-24", "2026-12-25"},   # 48 Hour Christmas Stream
+               skip_late={"2026-12-23"})            # Seinfeld: The Strike at 11 PM
 
 def fetch_ccn_live():
     """Read CCN's weekly lineup from the site's custom script. Returns the same
@@ -3862,7 +4360,8 @@ _RANGE_END = (r"(?:\d(?:\s?[AaPp]\.?[Mm]\.?)?|\b[A-Z]"
 def _em_dash(text):
     """House rule for descriptions: a spaced " - " or " – " becomes a spaced em dash " — ".
     A range ("A to B") keeps a plain spaced hyphen: times and numbers ("6:00 a.m. - 9:30 a.m.",
-    "1998 - 2001"), single letters ("A - B"), days ("Monday - Friday") and months ("June - August")."""
+    "1998 - 2001"), single letters ("A - B"), days ("Monday - Friday") and months ("June - August").
+    Sketch lists ("Sketches include ...", In Living Color) are left alone: the hyphen is in a sketch name."""
     def _swap(m):
         left, right = text[:m.start()], text[m.end():]
         if re.search(_RANGE_END + r"\.?$", left) and re.match(_RANGE_END + r"(?![a-z])|\d", right):
@@ -3870,6 +4369,8 @@ def _em_dash(text):
         if re.search(r"\bSaga$", left) and re.match(r"(?:[A-Z][\w'’.]*\s+){1,4}Saga\b", right):
             return " - "                               # saga span: "Saiyan Saga - Namek Saga"
         return " — "
+    if re.match(r"\s*(?:sketches|segments|skits)\b", text, re.I):
+        return text                                    # sketch lists: " - " belongs to a sketch's name
     return re.sub(r"\s+[-–]\s+", _swap, text)
 
 def _scrub(root):
