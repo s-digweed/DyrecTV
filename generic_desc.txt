@@ -1,9 +1,9 @@
 # ============================================================
-# DESCRIPTION REPORT  (2026-12-07 12:40 UTC)
-#   episode-specific: 942
-#   fixed show-blurb: 6  (hand-supplied, intentional)
-#   generic (blurb) : 74
-#   none            : 22
+# DESCRIPTION REPORT  (2026-12-08 13:57 UTC)
+#   episode-specific: 1066
+#   fixed show-blurb: 4  (hand-supplied, intentional)
+#   generic (blurb) : 66
+#   none            : 20
 # These programmes do NOT have an episode-specific description.
 # Reason is given after each line, with the feed episodeNumber
 # (epNum=, blank = the API gave none). To set a real one, paste into
@@ -11,39 +11,35 @@
 #   ("<show>", "<episode>"): "the real episode description",
 # ============================================================
     ("2 Stupid Dogs", "Chameleon"): "",   # epNum=2  no S/E resolved -> show-level blurb
-    ("5 Centimeters Per Second (2025)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Batman Beyond Return of the Joker (2000)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
-    ("Broly - Second Coming", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
-    ("Cromartie High School", "A Hole in Lotta Love"): "",   # epNum=25  no S/E resolved -> show-level blurb
+    ("Captain America", "Doorway to Doom, When the Commissar Commands, Duel Or Die"): "",   # epNum=10  no S/E resolved -> show-level blurb
+    ("Cromartie High School", "Suda!! Cromartie Girls Highschool"): "",   # epNum=26  no S/E resolved -> show-level blurb
     ("Cyborg 009", "Synchro Warp: Tuning Leap (Mutant Warriors Arc)"): "",   # epNum=40  no S/E resolved -> show-level blurb
     ("Cyborg 009", "The New Assassins (Mutant Warriors Arc)"): "",   # epNum=39  no S/E resolved -> show-level blurb
     ("DBZ Abridged Christmas Tree of Might 1", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("DBZ Abridged Christmas Tree of Might 2", "(no episode name)"): "",   # epNum=  no description found anywhere
-    ("Dexter's Laboratory", "Pain In The Mouth"): "",   # epNum=137  no S/E resolved -> show-level blurb
     ("Earthworm Jim For Whom the Jingle Bell Tolls", "(no episode name)"): "",   # epNum=  no description found anywhere
-    ("Figure it Out Family Style", "(no episode name)"): "",   # epNum=7  no description found anywhere
     ("Freakazoid In Arms Way", "(no episode name)"): "",   # epNum=  no description found anywhere
-    ("GaoGaiGar", "Gate of Izolude"): "",   # epNum=11  S/E set but no DB/OMDb/TAM episode overview
-    ("Ghost in the Shell", "SA: Assassination Duet - LOST HERITAGE"): "",   # epNum=18  no S/E resolved -> show-level blurb
-    ("Ghost in the Shell", "SA: The True Reason For The Unfinished Love Affair - ANGELS' SHARE"): "",   # epNum=17  no S/E resolved -> show-level blurb
-    ("Initial D: First Stage", "Eight-Six Versus Eight-Six! Spiritual Battle!"): "",   # epNum=40  no S/E resolved -> show-level blurb
-    ("Jumanji (1995)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
+    ("Fusion Reborn", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
+    ("GaoGaiGar", "Tomorrow"): "",   # epNum=12  S/E set but no DB/OMDb/TAM episode overview
+    ("Home Movies", "Yoko (aka We'll Always Have Tuesday)"): "",   # epNum=5  no S/E resolved -> show-level blurb
+    ("Johnny Bravo", "Third Dork From the Sun"): "",   # epNum=149  S/E set but no DB/OMDb/TAM episode overview
     ("Justice League Comfort and Joy", "(no episode name)"): "",   # epNum=  no description found anywhere
+    ("Lupin the Third: Part II", "Alter-Ego Maniac"): "",   # epNum=57  no S/E resolved -> show-level blurb
     ("Lupin the Third: Part II", "I Melt with You"): "",   # epNum=53  no S/E resolved -> show-level blurb
     ("Lupin the Third: Part II", "Kooky Kabuki - Part One"): "",   # epNum=55  no S/E resolved -> show-level blurb
     ("Lupin the Third: Part II", "Kooky Kabuki - Part Two"): "",   # epNum=56  no S/E resolved -> show-level blurb
     ("Lupin the Third: Part II", "Mercy Mercy Me"): "",   # epNum=54  no S/E resolved -> show-level blurb
+    ("Ranma ½", "Two, Too Violent Girls: Ling-Ling & Lung-Lung"): "",   # epNum=58  no S/E resolved -> show-level blurb
     ("Rurouni Kenshin", "The Reverse Blade Sword vs. the Zanbatou"): "",   # epNum=5  no S/E resolved -> show-level blurb
     ("Sailor Moon", "A Friend in Wolf's Clothing"): "",   # epNum=20  no S/E resolved -> show-level blurb
-    ("Sailor Moon", "An Animated Mess"): "",   # epNum=17  no S/E resolved -> show-level blurb
+    ("Sailor Moon", "Jupiter Comes Thundering In"): "",   # epNum=21  no S/E resolved -> show-level blurb
     ("Sailor Moon", "Molly's Folly"): "",   # epNum=19  no S/E resolved -> show-level blurb
-    ("Sailor Moon", "Who Is That Masked Man?"): "",   # epNum=16  no S/E resolved -> show-level blurb
     ("Sailor Moon", "Worth a Princess's Ransom"): "",   # epNum=18  no S/E resolved -> show-level blurb
     ("Slayers", "KNOCK OUT! The Saillune Family Feud!"): "",   # epNum=11  no S/E resolved -> show-level blurb
     ("Space Ghost Christmas", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Street Fighter II V", "Shudder! The Despot's Commander"): "",   # epNum=17  no S/E resolved -> show-level blurb
     ("Voltron", "Bridge Over The River Chozzerai"): "",   # epNum=16  no S/E resolved -> show-level blurb
-    ("Voltron", "Give Me Your Princess"): "",   # epNum=15  no S/E resolved -> show-level blurb
     ("Voltron", "My Brother Is A Robeast"): "",   # epNum=17  no S/E resolved -> show-level blurb
     ("What Would You Do? (1991)", "Kiss a Frog or Kiss a Snake"): "",   # epNum=15  S/E set but no DB/OMDb/TAM episode overview
     ("What Would You Do? (1991)", "Marc Goes Down the Pie Slide"): "",   # epNum=16  S/E set but no DB/OMDb/TAM episode overview

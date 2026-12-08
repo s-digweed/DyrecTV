@@ -300,6 +300,10 @@
 "n": "Blue Goes to the Beach",
 "o": "Steve and Blue are going to the beach and while we are there, we decide what clothes would be most appropriate to wear to the beach and experiment with physics in a game of sink or float with Mr. Salt and Mrs. Pepper. Then, we help sea creatures find their way back to the playground by matching their shapes with the coral reef."
 },
+"10821|1|9": {
+"n": "Pretend Time",
+"o": "Sometimes, by pretending, you can explore things that you normally couldn't. Steve has an interest in flight and pretends to be a bird and later a plane. We help out some birds who are pretending to see things in clouds. We also play house with Shovel and Pail and later skiddoo into a picture of a jungle and help some \"\"rare\"\" animals to find their friends."
+},
 "10821|3|19": {
 "n": "Blue's Big Musical",
 "o": "Steve needs to figure out who can be Blue's singing partner for the \"You Can Be Anything You Want to Be\" show. Steve, Blue and the viewers also put together costumes, set up a stage and learn how to put together a song."
@@ -1124,6 +1128,10 @@
 "n": "Sick In Bed",
 "o": "Patty has a slight temperature and is forced to stay home from school, against her will."
 },
+"12444|3|11": {
+"n": "Ross, the Peacemaker",
+"o": "Ross tries to patch up the quarrel between Richard and Patty."
+},
 "12444|3|2": {
 "n": "Operation: Tonsils",
 "o": "Patty falls for an attractive young doctor, and misunderstands his feelings for a boat as feelings for her."
@@ -1351,6 +1359,10 @@
 "12662|5|4": {
 "n": "The Tomb of Zaharan",
 "o": "She's the one. Members of a bizarre cult believe Lois is their ancient queen returned to life."
+},
+"12662|5|5": {
+"n": "The Man Who Made Dreams Come True",
+"o": "A bogus seer aims to make his own crooked dream come true - a plan to usurp the rule of a dotty monarch."
 },
 "12971|1|1": {
 "n": "The New Threat",
@@ -1733,6 +1745,10 @@
 "o": ""
 },
 "12971|3|37": {
+"n": "",
+"o": ""
+},
+"12971|3|38": {
 "n": "",
 "o": ""
 },
@@ -2360,6 +2376,14 @@
 "n": "Time Struggle",
 "o": "Before he can unleash his fury on the remaining Z-Fighters, Majin Buu is coaxed into the Hyperbolic Time Chamber. Inside, Trunks and Goten are training diligently, but will they have enough time to perfect their new moves before Majin Buu arrives?"
 },
+"12971|9|5": {
+"n": "Super Moves of Gotenks",
+"o": "The long awaited rematch between Majin Buu and Gotenks begins! But when Gotenks’ fighting techniques come up short, he is forced to improvise - resulting in some of the craziest attack moves ever!"
+},
+"12971|9|6": {
+"n": "Trapped in Forever",
+"o": "The battle between Gotenks and Majin Buu rages on inside the Hyperbolic Time Chamber. On the outside, family and friends wait anxiously for Gotenks and Piccolo to reappear. Can they successfully defeat Majin Buu and make it out alive?"
+},
 "1323|1|1": {
 "n": "The Beginning",
 "o": "Mega Man, Rush and Roll are defeated by Dr. Wily and his robots at the city airport. While he makes repairs, Dr. Light recalls when he created Mega Man."
@@ -2828,6 +2852,10 @@
 "n": "Hoop Squad",
 "o": "Static and a group of NBA stars moonlighting as superheroes team up to rescue Gear, who was been kidnapped by the evil scientist Dr. Odium."
 },
+"1487|4|8": {
+"n": "Now You See Him ...",
+"o": "A teen thief named Speedwarp who can manipulate time wants to romance Daisy, but Static and Gear think that's a bad idea."
+},
 "15130|1|1": {
 "n": "In the Beginning!",
 "o": "Genki is a young boy with an ordinary, dull life. That is, until he gets a new game in the mail. He soon gets pulled in and must now fend for himself within the game. He soon comes across two friends, Suezo and Holly. But, will they be able to stop the terrible monster, Moo?"
@@ -2851,6 +2879,10 @@
 "15130|1|6": {
 "n": "Hare's Trick",
 "o": "Genki and his friends reach a town with a giant coliseum! Tiger battles Hare, who cheats his way to a victory. Genki and the others soon forgive him and Hare offers to buy them dinner and a place to stay the night. In the morning, Hare runs off and leaves them the bill, but Tiger catches up and makes him pay. Hare apologizes, and joins the group."
+},
+"15130|1|7": {
+"n": "The Courageous Seven",
+"o": "Genki and his friends come across a beautiful valley with a small village at the foot of a dam. When Moo's troops damage the dam, Genki and the monsters must work together to save the town from utter disaster!"
 },
 "15130|3|12": {
 "n": "Winner's Cup: The Fickle Finger Of Fate",
@@ -3472,6 +3504,10 @@
 "n": "Lily’s Star Boarder",
 "o": "Herman becomes insanely jealous of Chester, a mysterious boarder whom Lily has bought into the household in yet another of her schemes to acquire a little extra cash. After searching Chester’s room, Herman concludes that he’s a gangster. In fact, he is a lieutenant for the police department."
 },
+"1712|2|9": {
+"n": "John Doe Munster",
+"o": "A 300-pound safe drops on Herman’s head, causing him to develop amnesia.  In order to get him released into her custody, Lily petitions the court to adopt Herman as her son.  Until he restores his memory, he is treated as Eddie’s brother John."
+},
 "177|4|10": {
 "n": "The Baboon's Paw",
 "o": "I.R. discovers that he has magical paws granting all awful wishes."
@@ -3523,6 +3559,10 @@
 "177|5|1": {
 "n": "I Are Terraformer",
 "o": "Weasel and I.R. travel to the Moon to create a new form of living, through oxygen, cities and plants."
+},
+"177|5|10": {
+"n": "I.R.'s First Bike",
+"o": "I.R. gets a bike for Christmas. Learning of his inexperience, Weasel tries to help him."
 },
 "177|5|2": {
 "n": "I Am Viking",
@@ -3607,6 +3647,10 @@
 "18241|1|9": {
 "n": "Beck Comes Back",
 "o": "Episode begins with Beck being broken out of prison by a Megadeus.  Then, Roger is hired by Mr. Wise, a rich industrialist, to negotiate for the return of his kidnapped son, Francis.  After hanging up on the kidnappers, Roger is fired by Wise, only to be rehired when the ransom is paid and his son is not returned.  The kidnappers call back, recognize Roger's voice and agree to return the son if Roger brings the ransom.  Roger finds Francis at the cabin he was directed to, but the police arrive believing that Roger was the kidnapper.  This was a setup by the real kidnapper, Beck, to get revenge on Roger (see Roger The Negotiator and Dorothy Dorothy)."
+},
+"18241|2|1": {
+"n": "",
+"o": ""
 },
 "1835|2|13": {
 "n": "Bye-Bye Kenan (2)",
@@ -3784,6 +3828,10 @@
 "n": "Propaganda Machine",
 "o": "Higgins is ordered to make a good Fed-Net report hiding the horrors of war and showing something positive about the bug campaign."
 },
+"1890|1|21": {
+"n": "The Inside Story",
+"o": "The Zephyr is still stuck on the ice asteroid.    The Roughnecks are running low on ammunition and the Fireflies keep attacking.   Gossard suggests they use the Toxin they've collected to set up a poison gas perimeter.    To give him time T'Phai, Flores and Rico lead the Fireflies off as human bait.    Things go wrong though and they are trapped with no apparent way out.    Suddenly Zander appears and does a Pied Piper act with the Bugs - they all seem to fall into a giant crater.    The team return to the ship and their report convinces every one Sander has bought the farm - but he suddenly reappears even crazier then before.    Razak boots Rico up to a Corporal during the next battle session during which an tremor send the Zephyr into another crater.   The ship eventually lands in a lake of corrosive liquid and is running low on air.   Doc and Brutto go looking for an oxygen supply. T   hey manage to find one but barely make it back to the ship.    Doc though has other news!    He is"
+},
 "1890|1|3": {
 "n": "Handle with Care",
 "o": "The squad is assigned to assist intelligence officer Earle Walker in capturing a live Plasma Bug and bringing it back through enemy territory."
@@ -3847,6 +3895,10 @@
 "1916|1|26": {
 "n": "Scirocco Mole",
 "o": "We meet the villainous Scirocco Mole and learn how Secret and Morocco Mole met."
+},
+"1916|1|3": {
+"n": "Where's the Bone?",
+"o": "A search for a lost bone sends the dogs around the world."
 },
 "1916|1|35": {
 "n": "One Ton",
@@ -4548,6 +4600,10 @@
 "n": "Cat Scratch Fever",
 "o": "Selina Kyle uncovers a plot to infect stray animals with a deadly disease that will be transmitted to the human population."
 },
+"2098|1|34": {
+"n": "I Am the Night",
+"o": "On the anniversary of the death of Bruce Wayne's parents, Batman expresses doubts about whether or not he should continue his one-man war against crime."
+},
 "2098|1|35": {
 "n": "Almost Got 'Im",
 "o": "While hiding from the police, Batman's deadliest enemies exchange stories about their mutual nemesis—Batman."
@@ -4655,6 +4711,10 @@
 "210879|1|6": {
 "n": "Kurogasa",
 "o": "Kenshin receives a request from the police chief, asking for his help to take down \"Kurogasa,\" a serial killer who has been repeatedly targeting former Revolutionary warriors. Kenshin and Sanosuke go to escort Jusanro Tani, who received a letter containing a death threat. As warned in the letter, at 1:00 a.m. sharp, Kurogasa appears. His true identity was Jine Udo, a vagabond slayer who had made a name for himself in the assassination business since the Bakumatsu Era."
+},
+"210879|1|7": {
+"n": "The Two Hitokiri",
+"o": "Knowing how strong Kenshin was when he was the Hitokiri Battosai, Jine takes Kaoru hostage in order to fuel Kenshin's anger. The two engage in a fierce battle. However, Jine, believing that Kenshin has not yet regained his former strength, inflicts the Nikaido Heiho \"Shin no Ippo\" on Kaoru, causing her to stop breathing. With only two minutes until Kaoru dies of asphyxiation - Kenshin's anger reaches its peak."
 },
 "210879|2|17": {
 "n": "",
@@ -5043,6 +5103,10 @@
 "2144|6|2": {
 "n": "Lucy Gets Trapped",
 "o": "Lucy fakes sickness to go shopping at a one-day-only sale with Mary Jane.  But when Lucy becomes the customer of the year and has her photo printed in the paper, Lucy must hide the paper from Mr. Mooney before he sees it."
+},
+"2144|6|3": {
+"n": "Lucy and the French Movie Star",
+"o": "Whe famous French movie star Jacques DuPre expresses interest in opening an account at Mr. Mooney's bank, Lucy is asked to visit his apartment and dictate a formal letter of agreement confirming the account.  While visiting, she drinks a little too much champagne and makes a complete fool of herself.  But Monsieur DuPre gets a kick out of it, and gets the account anyway."
 },
 "2160|2|27": {
 "n": "A Chipmunk Reunion",
@@ -5616,6 +5680,10 @@
 "n": "Parlez-Vous English",
 "o": "Dobie meets a pretty fatalistically morose French girl who savors the negative things in life. She  thinks Dobie is an oaf and Dobie hates her bleak attitude. Yet, she keeps coming  around."
 },
+"221|2|12": {
+"n": "The Day the Teachers Disappeared",
+"o": "All the teachers come down with the flu and parents have to take over the classes."
+},
 "221|2|2": {
 "n": "You Ain't Nothin' But a Houn' Dog",
 "o": "Maynard enters Dobie's old school essay My Dog in a newspaper Father's Day contest, but changes it to My Dad."
@@ -5703,6 +5771,10 @@
 "2274|1|4": {
 "n": "Brendon Gets Rabies",
 "o": "Taking care of the neighbor's cat isn't as easy as the Smalls thought it would be."
+},
+"2274|1|5": {
+"n": "Yoko",
+"o": "The soccer team goes on a camping trip that ends in disaster for the coach--and in love for Brendon and Loni."
 },
 "2274|2|10": {
 "n": "History",
@@ -6039,6 +6111,10 @@
 "2405|3|47": {
 "n": "The Color of Mustard",
 "o": "Johnny has retired from proffesional badminton because of a courtside accident, but after being challanged by a pretty girl and a prize of a date with her he quickly agrees to a match."
+},
+"2405|3|48": {
+"n": "Third Dork from the Sun",
+"o": ""
 },
 "2408|2|14": {
 "n": "Two's Company",
@@ -6584,6 +6660,10 @@
 "n": "KNOCK OUT! The Seyruun Family Feud!",
 "o": "After destroying Shabranigdo, Lina and Gourry continue their journey. They hear a rumor about the first successor to the throne, the prince of Seyruun Kingdom. Lina dreams of marrying a wealthy young man, but the prince turns out to be a forty-something scruffy-looking man. Phil, the prince, offers a bodyguard job to a disappointed Lina. Lina reluctantly accepts the offer. Then Randy, who is the third successor to the throne, appears with his loyal subordinate, Brassdamon. Randy has a plot to kill Prince Philionel. Lina meets Amelia, Phil's daughter, who is a self-proclaimed Lady of Justice. Amelia punishes Randy for treason by slashing Randy with the help of her father. Lina can't help but to wonder why they hired Lina as a bodyguard in the first place."
 },
+"26318|1|12": {
+"n": "LOVELY! Amelia's Magic Training!",
+"o": "Lina's Dragu Slave spell works tremendously well on bandits. Impressed, Amelia insists on learning Lina's sorcery. However, Lina is concerned by Amelia's reckless ways and orders hard training for Amelia, instead. However, the training has little to do with actual sorcery. Impressed by Amelia's enthusiasm, Phil asks Lina to show his daughter the Dragu Slave. Lina's incantation breaks the seal of ghosts and throws the Kingdom into a chaos. Lina is not well versed in white magic and fights a tough battle with the ghosts. Just when they think the Kingdom is going to be destroyed, Amelia saves it with her white magic. Amelia finally understands that she doesn't have to practice a powerful incantation."
+},
 "26318|1|2": {
 "n": "BAD! Mummy Men Aren't My Type!",
 "o": "Lina and Gourry go to a magic shop in town to sell the treasures that Lina snatched from the bandits. However an item from the booty, a knife, is cursed and it turns the shopkeeper violent and a hullabaloo starts. Lina and Gourry fight a hard battle but the chaos is brought to a sudden stop by a single bark of the shopkeeper's wife. While they are relieved, a mummy called Zolf, attacks our heroes with the evil trolls. He is looking for one of the items Lina possesses. Lina and Gourry are fighting their way out. However, on the same evening, Zolf shows up to their room again with a mysterious person."
@@ -6627,6 +6707,10 @@
 "26453|1|2": {
 "n": "Truth of Mistake",
 "o": "Meryl and Milly seek shelter in the mansion of Cliff Schezar, a wealthy man who has hired Vash as a bodyguard! Have the girls finally found the infamous gunslinger? Or is Cliff hiding something?"
+},
+"26453|1|3": {
+"n": "Peace Maker",
+"o": "Vash is looking for a renowned gunsmith named Frank Marlon. He finds him - but the legendary craftsman is a drunken mess! Making things worse, a group of bandits has learned that there’s no sheriff in town!"
 },
 "2723|1|13": {
 "n": "XIII",
@@ -6888,6 +6972,10 @@
 "n": "The Big Quiet",
 "o": "While Little Pete mourns the death of his lizard, Big Pete tries to bridge the communication gap with his dad."
 },
+"2824|2|5": {
+"n": "Time Tunnel",
+"o": "On the day that Daylight Saving Time ends in the fall, the Petes celebrate the extra hour by taking advantage of the \"time warp\" to do something momentous. This year, however, Big Pete is overcome by hormones and asks Ellen out on an official date. He enlists the help of his nemesis, \"Endless\" Mike Hellstrom, to help the date go smoothly. Mike lends Big Pete his customized Ford Mustang convertible and teaches him the nuances of dating. When things don't work out right, Big Pete is forced to use the power of the time warp to fix things with Ellen before their friendship is lost forever."
+},
 "2824|3|1": {
 "n": "35 Hours",
 "o": "Dad gives the Petes the ultimate test of responsibility - a weekend with the house all to themselves. But when Little Pete sells the house to another family, it's up to Big Pete to set things right before Mom and Dad return home."
@@ -7055,6 +7143,10 @@
 "2886|1|13": {
 "n": "Lady and the Dolphin (2)",
 "o": "In a last ditch attempt to convince Congress woman Helen Browning that she should use government funding to keep the Park open, Sandy and Bud take her skin-diving."
+},
+"2886|1|14": {
+"n": "Danger",
+"o": "Bud and Sandy, on a trip with Hap Gorman to his secret fishing grounds, board an abandoned boat, not knowing that a hidden charge of dynamite is about to blow it to pieces."
 },
 "2886|1|3": {
 "n": "SOS Dolphin",
@@ -7972,6 +8064,10 @@
 "n": "Kuwabara's Spirit Sword",
 "o": "The candidates for Genkai's apprenticeship have been narrowed to eight. Among them: Yusuke, Kuwabara, and the disguised demon Rando! Genkai announces the final test will be a tournament, fought in total darkness. And Kuwabara's first opponent is swinging a supernatural sword!"
 },
+"30669|1|11": {
+"n": "Hard Fights for Yusuke",
+"o": "In his first match of the tournament, Yusuke faces an impossible disadvantage. He can't see a thing in the pitch-black arena, but a hi-tech helmet allows Kibano to follow Yusuke's every move. Even if the battle-worn detective can survive Kibano, he'll have to fight his second match immediately -â€” against a lethal ninja!"
+},
 "30669|1|2": {
 "n": "Koenma Appears",
 "o": "Pulled by the sprightly, pink-robed Botan, Yusuke enters a realm that is not quite normal -- the Spirit World. There, Yusuke meets Koenma, a 700 year-old ruler with the body of a toddler, pacifier and all! But there's no rom for laughs as Koenma gives Yusuke an ordeal to restore his life. Hatching a Spirit Beast!"
@@ -8676,6 +8772,10 @@
 "n": "A Rumble Royal",
 "o": "A stolen crown goes to auction by a secret route. Jigen is with the seller, Jaguar, Goemon is with the buyer, Tatsumaki, and Lupin is in disguise as the jewelry appraiser. Their objective in sneaking in is to get both the crown and the money used to purchase it. It's a four-way tug-of-war with Lupin, the Jaguar gang, the Tatsumaki gang, and even Zenigata getting in on the act! And lest we forget, an upset by Fujiko. What effect will that have on the outcome?!"
 },
+"31572|2|34": {
+"n": "But Your Brother was Such a Nice Guy",
+"o": "Heburai Village, Japan - a place where, according to legend, Jesus Christ was washed ashore. In an excavated casket, a beautiful woman is found in a near-death state, together with a golden statuette of the Virgin Mary. Lupin goes after the statuette, but the woman, Camilla, revives, and brings Lupin into her circle of vampire acquaintances. She is Christ's twin sister, and she stole the statuette from her brother and fled. Will Fujiko be rescued from sacrifice at the ball 2000 years later?!"
+},
 "31572|2|4": {
 "n": "50 Ways to Leave Your 50-Foot Lover",
 "o": "At Loch Ness, Scotland, the mysterious monster Nessie shows itself charmed by Fujiko's singing. Doctor Oz, seeing this, decides to use Fujiko to draw out Nessie so that he can capture it and show it all over the world. There is also revenge involved. It's a fight to the death between Nessie and Oz's dinosaur robot. Will Lupin let Oz get away with his scheme?"
@@ -8699,6 +8799,10 @@
 "31572|2|9": {
 "n": "Now Museum, Now You Don't",
 "o": "An old man Lupin meets by chance turns out to be the grandson of Ukiyoe master Tooshuusai Sharaku. In order to test his own skill he has been switching his own works for Sharaku's originals, but suffered a heart attack just as he was about to make the last switch. At Fujiko's request, and after much trouble, Lupin succeeds in acting as Sharaku III's stand-in. But the old man has already died by that time. Where have the Ukiyoe gone?"
+},
+"31654|2|1": {
+"n": "Enter Flamedramon",
+"o": "The Digital World falls under attack from the Digimon Emperor, and the Digimon are unable to Digivolve. When Kari Kamiya, T.K. Takaishi, and their classmate, Davis Motomiya, enter the Digital World to save Tai Kamiya, Davis lifts the Digi-egg of Courage and meets Veemon, who is able to Armor Digivolve into Flamedramon and save them from an enslaved Monochromon"
 },
 "31713|1|1": {
 "n": "The Beginning of a Journey",
@@ -8924,6 +9028,10 @@
 "n": "Lost in Time",
 "o": "Under orders from Capt. Murphy, Stormy & Quinn attempt to hook up pirated cable-TV. After getting a picture, something goes haywire and sends Stormy & Quinn repeatedly back in time about 15 minutes. Then, after getting a picture, something goes haywire and sends Stormy & Quinn repeatedly back in time about 15 minutes. Then..."
 },
+"334|1|7": {
+"n": "Little Orphan Angry",
+"o": "An orphan says he is terminally ill so he can go to Sealab."
+},
 "334|4|10": {
 "n": "Sharko's Machine",
 "o": "Marco's illegitimate son applies for a job on Sealab. Can he pass the civil service exam with Debbie and Quinn helping?"
@@ -9055,6 +9163,10 @@
 "34782|1|11": {
 "n": "Cords",
 "o": "When Gowa's research on the artificial muscle recovered from Belgistan goes awry, the 3rd Experimentation Company is dispatched to try and resolve the situation. But the rogue pilot they must subdue isn't operating under normal circumstances."
+},
+"34782|1|12": {
+"n": "Rip",
+"o": "Yushiro and Miharu are captured by the Gowa Corporation and SSDF. While Miharu is interrogated, Yushiro is charged in trying to succeed in subduing the rogue TA pilot."
 },
 "34782|1|2": {
 "n": "Opening Movements",
@@ -9219,6 +9331,10 @@
 "3570|1|20": {
 "n": "The Summer, the Beach, Youth and Ghosts",
 "o": "Usagi, Ami, Rei, and Luna take a vacation in order to train, but the hotel they have booked is haunted by a strange phenomenon."
+},
+"3570|1|21": {
+"n": "An Animated Mess",
+"o": "Nephrite uses his most powerful Youma to target an animator working for the new Sailor V movie."
 },
 "3570|1|3": {
 "n": "Talk Radio",
@@ -10456,6 +10572,10 @@
 "n": "Project D",
 "o": "Project D's reputation is growing with every race. The team's next match pits Takumi against a downhill racer with technique very similar to his own."
 },
+"40424|4|1": {
+"n": "Encounter of Destiny",
+"o": "Following their narrow victory against Purple Shadow, Project D's reputation is at stake after a pair of imposters parade around Saitama. Initially Takumi seems oblivious to the incident, but takes notice after he is mistakenly blamed for taking advantage of a girl. Meanwhile, the final stage of Project D's expeditions is upon them, and is to be the hardest yet."
+},
 "4097|1|20": {
 "n": "Episode 20",
 "o": ""
@@ -10488,6 +10608,10 @@
 "n": "Deadomutt (1)",
 "o": "A hot new lawyer, the Blue Falcon, joins Harvey's law firm. Everyone's excited to have, for the first time, an ex-superhero on the firm."
 },
+"416|1|8": {
+"n": "Deadomutt (2)",
+"o": "The exciting conclusion of \"The Case of Crooked Creek.\" No, wait... \"Deadomutt.\""
+},
 "416|4|7": {
 "n": "The Death of Harvey Birdman",
 "o": "Harvey is upset when he must redo all of his cases. He soon realizes he has a much bigger problem to deal with, and he'll need Peanut and Judy's help."
@@ -10515,6 +10639,10 @@
 "4229|2|106": {
 "n": "Dyno-Might",
 "o": "When Blue Falcon appears with a destroyed Dynomutt, Dexter decides to build a new one."
+},
+"4229|2|107": {
+"n": "LABretto",
+"o": "The story of how Dexter was born and how he built his lab, in the style of a musical."
 },
 "4229|2|85": {
 "n": "Dad is Disturbed",
@@ -10900,6 +11028,10 @@
 "n": "Prologue to the Legend",
 "o": "The brave heroes pass through ancient mines guarded by a dragon."
 },
+"42713|1|10": {
+"n": "Demon Dragon of Fire Dragon Mountain",
+"o": "Our heroes challenge the Demon Dragon of Fire Dragon Mountain!"
+},
 "42713|1|2": {
 "n": "Blazing Departure",
 "o": "The story of the series begins with a goblin invasion."
@@ -11108,6 +11240,10 @@
 "n": "Suspect",
 "o": "Short on cash, Alex baby-sits Kelly's little sister and is accused of stealing."
 },
+"4289|2|6": {
+"n": "Pressure",
+"o": "Alex steals a test to help Nicole, who is cracking under the pressure of the exam. At the plant, George discovers that GC-161 has the capability to alter human genetic structure."
+},
 "4289|3|22": {
 "n": "Friends Like That",
 "o": "Alex's old friends don't like her new friend, and with good reason: The plant has hired the new girl as a spy at the school, and Lars now suspects George is a mole."
@@ -11212,6 +11348,10 @@
 "n": "A Little Piece of Home",
 "o": "Lex Luthor discovers Superman's vulnerability to Kryptonite, and attempts to exploit this weakness to rid himself once and for all of the Man of Steel."
 },
+"4303|1|6": {
+"n": "Feeding Time",
+"o": "After toxic chemicals transform janitor Rudy Jones into the energy-draining Parasite, he imprisons Superman, intent on keeping the Man of Steel as his own personal power source."
+},
 "4303|2|28": {
 "n": "Little Girl Lost (2)",
 "o": "When Superman is captured by Granny Goodness and her Female Furies, Supergirl follows them to the planet Apokolips to rescue him."
@@ -11291,6 +11431,10 @@
 "4334|1|1": {
 "n": "Five Day Forecast / Dance of Doom / Hand Man",
 "o": "Freakazoid does the weather, rescues a hostage high-school dance and loses a sidekick to marriage."
+},
+"4334|1|14": {
+"n": "",
+"o": ""
 },
 "4334|1|28": {
 "n": "",
@@ -11676,6 +11820,10 @@
 "n": "The Apes of Rath",
 "o": "Several agents have been murdered by someone with incredible strength.  The only clue is an empty banana peel.  It is soon deduced that the killer is an ape.\n\nCONTROL agents are receiving bananas in the mail and then being murdered, completely puzzling CONTROL. What they don't know is KAOS is using Chucko, an ape made to look like a human being, as the assassin. The plot thickens when Max receives a banana in the mail and a new agent, Chuck Armstrong, is assigned as his protector. Unfortunately, Armstrong is actually Chucko the Ape. Before Max discovers Armstrong's real identity, Armstrong reverts back to Chucko and takes 99 to the roof of Max's building, just like in King Kong."
 },
+"4455|5|11": {
+"n": "Age Before Duty",
+"o": "Max is bewildered when his young contact dies of old age.\n\nMax goes to meet CONTROL Agent Carruthers and finds Carruthers dying of old age. The problem is that Carruthers is only 28 years old. After that, more and more agents are rapidly aging and dying, thanks to a new invention by KAOS, Dorian Gray Paint. The paint ages the real person once it's put on a picture of that person. They turn  Max, 99, and the Chief into senior citizens right before they locate KAOS HQ."
+},
 "4455|5|2": {
 "n": "Ironhand",
 "o": "When IH Industries acquires KAOS, Max and 99 attempt Operation Baby Buggy Switch to stop the new head of KAOS, Ironhand, a man with an iron fist, from obtaining The Anti-Anti_Anti-Missle-Missle plans."
@@ -11707,6 +11855,10 @@
 "4455|5|9": {
 "n": "Physician:  Impossible",
 "o": "Mistaken for a doctor and his nurse, Max and 99 are kidnapped and forced to operate on a wounded gangster.\n\nCONTROL is transporting vicious killer Big Eddie Little to jail by pretending to run in a marathon with him. Little breaks away from Max, but not before Max shoots him in the shoulder. Little gets away, vowing to kill Max. Max ignores his threats and goes to visit 99 and the twins in the hospital. Dressed in hospital scrubs, Max and 99 are taken for a doctor and nurse by KAOS and taken to a remote cabin to remove the bullet from Little's shoulder. Only by pretending to remove the bullet can Max escape from the cabin alive."
+},
+"4482|1|14": {
+"n": "Samantha Meets the Folks",
+"o": "Aunt Clara comes to visit when Samantha meets Darrin's parents or the first time, his mother, Phyllis feels pushed aside, but his father Frank likes Samantha, thinking she's a lovely girl. When her daughter-in-law serves a magnificent dinner, Samantha confesses that it was actually Aunt Clara who helped her with the food, and that she is still learning how to be a magnificent cook."
 },
 "4482|1|15": {
 "n": "A Vision of Sugar Plums",
@@ -11802,6 +11954,10 @@
 },
 "45116|1|11": {
 "n": "Gate of Izolude",
+"o": ""
+},
+"45116|1|12": {
+"n": "Tomorrow",
 "o": ""
 },
 "45116|1|2": {
@@ -12087,6 +12243,10 @@
 "45194|3|5": {
 "n": "Police Commission - DR-13",
 "o": "There is a police crackdown on dishonest tow truck operators. Joe and Bill are assigned to investigate 6 complaints against the same tow truck company."
+},
+"45194|3|6": {
+"n": "Homicide - DR-06",
+"o": "Joe and Bill review the progress report of a homicide (thus the name of the episode). Joe has invited Bill and his wife to his apartment for dinner. The dinner is constantly interrupted by neighbors asking for advice and complaining about a loud party. One neighbor calls to say that someone is breaking into the coin boxes in the laundry room. Joe and Bill grab their guns and investigate."
 },
 "453|1|13": {
 "n": "Ed the Tout",
@@ -12524,6 +12684,10 @@
 "n": "Goldfish",
 "o": "Brak promises to take care of Mr. Thundercleese's goldfish, Mr. Tickles, while he is away. Goldfish eat ham don't they?"
 },
+"481|1|3": {
+"n": "Time Machine",
+"o": "Brak and Zorak fail to get their homework done on time, so they borrow a time machine to go back and set things right."
+},
 "481|1|4": {
 "n": "War Next Door",
 "o": "After an altercation with a robot sent to kill Thundercleese, Zorak coughs up a lump from his throat; miraculously, he now has a beautiful man-voice."
@@ -12788,6 +12952,10 @@
 "n": "Zeta",
 "o": "Terry becomes suspicious when his biology teacher starts acting oddly. The strange behavior culminates in a manic chase and shootout with federal agents after school, leading him to get involved as Batman. When Commissioner Gordon and her men find the teacher gagged and bound in her home, the truth comes out: an intelligent synthoid code-named Zeta is on the loose. Designed for stealth and assassination, it has the ability to disguise itself as any person using a holographic generator. Batman joins in the hunt for Zeta, but when he corners the robot he discovers that Zeta ran away from the federal agency because he doesn't want to kill. Gary Cole makes his first and only appearance as the voice of Zeta, before Diedrich Bader assumed the role for the Zeta Project spin-off series. Joe Spano makes his first appearance as agent Bennet."
 },
+"513|2|21": {
+"n": "Plague",
+"o": "High school jock Nelson unwittingly smuggles a glass vial with an unknown green fluid into Gotham, which is seized at customs. In the parking lot, he's attacked by the Stalker, who demands to know the whereabouts of the vial. Batman interferes with Stalker's flight, but is in turn stopped by agent Bennet, who tells him Stalker is helping them track Falseface, an identity-switching mercenary working for Cobra, a secret organization holding Gotham hostage with a horrific chemical weapon. Despite his misgivings, Batman teams up with Stalker to find Falseface and stop Cobra's plans."
+},
 "513|2|3": {
 "n": "Joyride",
 "o": "An experimental military warcraft makes an emergency landing in the middle of nowhere, where it's seized by a bunch of Jokerz out initiating a new member. Batman and its designer, Dr. Price, race to stop the Jokerz before they lay waste to the city -- and before the nuclear core goes critical."
@@ -12955,6 +13123,10 @@
 "5368|2|22": {
 "n": "The Tree House",
 "o": "The boys quarrel over Pokey being able to sleep in their new tree house."
+},
+"5368|2|23": {
+"n": "The Visitor",
+"o": "The Millers welcome a Japanese exchange student--and run into bigotry from a neighbor who has never gotten over World War II."
 },
 "5368|2|3": {
 "n": "The Kittens",
@@ -13344,6 +13516,10 @@
 "n": "The Last Days of Happosai...?",
 "o": "A fortune telling classmate of Akane predicts that Happosai hasn't get long to live, and that Ranma and Akane will soon be married. When the old master starts showing signs of weakness, the unwilling fiancees better hope they find a cure - fast."
 },
+"57706|1|58": {
+"n": "Two, Too Violent Girls: Ling-Ling and Lung-Lung",
+"o": "Two younger warriors from Shampoo's tribe show up, and are shocked to learn that she hasn't killed Ranma yet. Outraged, they decide to dispatch Ranma themselves, using their fearsome 'Dance of the Great Fire Dragon' technique."
+},
 "57706|1|9": {
 "n": "True Confessions! A Girl's Hair is Her Life!",
 "o": "Akane's accidental haircut brings a temporary reprieve in Ranma and Ryoga's fighting. Stunned, she wanders off alone, thinking about the loss of the one thing that wasn't 'tomboyish' about her."
@@ -13371,6 +13547,10 @@
 "5895|1|5": {
 "n": "Brittle Bullet",
 "o": "Jealousy spurs an epic pellet gun battle between Naota and his dad over Haruko. The object of her desire will be revealed, and she’ll do whatever it takes to get him!"
+},
+"5895|1|6": {
+"n": "FLCLimax",
+"o": "A hand statue looms over the Medical Mechanica building, threatening to iron out the city. As Mamimi’s new pet turns out to be a crucial element to Haruko’s plans, Naota finally proves that he’s no pushover."
 },
 "60572|1|1": {
 "n": "Pokémon - I Choose You!",
@@ -13732,6 +13912,10 @@
 "n": "Shoo Ed",
 "o": "Jonny 2x4 irritates Kevin by hanging around him all the time."
 },
+"606|2|21": {
+"n": "Ed in a Halfshell",
+"o": "Sarah puts Ed in charge of Jimmy. When the guys attempt to play with Jimmy, Eddy decides to show him what it's like to be a grown-up."
+},
 "606|2|3": {
 "n": "Knock Knock Who's Ed?",
 "o": "Sarah locks the Eds out of the house as a movie marathon starts. They try to get into the other kids' houses to watch it."
@@ -13860,6 +14044,10 @@
 "n": "Dream Scheme",
 "o": "Putting everyone in the world asleep can be a hard job so to make it easier Sandman puts the world to sleep forever."
 },
+"607|3|1": {
+"n": "Fallen Arches",
+"o": "Old supervillains break out of the retirement home, and the Powerpuff Girls get old superheroes out of retirement to beat them."
+},
 "609|1|1": {
 "n": "Oliver Buys A Farm",
 "o": "New York lawyer Oliver Douglas quits his job at the law firm of Felton, O'Connell, Clay, Blakely, Harmon, Dillion & Pasteur and buys a farm in Hooterville, sight unseen. The locals are astounded that Haney had managed to unload the place on someone and try to talk him out of it. Laying her eyes on the dilapidated farmhouse for the first time, Lisa bursts into tears."
@@ -13955,6 +14143,10 @@
 "609|1|30": {
 "n": "The Rains Came",
 "o": "A drought in Hooterville has crops wilting in the fields. Oliver is so desperate, he agrees to pay Haney $350 if he can bring some relief. That's when Haney presents dancing Chief Thundercloud. When the rains eventually arrive, Oliver refuses to pay. He says the Chief's dancing is not what did the trick."
+},
+"609|1|31": {
+"n": "Culture",
+"o": "The \"Every Other Wednesday Afternoon Discussion Club\" decides to bring culture to the valley by starting the Hooterville Symphony Orchestra. Oliver calls the women \"nuts\" for considering such a ridiculous idea. Undeterred, Lisa calls her conductor friend Sir Geffory, aka \"Poopsie\", to come and conduct the orchestra. What he encounters is the Hooterville Volunteer Fire Department Marching Band playing the only song they know."
 },
 "609|1|4": {
 "n": "The Best Laid Plans",
@@ -14151,6 +14343,10 @@
 "6223|3|1": {
 "n": "A Fine Romance",
 "o": "Chris tries everything to stop his mother from marrying Tom."
+},
+"6223|3|2": {
+"n": "The Mayday Kid",
+"o": "When mayday calls seem like a hoax, Tom starts to think Chris might have something to do with it..."
 },
 "6223|3|21": {
 "n": "",
@@ -14436,6 +14632,10 @@
 "n": "Nothing to Sneeze At",
 "o": "A mistake at the hospital endows Beverly with a nose, but the stench of her husband Ed is making her sick."
 },
+"6592|1|1": {
+"n": "Sidekicked",
+"o": "Earthworm Jim fires Peter Puppy after he let Professor Monkey-For-A-Head get away. Jim auditions new sidekicks while he attempts to rescue Princess What's-Her-Name from Psy-Crow"
+},
 "6592|1|10": {
 "n": "The Great Secret of the Universe",
 "o": "Evil the Cat releases a beast named \"Rosebud\" to assist him in destroying the universe. However, Rosebud is a little too mellow to go with Evil's sinister plot, even though he knows \"The Great Secret of the Universe\""
@@ -14595,6 +14795,10 @@
 "6636|2|2": {
 "n": "My Name Is Erek",
 "o": "The Animorphs have a new classmate with superhuman abilities. Is he friend or foe? Human or alien?"
+},
+"6636|2|3": {
+"n": "Changes (1)",
+"o": "While in morph, Jake is taken by animal rights activists. Will he escape before he has to morph back?"
 },
 "66558|1|1": {
 "n": "The Rise of Voltron",
@@ -15088,6 +15292,10 @@
 "n": "I'm Cute",
 "o": "Dot sings a song about how cute she is, while her brothers slowly get sick of the whole spectacle."
 },
+"82|1|143": {
+"n": "Meet Minerva",
+"o": "A frustrated and lovelorn Minerva avoids a tenacious dachshund named Newt, who either wants to capture her or have her!"
+},
 "82|1|87": {
 "n": "Very Special Opening",
 "o": "The Warners announce that this will be a very special episode due to characters being mixed up."
@@ -15280,6 +15488,10 @@
 "n": "Spark of Darkness",
 "o": "In the wake of Megatron's demise, something horrible haunts the planet Cybertron."
 },
+"932|2|11": {
+"n": "Endgame: The Downward Spiral (1)",
+"o": "Banding together inside Megatron's floating fortress, the Maximals must protect the Sparks from the desperate despot."
+},
 "932|2|2": {
 "n": "Savage Noble",
 "o": "While trying to recruit the Vehicons, the Maximals discover themselves being stalked by an all new threat."
@@ -15459,6 +15671,10 @@
 "962|1|2": {
 "n": "Arctic Splashdown",
 "o": "A foreign submarine crew races Dr. Quest and his recovery team (aboard an American icebreaker) to a downed experimental missile in the Arctic ice cap."
+},
+"962|1|20": {
+"n": "The Invisible Monster",
+"o": "Dr. Quest responds to the distress signal from a fellow scientist, who has accidentally unleashed an (invisible) energy monster on a South Pacific island."
 },
 "962|1|3": {
 "n": "The Curse of Anubis",
@@ -15679,6 +15895,10 @@
 "nm": "",
 "ov": ""
 },
+"2 stupid dogs|1|3": {
+"nm": "Love in the Park/Quark/Vegas Buffet",
+"ov": "Secret and Morocco meet their biggest challenge in the smallest criminal on earth."
+},
 "2 stupid dogs|1|4": {
 "nm": "Show and Tell/Queen Bea/At the Drive-in",
 "ov": "It's show and tell at Kenny's school, and he plans to bring his father's bowling trophy, but when it shatters, he decides to bring the two dogs to class. / After seeing an intermission commercial for the concession stand on a driv..."
@@ -15840,6 +16060,10 @@
 "ov": "Crooks have constructed a small mobile town. They use it as a speed trap to snare money from unsuspecting motorists. For bigger game, they advertise fifty cent steaks and free coffee to hijack trucks carrying valuable merchandise...."
 },
 "adventures of superman|5|4": {
+"nm": "",
+"ov": ""
+},
+"adventures of superman|5|5": {
 "nm": "",
 "ov": ""
 },
@@ -16007,6 +16231,10 @@
 "nm": "",
 "ov": ""
 },
+"animaniacs|1|143": {
+"nm": "",
+"ov": ""
+},
 "animaniacs|1|94": {
 "nm": "",
 "ov": ""
@@ -16090,6 +16318,10 @@
 "animorphs|2|2": {
 "nm": "My Name Is Erek",
 "ov": "The Animorphs witness a bizarre child with superhuman strength, who they soon discover is Erek, a member of the android race known as the Chee. Erek and the Chee need Jake and the other Animorphs' assistance to recover their holog..."
+},
+"animorphs|2|3": {
+"nm": "",
+"ov": ""
 },
 "aqua teen hunger force|1|1": {
 "nm": "Rabbot",
@@ -16195,6 +16427,10 @@
 "nm": "Zeta",
 "ov": "Batman meets a good-hearted artificially intelligent robot assassin on the run from his creators."
 },
+"batman beyond|2|21": {
+"nm": "Plague",
+"ov": "Batman and Stalker must work together to stop the Kobra cult from unleashing a fearsome bioweapon on the populous."
+},
 "batman beyond|2|4": {
 "nm": "Lost Soul",
 "ov": "When a digitized consciousness of a deceased computer genius is revived, it starts causing havoc throughout the city before it decides to take over the systems of Terry's batsuit next."
@@ -16274,6 +16510,10 @@
 "batman the animated series|1|33": {
 "nm": "Cat Scratch Fever",
 "ov": "Selina Kyle uncovers a plot to infect stray animals with a deadly disease that will be transmitted to the human population."
+},
+"batman the animated series|1|34": {
+"nm": "I Am the Night",
+"ov": "On the anniversary of the death of Bruce's parents, Batman expresses doubts about whether or not he should continue his one-man war against crime."
 },
 "batman the animated series|1|35": {
 "nm": "Almost Got 'im",
@@ -16388,6 +16628,10 @@
 "ov": "Having destroyed his world, Optimus must face the consequences before The Matrix."
 },
 "beast machines|2|10": {
+"nm": "",
+"ov": ""
+},
+"beast machines|2|11": {
 "nm": "",
 "ov": ""
 },
@@ -16599,6 +16843,10 @@
 "nm": "Ansatsu",
 "ov": "During a hunt, Griffith and Charlotte grow closer."
 },
+"bewitched|1|14": {
+"nm": "Samantha Meets the Folks",
+"ov": "Samantha meets Darrin's parents for the first time while Aunt Clara is also visiting."
+},
 "bewitched|1|15": {
 "nm": "A Vision of Sugar Plums",
 "ov": "When an orphan visits the Stevens' for Christmas who doesn't believe in Santa Claus, Samantha takes him to the North Pole to visit the man himself."
@@ -16731,6 +16979,10 @@
 "nm": "Beck Comes Back",
 "ov": "Beck escapes from prison and manages to get wrapped up in a case that Roger and Dorothy are involved in. Soon even the police get involved and things get even more complicated."
 },
+"big o|2|1": {
+"nm": "Roger the Wanderer",
+"ov": "Roger and Dorothy battle against three foreign mechs when he takes a hit. Suddenly he finds himself 40 years in the past and living a different life, causing him to question his existence."
+},
 "blue s clues|1|1": {
 "nm": "",
 "ov": ""
@@ -16756,6 +17008,10 @@
 "ov": ""
 },
 "blue s clues|1|8": {
+"nm": "",
+"ov": ""
+},
+"blue s clues|1|9": {
 "nm": "",
 "ov": ""
 },
@@ -17535,6 +17791,10 @@
 "nm": "",
 "ov": ""
 },
+"dexter s laboratory|2|107": {
+"nm": "",
+"ov": ""
+},
 "dexter s laboratory|2|86": {
 "nm": "",
 "ov": ""
@@ -17778,6 +18038,10 @@
 "dragnet 1967|3|5": {
 "nm": "Police Commission: DR-13",
 "ov": "Friday and Gannon are assigned to investigate complaints from motorists about a tow truck driver who takes advantage of those who are in trouble on the highway."
+},
+"dragnet 1967|3|6": {
+"nm": "Homicide: DR-06",
+"ov": "Friday and Gannon investigate the murder of a man found in an alley, with no leads or witnesses. Friday invites Gannon and his wife, and a date over to his apartment for a dinner party."
 },
 "dragon ball z abridged|1|3": {
 "nm": "",
@@ -18703,6 +18967,14 @@
 "nm": "Bow to the Prince",
 "ov": "Vegeta shows cell his new power while Goku and Gohun train."
 },
+"dragon ball z|9|5": {
+"nm": "Hour of Temptation",
+"ov": "Vegeta quickly pounds Cell six feet into the ground! With his back against the wall, the monstrous android attacks Vegeta's weakest point: his arrogance! Can the Saiyan Prince resist Cell's tempting challenge?"
+},
+"dragon ball z|9|6": {
+"nm": "Krillin's Decision",
+"ov": "With beautiful Android 18 in his sights, Krillin clutches the controller that will shut her down forever. But when the moment arrives, the little man hesitates! All the while, Cell looms overhead, hungry for perfection!"
+},
 "dragon ball|1|1": {
 "nm": "",
 "ov": ""
@@ -19027,6 +19299,10 @@
 "nm": "",
 "ov": ""
 },
+"dragon ball|3|38": {
+"nm": "",
+"ov": ""
+},
 "dragon ball|3|4": {
 "nm": "The Flying Fortress - Vanished!",
 "ov": "Pilaf leaves the village with the dragon ball. Colonel Silver follows him, but Pilaf shoots down Silver's plane. Goku returns to the ruined village with Chi Chi, and they learn what happened from the Ox King. Goku leaves to find t..."
@@ -19070,6 +19346,10 @@
 "dragon ball|5|31": {
 "nm": "",
 "ov": ""
+},
+"earthworm jim|1|1": {
+"nm": "Sidekicked",
+"ov": "After one transformation too many, Jim fires Peter Puppy and tries out a string of new sidekicks when Princess What's-Her-Name is captured by Psy-Crow."
 },
 "earthworm jim|1|10": {
 "nm": "The Great Secret of the Universe",
@@ -19272,6 +19552,10 @@
 "ov": "Sarah kicks Ed out of the house right before his big Monster Movie Marathon airs on TV. / The Eds decide to learn until they finally know everything and become famous."
 },
 "ed edd n eddy|2|20": {
+"nm": "",
+"ov": ""
+},
+"ed edd n eddy|2|21": {
 "nm": "",
 "ov": ""
 },
@@ -19647,6 +19931,10 @@
 "nm": "Burabure",
 "ov": "Love begins to blossom as Nazis, robots, and aliens battle."
 },
+"flcl|1|6": {
+"nm": "Furikura",
+"ov": "The Giant Hand gets a giant hand."
+},
 "flipper 1964|1|1": {
 "nm": "",
 "ov": ""
@@ -19666,6 +19954,10 @@
 "flipper 1964|1|13": {
 "nm": "Lady and the Dolphin: Part 2",
 "ov": "Hap pressures the boys to take Congresswoman Browning on an underwater tour of the park as she considers its possible closure, but technical problems threaten the lives of the divers."
+},
+"flipper 1964|1|14": {
+"nm": "Danger",
+"ov": "After Hap tells the boy a tall tale about catching a fish, the boys con him into going fishing with them the following day. However, there is danger close by in the form of a father and son reunion."
 },
 "flipper 1964|1|3": {
 "nm": "",
@@ -20023,6 +20315,10 @@
 "nm": "",
 "ov": ""
 },
+"flipper 1995|3|2": {
+"nm": "The Mayday Kid",
+"ov": "A distress signal is thought to be a hoax; Chris attempts to save the victims of a boating accident."
+},
 "flipper 1995|4|10": {
 "nm": "Free Diving",
 "ov": "Champion free-driver, Stephanie, will do anything to break the world free-driving record, including risking her life. Tom and Flipper race to the rescue when Stephanie lapses into unconsciousness hundreds of feet under the ocean surface."
@@ -20118,6 +20414,10 @@
 "freakazoid|1|1": {
 "nm": "Five Day Forecast/Dance of Doom/Hand Man",
 "ov": "Freakazoid does the weather, rescues a hostage high-school dance and loses a sidekick to marriage."
+},
+"freakazoid|1|14": {
+"nm": "",
+"ov": ""
 },
 "freakazoid|1|30": {
 "nm": "",
@@ -20347,6 +20647,10 @@
 "nm": "Powerful Enemy! Chapman's Heroic Challenge",
 "ov": "Domon tries to defeat Neo England Gundam Fighter, Gentle Chapman to enjoys cheating in his Gundam fights."
 },
+"gaogaigar|1|12": {
+"nm": "",
+"ov": ""
+},
 "gaogaigar|1|2": {
 "nm": "",
 "ov": ""
@@ -20386,6 +20690,10 @@
 "gasaraki|1|11": {
 "nm": "Kizuna",
 "ov": "When Gowa's research on the artificial muscle recovered from Belgistan goes awry, the 3rd Experimentation Company is dispatched to try and resolve the situation. But the rogue pilot they must subdue isn't operating under normal ci..."
+},
+"gasaraki|1|12": {
+"nm": "Hokorobi",
+"ov": "Yushiro and Miharu are captured by the Gowa Corporation and SSDF. While Miharu is interrogated, Yushiro is charged in trying to succeed in subduing the rogue TA pilot."
 },
 "gasaraki|1|2": {
 "nm": "Jo no mai",
@@ -20502,6 +20810,10 @@
 "get smart 1965|5|10": {
 "nm": "The Apes of Rath",
 "ov": "Agents are receiving bananas and being murdered. Max receives one and is being protected by Agent Armstong an ape that was surgically changed to look like a human."
+},
+"get smart 1965|5|11": {
+"nm": "Age Before Duty",
+"ov": "Everyone in CONTROL is aging rapidly and Max and 99 must find out why before they die of old age."
 },
 "get smart 1965|5|2": {
 "nm": "Ironhand",
@@ -20638,6 +20950,10 @@
 "green acres|1|30": {
 "nm": "The Rains Came",
 "ov": "A drought in Hooterville has crops wilting in the fields. Oliver is so desperate, he agrees to pay Haney $350 if he can bring some relief. That's when Haney presents dancing Chief Thundercloud. When the rains eventually arrive, Oliver refuses to pay. He claims the Chief's dancing is not what did the trick."
+},
+"green acres|1|31": {
+"nm": "Culture",
+"ov": "The \"Every Other Wednesday Afternoon Discussion Club\" decides to bring culture to the valley by starting the Hooterville Symphony Orchestra. Oliver calls the women \"nuts\" for considering such a ridiculous idea. Undeterred, Lisa calls her conductor friend Sir Geoffrey to come and conduct the orchestra. What he encounters is the Hooterville Volunteer Fire Department Marching Band playing the only song they know."
 },
 "green acres|1|4": {
 "nm": "",
@@ -21143,6 +21459,10 @@
 "nm": "Deadomutt: Part 1",
 "ov": "A hot new lawyer, Blue Falcone, joins Harvey's law firm. Everyone's excited to have, for the first time, an ex-superhero on the firm. Harvey does nothing to conceal his jealousy-or his hatred for the annoying Dynomutt. When Dynomu..."
 },
+"harvey birdman|1|8": {
+"nm": "Deadomutt: Part 2",
+"ov": "Harvey's fate is decided in this conclusion to the Dynomutt murder trial."
+},
 "hey arnold|1|33": {
 "nm": "",
 "ov": ""
@@ -21418,6 +21738,10 @@
 "i am weasel|5|1": {
 "nm": "",
 "ov": ""
+},
+"i am weasel|5|10": {
+"nm": "I.R.'s First Bike",
+"ov": "I.R. gets a bike for Christmas. Learning of his inexperience, Weasel tries to help him."
 },
 "i am weasel|5|2": {
 "nm": "I Am Viking",
@@ -21716,6 +22040,10 @@
 "ov": ""
 },
 "initial d first stage|2|6": {
+"nm": "",
+"ov": ""
+},
+"initial d first stage|4|1": {
 "nm": "",
 "ov": ""
 },
@@ -22067,6 +22395,10 @@
 "nm": "",
 "ov": ""
 },
+"johnny bravo|3|48": {
+"nm": "",
+"ov": ""
+},
 "jonny quest|1|10": {
 "nm": "Shadow of the Condor",
 "ov": "The Quests make an emergency landing in the Andeas where a German World War I ex-fighter pilot wants to take on and kill Race in an aerial dogfight."
@@ -22106,6 +22438,10 @@
 "jonny quest|1|19": {
 "nm": "Attack of the Tree People",
 "ov": "Marooned after a boat fire, Jonny, Hadji and Bandit are taken in by friendly island apes. Two poachers, hearing of a reward for their return, seek to profit by turning the Quests' misfortune into a ransom demand."
+},
+"jonny quest|1|20": {
+"nm": "",
+"ov": ""
 },
 "jonny quest|1|3": {
 "nm": "The Curse of Anubis",
@@ -22406,6 +22742,10 @@
 "lassie 1954|2|22": {
 "nm": "The Tree House",
 "ov": "After building an elaborate treehouse, Jeff and Porky decide to spend the night inside, but have a falling out when Porky's dog won't stop howling."
+},
+"lassie 1954|2|23": {
+"nm": "The Visitor",
+"ov": "The boy the Millers receive in a 4H youth exchange program is unexpectedly Japanese which stirs post WWII prejudices for some in the area to the extent the Miller farm is threatened."
 },
 "lassie 1954|2|3": {
 "nm": "The Kittens",
@@ -23284,6 +23624,10 @@
 "ov": ""
 },
 "monster rancher|1|6": {
+"nm": "",
+"ov": ""
+},
+"monster rancher|1|7": {
 "nm": "",
 "ov": ""
 },
@@ -24211,6 +24555,10 @@
 "nm": "",
 "ov": ""
 },
+"record of lodoss war|1|10": {
+"nm": "Recovery... A Mission Assigned",
+"ov": ""
+},
 "record of lodoss war|1|2": {
 "nm": "",
 "ov": ""
@@ -24596,6 +24944,10 @@
 "ov": ""
 },
 "rurouni kenshin|1|6": {
+"nm": "",
+"ov": ""
+},
+"rurouni kenshin|1|7": {
 "nm": "",
 "ov": ""
 },
@@ -25227,6 +25579,10 @@
 "nm": "Lost in Time",
 "ov": "While pirating cable television for Captain Murphy, Quinn and Stormy are caught in a 15-minute time warp as Sealab continually blows up."
 },
+"sealab 2021|1|7": {
+"nm": "Little Orphan Angry",
+"ov": "A \"terminally ill orphan\" comes aboard Sealab, courtesy of the Final Request Foundation, with sinister plans in his mind."
+},
 "sealab 2021|4|10": {
 "nm": "Sharko's Machine",
 "ov": "With Marco's untimely passing, his illegitimate son applies for a job on Sealab. In order to get hired or at least get qualified, he must pass the civil service exam."
@@ -25502,6 +25858,10 @@
 "slayers|1|10": {
 "nm": "Jackpot! Noru ka Soru ka no Oobakuchi!",
 "ov": "Lina and the others challenge the Dark Lord, Shabranigdo. Unfortunately, he is too powerful and no magic works against him. In the final moment, Rezo gets away from the body of Shabranigdo and Lina's Giga Slave smashes the Dark Lord."
+},
+"slayers|1|12": {
+"nm": "Lovely! Amelia no Mahou Shugyou",
+"ov": ""
 },
 "slayers|1|2": {
 "nm": "Bad! Mirra Otoko wa Shumi Janai!",
@@ -25871,6 +26231,10 @@
 "nm": "",
 "ov": ""
 },
+"starship troopers|1|21": {
+"nm": "",
+"ov": ""
+},
 "starship troopers|1|3": {
 "nm": "Maria",
 "ov": ""
@@ -25970,6 +26334,10 @@
 "static shock|4|7": {
 "nm": "Hoop Squad",
 "ov": "Mr. Hawkins takes Virgil and Richie to the All Star Basketball game in Los Angeles, where Static and Gear team up with an All Star team of heroes."
+},
+"static shock|4|8": {
+"nm": "",
+"ov": ""
 },
 "stingray 1964|1|10": {
 "nm": "Titan Goes Pop",
@@ -26170,6 +26538,10 @@
 "superman the animated series|1|5": {
 "nm": "A Little Piece of Home",
 "ov": "Lex Luthor learns that Superman is vulnerable to kryptonite and attempts to use it to kill Superman."
+},
+"superman the animated series|1|6": {
+"nm": "Feeding Time",
+"ov": "A lowly janitor is transformed into the Parasite, a superhuman capable of draining and harnessing the energy, powers, and memories of any living being...including Superman."
 },
 "superman the animated series|3|10": {
 "nm": "Unity",
@@ -26511,6 +26883,10 @@
 "nm": "The Big Quiet",
 "ov": "Little Pete attempts to deal with the death of Gary the Lizard, while Big Pete is stumped by his inability to have a conversation with Dad."
 },
+"the adventures of pete pete|2|5": {
+"nm": "",
+"ov": ""
+},
 "the adventures of pete pete|3|10": {
 "nm": "Pinned",
 "ov": "Big Pete tries to get his varsity letter by joining the wrestling team."
@@ -26698,6 +27074,10 @@
 "the brak show|1|2": {
 "nm": "",
 "ov": ""
+},
+"the brak show|1|3": {
+"nm": "Time Machine",
+"ov": "Afte forgetting about doing their homework, Brak and Zorak use a time machine and go back in time to do their homework yesterday so Mom and Dad will let them go to a seafood restaurant."
 },
 "the brak show|1|4": {
 "nm": "War Next Door",
@@ -26975,6 +27355,10 @@
 "nm": "",
 "ov": ""
 },
+"the lucy show|6|3": {
+"nm": "Lucy and the French Movie Star",
+"ov": "A European movie company fronted by a famous French movie actor comes to Los Angeles to set up shop. Mr. Mooney's plans to land their account are nearly scuttled when Lucy becomes inebriated on French champagne."
+},
 "the many loves of dobie gillis|1|21": {
 "nm": "Dobie Spreads a Rumor",
 "ov": "Dobie plots to make Zelda more appealing to other boys by spreading a rumor that Zelda's father is inheriting one million dollars."
@@ -27062,6 +27446,10 @@
 "the many loves of dobie gillis|2|11": {
 "nm": "Parlez-Vous English?",
 "ov": "Hungry for culture and sophistication, Mrs. Gillis befriends a French modern artist and encourages Dobie to date his existentialist poet daughter, but Yvette has her eyes set on the elder Mr. Gillis. The episode is highlighted by ..."
+},
+"the many loves of dobie gillis|2|12": {
+"nm": "The Day the Teachers Disappeared",
+"ov": "Parents pinch-hit for the teachers when a flu epidemic fells the faculty. Dobie livens up Mrs. Kenney's music class by singing \"Don't Send a Rabbit\" from Dwayne Hickman's 1960 Capitol LP \"Dobie.\""
 },
 "the many loves of dobie gillis|2|2": {
 "nm": "You Ain't Nuthin' But a Houn' Dog",
@@ -27275,6 +27663,10 @@
 "nm": "Lily's Star Boarder",
 "ov": "Against Herman's wishes, Lily has decided to rent the spare room. Out of 27 applicants, only one man is willing to cross the front door: Chester Skinner, only he refuses to explain his profession. Herman immediately gets jealous and, after finding a gun in Chester's room, is convinced their guest is on the wrong side of the law and must be stopped."
 },
+"the munsters|2|9": {
+"nm": "John Doe Munster",
+"ov": "Herman develops amnesia after a three hundred pound safe falls on his head (and bounces off). The police take him into protective custody and rename him 'John Doe'. The only way for Lily to bring her husband home is to legally adopt him. When 'John' still doesn't show any sign of recognition after ten days, Lily and Grandpa comes up with a plan to shock John back into Herman by having Grandpa disguise himself as Rock Hudson and pretend to woo Lily. He ends up looking more like Rudolph Valentino instead."
+},
 "the mysterious cities of gold|1|35": {
 "nm": "The Olmec Machine",
 "ov": "Esteban, Zia and Tao are waiting outside the base when Gaspard and Gomez take them by surprise and demand to be taken to the Cities of Gold. Meanwhile, Wanacocha arrives to announce their victory to Mendoza, but the latter becomes..."
@@ -27368,6 +27760,10 @@
 "ov": ""
 },
 "the patty duke show|3|10": {
+"nm": "",
+"ov": ""
+},
+"the patty duke show|3|11": {
 "nm": "",
 "ov": ""
 },
@@ -27534,6 +27930,10 @@
 "the powerpuff girls|2|9": {
 "nm": "",
 "ov": ""
+},
+"the powerpuff girls|3|1": {
+"nm": "Fallen Arches/The Mane Event",
+"ov": "\"Fallen Arches\" A gang of old-time villains come out of retirement when they discover the town is being protected by little girls. When the Girls realize that they can't fight their elders, they must enlist the best superhero team of the past to save the city."
 },
 "the real adventures of jonny quest|1|1": {
 "nm": "The Darkest Fathoms",
@@ -27744,6 +28144,10 @@
 "ov": "Alex goes into a house rumored to be haunted on Halloween night, and uncovers not only a ghost, but somebody who might know the truth about the childhood of Alex's worst enemy and what drove her to be so corrupt."
 },
 "the secret world of alex mack|2|5": {
+"nm": "",
+"ov": ""
+},
+"the secret world of alex mack|2|6": {
 "nm": "",
 "ov": ""
 },
@@ -28039,6 +28443,10 @@
 "nm": "Truth of Mistake",
 "ov": "Meryl and Milly seek shelter in the mansion of Cliff Schezar, a wealthy man who has hired Vash as a bodyguard! Have the girls finally found the infamous gunslinger? Or is Cliff hiding something?"
 },
+"trigun|1|3": {
+"nm": "Peace Maker",
+"ov": "Vash is looking for a renowned gunsmith named Frank Marlon. He finds him - but the legendary craftsman is a drunken mess! Making things worse, a group of bandits has learned that there's no sheriff in town!"
+},
 "ufo|1|10": {
 "nm": "The Square Triangle",
 "ov": "Liz Newton and her lover Cass are planning the murder of Liz's husband Jack. A UFO craft lands near to her remote woodland cottage and an alien gets out to explore the surroundings. Believing the alien to be Jack, Liz and Cass sho..."
@@ -28304,6 +28712,10 @@
 "ov": ""
 },
 "yuyu hakusho|1|10": {
+"nm": "",
+"ov": ""
+},
+"yuyu hakusho|1|11": {
 "nm": "",
 "ov": ""
 },
@@ -28725,6 +29137,7 @@
 "Bugs Bunnys Halloween Hijinks": "",
 "Busy World of Richard Scarry": "Busytown is an enchanting place that's abuzz with energy and life. Young audiences are invited to sing and laugh along as Huckle Cat, Lowly Worm, and other beloved characters from acclaimed author Richard Scarry make their way through the day exploring their happy and lively world.",
 "Candle Jack": "",
+"Captain America": "Following the events of “Avengers: Endgame”, the Falcon, Sam Wilson and the Winter Soldier, Bucky Barnes team up in a global adventure that tests their abilities, and their patience.",
 "Captain Scarlet and the Mysterons": "Captain Scarlet heads up an international intelligence agency as they battle against the Mysterons, an alien species from Mars that vows vengeance after a misunderstanding with humans.",
 "Car 54, Where Are You?": "The misadventures of two of New York's finest in the 53rd precinct in the Bronx. Toody, the short, stocky and dim-witted one, either saves the day or messes things up, much to the chagrin of Muldoon, the tall, lanky and smart one.",
 "Cartoon Planet": "Cartoon Planet is an animated variety show that originally ran from 1995 to 1998, and from March 30, 2012 to present on Cartoon Network. A spin-off of the animated Space Ghost Coast to Coast talk show, the original premise was that Space Ghost had recruited his imprisoned evil arch nemesis Zorak and his loud and extremely dimwitted archenemy Brak to assist him in hosting a variety show.\n\nCartoon Planet began as an hour-long block of cartoons hosted by Space Ghost, Zorak, and Brak. They would introduce full cartoons from the Turner Entertainment library, such as old theatrical shorts and Hanna-Barbera cartoons, including the original 1960s Space Ghost episodes. The host segments were often original songs and ad libbed skits. New material ceased being made in 1997, and most of the songs and skits were re-packaged into 22 half-hour episodes without cartoons.",
@@ -28790,6 +29203,7 @@
 "Freakazoid": "The adventures of  Freakazoid, a manic, insane superhero who battles with an array of super villains.",
 "Freakazoid In Arms Way": "",
 "Fullmetal Alchemist": "Disregard for alchemy’s laws ripped half of Edward Elric’s limbs from his body and left his brother Alphonse’s soul clinging to a suit of armor. To restore what was lost, the brothers seek the Philosopher’s Stone. Enemies and allies – the corrupt military, the Homunculi, and foreign alchemists – will alter the Elric brothers course, but their purpose will remain unchanged and their bond unbreakable.",
+"Fusion Reborn": "Mistura competição e transformação em que dez participantes enfrentarão desafios diários e atividades emocionantes e muitas vezes surpreendentes. Os participantes são apenas candidatos transgêneros que chegam para transgredir a moda brasileira e revelar a nova cara da moda. A vencedora assinará contrato de um ano com uma das maiores agências de modelos do país, a JOY Model, além de estampar a capa digital de uma renomada revista de moda.",
 "GaoGaiGar": "In the year 2005, a race of alien monsters emerge from underground and launch a series of attacks on the city of Tokyo. The only defense against these creatures is the awesome giant robot GaoGaiGar and its pilot, Guy Shishioh.",
 "Garfield and Friends": "The animated stories of Garfield the cat, Odie the dog, their owner Jon and the trouble they get into. And also Orson the Pig and his adventures on a farm with his fellow farm animals.",
 "Garfields Halloween Adventure": "Garfield and his pup pal Odie go trick-or-treating, only to wind up in a house haunted by ghostly pirates.",
@@ -28843,6 +29257,7 @@
 "Jackie Chan Adventures - Fright Night Fight": "",
 "Jin-Roh - The Wolf Brigade": "A member of an elite paramilitary counter-terrorism unit becomes traumatized after witnessing the suicide bombing of a young girl and is forced to undergo retraining. However, unbeknownst to him, he becomes a key player in a dispute between rival police divisions, as he finds himself increasingly involved with the sister of the girl he saw die.",
 "Joe 90": "Joe 90 is a 1960s British science-fiction television series following the adventures of a nine-year-old child, Joe McClaine, who starts a double life as a schoolboy-turned-spy when his scientist father invents a device capable of duplicating and transferring expert knowledge and experience from one human brain to another. Equipped with the skills of the foremost academic and military minds, Joe is recruited by the World Intelligence Network and, becoming its \"Most Special Agent\", pursues the ideal of world peace and saving human life.",
+"Johnny Bravo": "Johnny Bravo tells the story of a biceps-bulging, karate-chopping free spirit who believes he is a gift from God to the women of the earth. Unfortunately for Johnny, everyone else sees him as a narcissistic Mama's boy with big muscles and even bigger hair. In short, he is the quintessential guy who 'just doesn't get it.' No matter what he does, or where he finds himself, he always winds up being his own worst enemy.",
 "Jumanji": "Judy and Peter Shepherd are two kids that found a board game called \"Jumanji\". With each turn, the two of them are given a \"game clue\" and then sucked into a dangerous jungle until they solve their clue. There they meet Alan Parrish, who was trapped in the Jumanji jungle because he had never seen his clue.",
 "Justice League": "The long-awaited rebirth of the greatest superhero team of all time: Batman, Superman, Wonder Woman, The Flash, Hawkgirl, Green Lantern, and Martian Manhunter.",
 "Justice League Comfort and Joy": "",
@@ -29047,6 +29462,7 @@
 "dexter's laboratory": 4229,
 "digimon": 286791,
 "digimon adventure": 98034,
+"digimon adventure (1999)": 31654,
 "double dare": 80490,
 "doug": 384,
 "dr. katz, professional therapist": 2513,
@@ -29259,6 +29675,7 @@
 "12 oz mouse": null,
 "2 stupid dogs": null,
 "aaahh real monsters": null,
+"adventures of superman": null,
 "alvin and the chipmunks": null,
 "angry beavers": null,
 "animaniacs": null,
@@ -29286,6 +29703,7 @@
 "cyborg 009": null,
 "dexter s laboratory": null,
 "digimon adventure": null,
+"digimon adventure 1999": null,
 "doug": null,
 "dragon ball": null,
 "dragon ball z": null,
@@ -30839,6 +31257,16 @@
 [
 6,
 24
+]
+],
+"31654": [
+[
+1,
+54
+],
+[
+2,
+50
 ]
 ],
 "31713": [
@@ -32726,6 +33154,10 @@
 "n": "Haunted",
 "o": "Marc learns from Mayor Dottie that ghosts have been haunting Weinerville."
 },
+"72875|1|14": {
+"n": "Foamy the Freakadog",
+"o": "Freakazoid rescues a rabid dog and names it Foamy the Freakadog, but he is not adapting well."
+},
 "72875|1|28": {
 "n": "In Arms Way",
 "o": "Freakazoid's Christmas shopping is interrupted by a run-in with crime boss \"Arms\" Akimbo (whose arms are \"permanently locked in a jaunty pose\"), who is extorting money from local storekeepers by selling \"oops\" insurance."
@@ -33006,6 +33438,10 @@
 "n": "Pilot",
 "o": "Dr. Keith Ricks returns to Florida to head an ocean research team..."
 },
+"76201|3|48": {
+"n": "Third Dork from the Sun",
+"o": ""
+},
 "76320|5|10": {
 "n": "Far from Home",
 "o": "Supergirl is abducted to the 31st century to aid a futuristic group of super-heroes...and where it is destined she will never return."
@@ -33117,6 +33553,10 @@
 "78777|2|27": {
 "n": "Hero... The Birth of a New Knight",
 "o": "Spirits wreak havoc over Marmo and Lodoss. Meanwhile, Neese’s internal battle only worsens until Spark can reach her. But he’s faced with the greatest decision of all—grant Lodoss eternal peace, or save Neese."
+},
+"93721|1|12": {
+"n": "Tomorrow",
+"o": ""
 },
 "93721|1|3": {
 "n": "The Holy Left Arm",
@@ -89694,6 +90134,424 @@
 19
 ]
 },
+"77403": {
+"a ghost for scotland yard": [
+2,
+8
+],
+"all that glitters": [
+6,
+13
+],
+"around the world with superman": [
+2,
+26
+],
+"beware the wrecker": [
+2,
+20
+],
+"blackmail": [
+4,
+10
+],
+"clark kent outlaw": [
+3,
+8
+],
+"close shave": [
+5,
+8
+],
+"crime wave": [
+1,
+24
+],
+"czar of the underworld": [
+1,
+22
+],
+"dagger island": [
+4,
+9
+],
+"disappearing lois": [
+5,
+5
+],
+"divide and conquer": [
+6,
+3
+],
+"double trouble": [
+1,
+15
+],
+"drums of death": [
+1,
+18
+],
+"five minutes to doom": [
+2,
+1
+],
+"flight to the north": [
+3,
+11
+],
+"ghost wolf": [
+1,
+23
+],
+"great caesar s ghost": [
+3,
+5
+],
+"jet ace": [
+2,
+4
+],
+"jimmy olsen boy editor": [
+2,
+22
+],
+"jimmy the kid": [
+4,
+6
+],
+"joey": [
+4,
+1
+],
+"jungle devil": [
+2,
+14
+],
+"king for a day": [
+3,
+13
+],
+"lady in black": [
+2,
+23
+],
+"money to burn": [
+5,
+6
+],
+"mr zero": [
+5,
+12
+],
+"my friend superman": [
+2,
+15
+],
+"mystery in wax": [
+1,
+16
+],
+"mystery of the broken statues": [
+1,
+4
+],
+"night of terror": [
+1,
+6
+],
+"no holds barred": [
+1,
+11
+],
+"olsen s millions": [
+3,
+7
+],
+"panic in the sky": [
+2,
+12
+],
+"peril by sea": [
+4,
+4
+],
+"peril in paris": [
+5,
+1
+],
+"perry white s scoop": [
+2,
+19
+],
+"rescue": [
+1,
+9
+],
+"semi private eye": [
+2,
+18
+],
+"shot in the dark": [
+2,
+5
+],
+"star of fate": [
+2,
+24
+],
+"superman in exile": [
+2,
+7
+],
+"superman on earth": [
+1,
+1
+],
+"superman s wife": [
+6,
+9
+],
+"superman week": [
+3,
+4
+],
+"test of a warrior": [
+3,
+6
+],
+"the atomic captive": [
+6,
+5
+],
+"the big forget": [
+6,
+7
+],
+"the big freeze": [
+4,
+3
+],
+"the big squeeze": [
+2,
+2
+],
+"the birthday letter": [
+1,
+7
+],
+"the boy who hated superman": [
+2,
+17
+],
+"the brainy burro": [
+6,
+11
+],
+"the bully of dry gulch": [
+3,
+10
+],
+"the case of the talkative dummy": [
+1,
+3
+],
+"the clown who cried": [
+2,
+16
+],
+"the deadly rock": [
+4,
+11
+],
+"the defeat of superman": [
+2,
+6
+],
+"the deserted village": [
+1,
+12
+],
+"the dog who knew superman": [
+2,
+9
+],
+"the evil three": [
+1,
+19
+],
+"the face and the voice": [
+2,
+10
+],
+"the gentle monster": [
+6,
+8
+],
+"the girl who hired superman": [
+4,
+7
+],
+"the golden vulture": [
+2,
+21
+],
+"the haunted lighthouse": [
+1,
+2
+],
+"the human bomb": [
+1,
+21
+],
+"the jolly roger": [
+4,
+13
+],
+"the last knight": [
+6,
+1
+],
+"the lucky cat": [
+3,
+3
+],
+"the machine that could plot crimes": [
+2,
+13
+],
+"the magic necklace": [
+3,
+9
+],
+"the magic secret": [
+6,
+2
+],
+"the man in the lead mask": [
+2,
+11
+],
+"the man who could read minds": [
+2,
+3
+],
+"the man who made dreams come true": [
+5,
+4
+],
+"the mind machine": [
+1,
+8
+],
+"the monkey mystery": [
+1,
+5
+],
+"the mysterious cube": [
+6,
+4
+],
+"the perils of superman": [
+6,
+12
+],
+"the phantom ring": [
+4,
+12
+],
+"the phony alibi": [
+5,
+9
+],
+"the prince albert coat": [
+5,
+10
+],
+"the riddle of the chinese jade": [
+1,
+20
+],
+"the runaway robot": [
+1,
+17
+],
+"the secret of superman": [
+1,
+10
+],
+"the seven souvenirs": [
+3,
+12
+],
+"the stolen costume": [
+1,
+13
+],
+"the stolen elephant": [
+5,
+11
+],
+"the superman silver mine": [
+6,
+6
+],
+"the talking clue": [
+3,
+2
+],
+"the tomb of zaharan": [
+5,
+3
+],
+"the town that wasn t": [
+5,
+7
+],
+"the unknown people 1": [
+1,
+25
+],
+"the unknown people 2": [
+1,
+26
+],
+"the unlucky number": [
+4,
+2
+],
+"the wedding of superman": [
+4,
+8
+],
+"the whistling bird": [
+2,
+25
+],
+"three in one": [
+6,
+10
+],
+"through the time barrier": [
+3,
+1
+],
+"tin hero": [
+5,
+2
+],
+"topsy turvy": [
+4,
+5
+],
+"treasure of the incas": [
+1,
+14
+],
+"whatever goes up": [
+5,
+13
+]
+},
 "77435": {
 "1000 years of courage": [
 2,
@@ -100140,6 +100998,7 @@
 "a pinch to grow an ed": null,
 "a scooby doo christmas": null,
 "aaahh!!! real monsters": "71492",
+"adventures of superman": "77403",
 "alfred hitchcock presents": "73614",
 "all that": "75208",
 "allegra's window": "75443",
@@ -100198,6 +101057,7 @@
 "dexter's laboratory": "77992",
 "digimon": "461683",
 "digimon adventure": "376003",
+"digimon adventure (1999)": "376003",
 "doug": "72210",
 "dragnet": "77570",
 "dragon ball": "272910",
@@ -100230,6 +101090,7 @@
 "freakazoid": "72875",
 "freakazoid in arms way": null,
 "fullmetal alchemist": "85249",
+"fusion reborn": "387597",
 "g gundam": "80398",
 "gaogaigar": "93721",
 "garfield and friends": "77054",
@@ -100280,6 +101141,7 @@
 "jackie chan adventures - fright night fight": null,
 "jin-roh - the wolf brigade": null,
 "joe 90": "71086",
+"johnny bravo": "76201",
 "jonny quest": "76224",
 "justice league": "76320",
 "justice league comfort and joy": null,
@@ -100637,6 +101499,10 @@
 "n": "Stepping Down",
 "o": "The fight between Jackie Chun and Tien takes on epic proportions as they continue their struggle, using every trick and technique in the book!"
 },
+"2102|3|38": {
+"n": "Goku vs. Krillin",
+"o": "In the sixth fight of the World Martial Arts Tournament, friends become enemies as Goku and Krillin go head-to-head."
+},
 "2102|5|27": {
 "n": "Dress in Flames",
 "o": "Goku and Chi-Chi return to her father's kingdom. But the Ox-King's castle goes up in flames!"
@@ -100743,6 +101609,10 @@
 },
 "35202|1|23": {
 "n": "The Magic Show",
+"o": ""
+},
+"3932|3|48": {
+"n": "Third Dork From The Sun",
 "o": ""
 },
 "42408|1|2": {
@@ -100909,6 +101779,10 @@
 "n": "",
 "o": ""
 },
+"55232|1|12": {
+"n": "Tomorrow",
+"o": ""
+},
 "55232|1|3": {
 "n": "The Holy Left Arm",
 "o": ""
@@ -101041,6 +101915,10 @@
 "n": "Dustin & Alison vs. Jason & Kema",
 "o": ""
 },
+"6838|1|14": {
+"n": "Foamy the Freakadog",
+"o": ""
+},
 "6838|1|28": {
 "n": "In Arms Way",
 "o": ""
@@ -101068,6 +101946,10 @@
 "79151|2|11": {
 "n": "Abduction of ...Akane?",
 "o": "Determined to win Shampoo back, Mousse challenges Ranma. He attacks using Spring of Drowned Duck water and traps Akane in a water tank."
+},
+"9050|2|1": {
+"n": "Roger the Wanderer",
+"o": ""
 },
 "93316|1|96": {
 "n": "",
@@ -177601,6 +178483,7 @@
 "dexter's laboratory": 1953,
 "digimon": 46518,
 "digimon adventure": 46518,
+"digimon adventure (1999)": 46518,
 "double dare": 36900,
 "doug": 6308,
 "dr. katz, professional therapist": 7218,

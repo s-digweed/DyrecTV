@@ -1,18 +1,18 @@
 # ============================================================
-# RUN STATUS  (2026-12-07 12:40 UTC)
+# RUN STATUS  (2026-12-08 13:57 UTC)
 #   SIMKL resolver   : ON — 0 extra S/E this run
 #   OMDb descriptions: ON
-#   descriptions     : 942 episode-specific, 6 fixed show-blurb, 74 generic, 22 none (see generic_desc.txt)
+#   descriptions     : 1066 episode-specific, 4 fixed show-blurb, 66 generic, 20 none (see generic_desc.txt)
 #   TAM index        : loaded
-#   S/E by name      : 595  (manual pins: 8)
-#   S/E by absolute  : 9
-#   S/E + desc / TAM : 28  (name+S/E+synopsis taken straight from TAM)
-#   master map       : 22  (S/E from your hand-verified sheet)
-#   episode guide    : 156  (authoritative IMDb/TMDB/wiki guide, keyed by absolute #)
-#   abs-resolve Snick: 129  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
-#   repeat-fill      : 2  (re-airings backfilled from a named sibling by episodeNumber)
-#   names from TAM   : 192
-#   S/E withheld     : 55  (listed below)
+#   S/E by name      : 646  (manual pins: 10)
+#   S/E by absolute  : 10
+#   S/E + desc / TAM : 39  (name+S/E+synopsis taken straight from TAM)
+#   master map       : 28  (S/E from your hand-verified sheet)
+#   episode guide    : 187  (authoritative IMDb/TMDB/wiki guide, keyed by absolute #)
+#   abs-resolve Snick: 135  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
+#   repeat-fill      : 4  (re-airings backfilled from a named sibling by episodeNumber)
+#   names from TAM   : 237
+#   S/E withheld     : 54  (listed below)
 # ============================================================
 # NEEDS S/E: we have the correct episode NAME (from the feed or
 # TAM) + description, but couldn't confidently resolve a season/
@@ -23,25 +23,26 @@
 # gave none, so a guide can't key on it).
 # ============================================================
     ("2 Stupid Dogs", "Chameleon"): (, ),   # epNum=2
-    ("Cromartie High School", "A Hole in Lotta Love"): (, ),   # epNum=25
+    ("Captain America", "Doorway to Doom, When the Commissar Commands, Duel Or Die"): (, ),   # epNum=10
+    ("Cromartie High School", "Suda!! Cromartie Girls Highschool"): (, ),   # epNum=26
     ("Cyborg 009", "Synchro Warp: Tuning Leap (Mutant Warriors Arc)"): (, ),   # epNum=40
     ("Cyborg 009", "The New Assassins (Mutant Warriors Arc)"): (, ),   # epNum=39
-    ("Dexter's Laboratory", "Pain In The Mouth"): (, ),   # epNum=137
-    ("Initial D: First Stage", "Eight-Six Versus Eight-Six! Spiritual Battle!"): (, ),   # epNum=40
+    ("Home Movies", "Yoko (aka We'll Always Have Tuesday)"): (, ),   # epNum=5
+    ("Lupin the Third: Part II", "Alter-Ego Maniac"): (, ),   # epNum=57
     ("Lupin the Third: Part II", "I Melt with You"): (, ),   # epNum=53
     ("Lupin the Third: Part II", "Kooky Kabuki - Part One"): (, ),   # epNum=55
     ("Lupin the Third: Part II", "Kooky Kabuki - Part Two"): (, ),   # epNum=56
     ("Lupin the Third: Part II", "Mercy Mercy Me"): (, ),   # epNum=54
+    ("Ranma ½", "Two, Too Violent Girls: Ling-Ling & Lung-Lung"): (, ),   # epNum=58
     ("Rurouni Kenshin", "The Reverse Blade Sword vs. the Zanbatou"): (, ),   # epNum=5
     ("Sailor Moon", "A Friend in Wolf's Clothing"): (, ),   # epNum=20
     ("Sailor Moon", "An Animated Mess"): (, ),   # epNum=17
-    ("Sailor Moon", "Dangerous Dollies"): (, ),   # epNum=15
+    ("Sailor Moon", "Jupiter Comes Thundering In"): (, ),   # epNum=21
     ("Sailor Moon", "Molly's Folly"): (, ),   # epNum=19
     ("Sailor Moon", "Who Is That Masked Man?"): (, ),   # epNum=16
     ("Sailor Moon", "Worth a Princess's Ransom"): (, ),   # epNum=18
     ("Slayers", "KNOCK OUT! The Saillune Family Feud!"): (, ),   # epNum=11
     ("Street Fighter II V", "Shudder! The Despot's Commander"): (, ),   # epNum=17
     ("Voltron", "Bridge Over The River Chozzerai"): (, ),   # epNum=16
-    ("Voltron", "Give Me Your Princess"): (, ),   # epNum=15
     ("Voltron", "My Brother Is A Robeast"): (, ),   # epNum=17
     ("X-Men: The Animated Series", "Time Fugitives (Part 1)"): (, ),   # epNum=20
