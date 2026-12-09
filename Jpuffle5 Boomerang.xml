@@ -1,712 +1,735 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="Jpuffle5">
   <channel id="Jpuffle5">
     <display-name>298 Boom</display-name>
-    <icon src="https://images.steamusercontent.com/ugc/13227297213592898534/FC2256036E4B35E7B9382C0D6BE37361CAD7A442/" />
+    <icon src="https://images.steamusercontent.com/ugc/13227297213592898534/FC2256036E4B35E7B9382C0D6BE37361CAD7A442/"/>
   </channel>
   <programme start="20261206060000 -0500" stop="20261206063000 -0500" channel="Jpuffle5">
-    <title>The Pink Panther Show</title>
-    <desc lang="en">A classy, resourceful panther has plenty of hilarious misadventures, outwitting those who annoy him with his clever tricks.</desc>
+    <title>Pink Panther</title>
     <icon src="https://images.steamusercontent.com/ugc/2431453671043389185/67102375634F91003FBE8F42D52685DA2D49C338/" />
   </programme>
   <programme start="20261206063000 -0500" stop="20261206070000 -0500" channel="Jpuffle5">
-    <title>The Rocky and Bullwinkle Show</title>
-    <desc lang="en">A variety show, with the main feature being the serialized adventures of the two title characters, the anthropomorphic moose Bullwinkle and flying squirrel Rocky. The main adversaries in most of their adventures are the Russian-like spies Boris Badenov and Natasha Fatale. Supporting segments include Dudley Do-Right, Peabody's Improbable History, and Fractured Fairy Tales, among others.</desc>
+    <title>Rocky and Bullwinkle</title>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061425017/9449AD90E16BC829FDA34511203D2BAF9DBE51E8/" />
   </programme>
   <programme start="20261206070000 -0500" stop="20261206073000 -0500" channel="Jpuffle5">
     <title>Popeye</title>
-    <desc lang="en">The continuing animated adventures of Olive Oyl, Wimpy, Swee'pea and Popeye.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997394333162468/904B051193D5118FB66F41B879018B85F760272D/" />
   </programme>
   <programme start="20261206073000 -0500" stop="20261206080000 -0500" channel="Jpuffle5">
     <title>Josie and the Pussycats</title>
-    <desc lang="en">An up-and-coming pop-music group and its entourage get involved with strange mysteries while touring the world.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2431453671043380235/90B84D0BF2593D0B45B231CBCFF99068E0CE7AA7/" />
   </programme>
   <programme start="20261206080000 -0500" stop="20261206083000 -0500" channel="Jpuffle5">
     <title>The Pebbles and Bamm-Bamm Show</title>
-    <desc lang="en">The misadventures of the children of the Flintstones and the Rubbles as teenagers.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061443840/5C4F07DC3F389F627FAEB12D1B6E49F784A0F779/" />
   </programme>
   <programme start="20261206083000 -0500" stop="20261206090000 -0500" channel="Jpuffle5">
     <title>Help! It's the Hair Bear Bunch</title>
-    <desc lang="en">Animated series centering on three bears who live in a zoo. Every now and then they try to sneak out of the zoo. So the zoo keeper and his assistant try to stop them or apprehend them when they do. They also have schemes which the zoo keeper has to take care of.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2462984028330262415/CC55D81690D62ED9619AC84FEF223D8D3756E67B/" />
   </programme>
   <programme start="20261206090000 -0500" stop="20261206093000 -0500" channel="Jpuffle5">
     <title>Richie Rich</title>
-    <desc lang="en">The world's richest boy uses his fortune, gadgets, and friends to stop criminals, thwart his rival cousin, and go on global adventures.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2462984028330015344/06D05DB740F6E434E481575800E173D9A804FF3A/" />
   </programme>
   <programme start="20261206093000 -0500" stop="20261206100000 -0500" channel="Jpuffle5">
     <title>Ruff and Reddy</title>
-    <desc lang="en">The Ruff and Reddy Show is a Hanna-Barbera animated series starring Ruff, a straight and smart cat voiced by Don Messick, and Reddy, a dumb and stupid dog voiced by Daws Butler. First broadcast in December 1957 on NBC, it was the first television show produced by Hanna-Barbera and presented by Screen Gems, the television arm of Columbia Pictures.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2462984028330107133/E49005D36D9C928DC73432F806B55282B8F01685/" />
   </programme>
   <programme start="20261206100000 -0500" stop="20261206103000 -0500" channel="Jpuffle5">
     <title>Yo Yogi!</title>
-    <desc lang="en">Non-canon update of Yogi Bear and friends, this time as teenage detectives in the local mall.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2431453671043390873/69102D477F1F91F7EDE13006193C6C8A3ABA3EFA/" />
   </programme>
   <programme start="20261206103000 -0500" stop="20261206110000 -0500" channel="Jpuffle5">
     <title>Yogi's Gang</title>
-    <desc lang="en">Spinning off of the smash hit ABC Saturday Superstar Movie, Yogi's Ark Lark, Yogi's Gang took Yogi Bear and crew to the airwaves weekly to continue their environmentally minded missions.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061442947/8EEF50F0DD3E91734DA11BCE49E5DA97A4BA3D2D/" />
   </programme>
   <programme start="20261206110000 -0500" stop="20261206113000 -0500" channel="Jpuffle5">
     <title>2 Stupid Dogs</title>
-    <desc lang="en">A not-too-bright canine duo get into all sorts of mischief and trouble.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2462984028330068479/B89D7D93157FD8D96391B0C17DD0B3102A828D0F/" />
   </programme>
   <programme start="20261206113000 -0500" stop="20261206120000 -0500" channel="Jpuffle5">
     <title>Johnny Bravo</title>
-    <desc lang="en">The misadventures of a dumb blond egomaniac who severely overestimates his own manliness and his supposed "success" with women.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2462984028330322945/8B24B0F39836E4A76BA6447D1E53A70649E23B71/" />
   </programme>
   <programme start="20261206120000 -0500" stop="20261206123000 -0500" channel="Jpuffle5">
     <title>The Grim Adventures of Billy &amp; Mandy</title>
-    <desc lang="en">The ill-tempered Grim Reaper gets into a wager that forces him to become the life-long companions of two scheming youngsters after he loses.</desc>
     <icon src="https://images.steamusercontent.com/ugc/9876811417309787776/32C93A563940FA233F189510B86B1D1C69E748C4/" />
   </programme>
   <programme start="20261206123000 -0500" stop="20261206130000 -0500" channel="Jpuffle5">
     <title>Courage the Cowardly Dog</title>
-    <desc lang="en">The offbeat adventures of Courage, a cowardly dog who must overcome his own fears to heroically defend his unknowing farmer owners from all kinds of dangers, paranormal events and menaces that appear around their land.</desc>
     <icon src="https://images.steamusercontent.com/ugc/12698557237135083222/9BCF41B826389F0758D94C0448EE7E667C29D020/" />
   </programme>
   <programme start="20261206130000 -0500" stop="20261206133000 -0500" channel="Jpuffle5">
     <title>Puppy in My Pocket: Adventures in Pocketville</title>
-    <desc lang="en">Flo and Magic go to Pocketville and have many adventures. They help puppies, that are destined for certain children, come to the real world.</desc>
     <icon src="https://images.steamusercontent.com/ugc/13445060028383035722/AE6C6CD4E7877EFA04199B208D43EE9DBF767FD9/" />
   </programme>
   <programme start="20261206133000 -0500" stop="20261206140000 -0500" channel="Jpuffle5">
     <title>The Care Bears Family</title>
-    <desc lang="en">The Care Bears live in a faraway place up in the clouds called Care-a-Lot. They travel around the world on Missions in Caring, whilst evil villains such as Lord No Heart, try to thwart their plans.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018031064813/B4826442523BAB9FAA0ED572FCA5D104FCA75B82/" />
   </programme>
   <programme start="20261206140000 -0500" stop="20261206143000 -0500" channel="Jpuffle5">
-    <title>Garfield and Friends</title>
-    <desc lang="en">Stories about Garfield the cat, Odie the dog, their owner Jon and the trouble they get into, and Orson the Pig and his adventures on a farm with fellow farm animals.</desc>
+    <title>Garfield &amp; Friends</title>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061419081/9649D539150937E44DA5B2E68804AA83031B43D0/" />
   </programme>
   <programme start="20261206143000 -0500" stop="20261206150000 -0500" channel="Jpuffle5">
     <title>The Fonz and the Happy Days Gang</title>
-    <desc lang="en">Arthur "The Fonz" Fonzarelli, Richie Cunningham, and Ralph Malph find themselves lost in time with their new friend, Cupcake, an alien from the future.</desc>
     <icon src="https://images.steamusercontent.com/ugc/16316171839770844224/FC598B528B46A4456519825BCB3B17C37158E373/" />
   </programme>
   <programme start="20261206150000 -0500" stop="20261206153000 -0500" channel="Jpuffle5">
     <title>Snooper and Blabber</title>
-    <desc lang="en">Snooper and Blabber are a cat-and-mouse detective duo. Super Snooper, the cat, is more or less in charge whenever they take on a case, while Blabber Mouse follows whatever orders Snooper gives him.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061407709/919465212566680EEF4B5C634AE36F50AA3D9F0F/" />
   </programme>
   <programme start="20261206153000 -0500" stop="20261206160000 -0500" channel="Jpuffle5">
     <title>Yogi's Treasure Hunt</title>
-    <desc lang="en">Yogi and the gang go on treasure hunts all around the world, as assigned by Top Cat. They travel on board their ship, the S.S. Jelly Roger. Dick Dastardly and Muttley follow them with their ship, the S.S. Dirty Tricks, and try to beat Yogi and his friends to the treasure by engaging in their usual dirty tricks.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061418003/503BEBD6C1FED319DC2D1344EBE4892579F734B5/" />
   </programme>
   <programme start="20261206160000 -0500" stop="20261206183000 -0500" channel="Jpuffle5">
-    <title>Charlie and the Chocolate Factory (2005)</title>
-    <desc lang="en">A young boy from an impoverished family joins four other kids on a tour of an amazing chocolate factory run by an imaginative chocolatier.</desc>
+    <title>Charlie and the Chocolate Factory</title>
     <icon src="https://images.steamusercontent.com/ugc/10961625008356955330/CD5B2E3A93EF09C846E9CB0EF0D08109171E65EA/" />
   </programme>
   <programme start="20261206183000 -0500" stop="20261206190000 -0500" channel="Jpuffle5">
     <title>Frosty the Snowman</title>
-    <desc lang="en">A living snowman and a little girl struggle to elude a greedy magician who is after the snowman's magic hat.</desc>
     <icon src="https://images.steamusercontent.com/ugc/17120607285976293254/0C56CADA1BBAD1164C2CFB47AF8B393DC18BC4A7/" />
   </programme>
   <programme start="20261206190000 -0500" stop="20261206203000 -0500" channel="Jpuffle5">
     <title>The Legend of Frosty the Snowman</title>
-    <desc lang="en">Frosty the Snowman goes where he is needed most, and the town of Evergreen sure needed a visit. Mr Tinkerton, the mayor, runs a tight ship, and there's no room for talk of magic or any other such nonsense. But, when Frosty the Snowman blows through town, he shows the town's children that magic is real. Tinkerton's sons, Charlie and Tommy, along with their friends Sarah and Walter, want to spread the word about Frosty's fun-loving, magical antics but meet resistance from Evergreen Elementary's dastardly principal Hank Pankley. In the end, good wins out, and all the citizens of Evergreen happily learn that magic is real and fun is for everyone!</desc>
     <icon src="https://images.steamusercontent.com/ugc/10380201900463813745/3085F3EBD2A755CA276678B09642159EE5498910/" />
   </programme>
   <programme start="20261206203000 -0500" stop="20261206223000 -0500" channel="Jpuffle5">
-    <title>The Polar Express (2004)</title>
-    <desc lang="en">On Christmas Eve, a young boy embarks on a magical adventure to the North Pole on the Polar Express, while learning about friendship, bravery, and the spirit of Christmas.</desc>
+    <title>The Polar Express</title>
     <icon src="https://images.steamusercontent.com/ugc/14477161656975201417/88752A15CFF787AB49CB8DC8990AB4876BEB7C6E/" />
   </programme>
   <programme start="20261206223000 -0500" stop="20261206230000 -0500" channel="Jpuffle5">
     <title>Boruto: Naruto Next Generations</title>
-    <desc lang="en">Naruto was a young shinobi with an incorrigible knack for mischief. He achieved his dream to become the greatest ninja in the village and his face sits atop the Hokage Monument. But this is not his story. A new generation of ninja are ready to take the stage, led by Naruto's own son, Boruto.</desc>
     <icon src="https://images.steamusercontent.com/ugc/11153242921354804899/586EA7D62356ADE59F13A0E3AD881EF6687CC0DB/" />
   </programme>
   <programme start="20261206230000 -0500" stop="20261206233000 -0500" channel="Jpuffle5">
     <title>Boruto: Naruto Next Generations</title>
-    <desc lang="en">Naruto was a young shinobi with an incorrigible knack for mischief. He achieved his dream to become the greatest ninja in the village and his face sits atop the Hokage Monument. But this is not his story. A new generation of ninja are ready to take the stage, led by Naruto's own son, Boruto.</desc>
     <icon src="https://images.steamusercontent.com/ugc/11153242921354804899/586EA7D62356ADE59F13A0E3AD881EF6687CC0DB/" />
   </programme>
   <programme start="20261206233000 -0500" stop="20261207000000 -0500" channel="Jpuffle5">
     <title>Boruto: Naruto Next Generations</title>
-    <desc lang="en">Naruto was a young shinobi with an incorrigible knack for mischief. He achieved his dream to become the greatest ninja in the village and his face sits atop the Hokage Monument. But this is not his story. A new generation of ninja are ready to take the stage, led by Naruto's own son, Boruto.</desc>
     <icon src="https://images.steamusercontent.com/ugc/11153242921354804899/586EA7D62356ADE59F13A0E3AD881EF6687CC0DB/" />
   </programme>
   <programme start="20261207000000 -0500" stop="20261207003000 -0500" channel="Jpuffle5">
     <title>Boruto: Naruto Next Generations</title>
-    <desc lang="en">Naruto was a young shinobi with an incorrigible knack for mischief. He achieved his dream to become the greatest ninja in the village and his face sits atop the Hokage Monument. But this is not his story. A new generation of ninja are ready to take the stage, led by Naruto's own son, Boruto.</desc>
     <icon src="https://images.steamusercontent.com/ugc/11153242921354804899/586EA7D62356ADE59F13A0E3AD881EF6687CC0DB/" />
   </programme>
   <programme start="20261207003000 -0500" stop="20261207010000 -0500" channel="Jpuffle5">
     <title>Boruto: Naruto Next Generations</title>
-    <desc lang="en">Naruto was a young shinobi with an incorrigible knack for mischief. He achieved his dream to become the greatest ninja in the village and his face sits atop the Hokage Monument. But this is not his story. A new generation of ninja are ready to take the stage, led by Naruto's own son, Boruto.</desc>
     <icon src="https://images.steamusercontent.com/ugc/11153242921354804899/586EA7D62356ADE59F13A0E3AD881EF6687CC0DB/" />
   </programme>
   <programme start="20261207010000 -0500" stop="20261207013000 -0500" channel="Jpuffle5">
     <title>Boruto: Naruto Next Generations</title>
-    <desc lang="en">Naruto was a young shinobi with an incorrigible knack for mischief. He achieved his dream to become the greatest ninja in the village and his face sits atop the Hokage Monument. But this is not his story. A new generation of ninja are ready to take the stage, led by Naruto's own son, Boruto.</desc>
     <icon src="https://images.steamusercontent.com/ugc/11153242921354804899/586EA7D62356ADE59F13A0E3AD881EF6687CC0DB/" />
   </programme>
   <programme start="20261207013000 -0500" stop="20261207020000 -0500" channel="Jpuffle5">
     <title>Bakugan Battle Brawlers</title>
-    <desc lang="en">A boy wants to be the best in ranking of an inter-dimensional game.</desc>
     <icon src="https://images.steamusercontent.com/ugc/17304613998359060649/9D88E596C1C1BF7C33DFA4A48A2CF3A632AA28D0/" />
   </programme>
   <programme start="20261207020000 -0500" stop="20261207023000 -0500" channel="Jpuffle5">
     <title>Bakugan Battle Brawlers</title>
-    <desc lang="en">A boy wants to be the best in ranking of an inter-dimensional game.</desc>
     <icon src="https://images.steamusercontent.com/ugc/17304613998359060649/9D88E596C1C1BF7C33DFA4A48A2CF3A632AA28D0/" />
   </programme>
   <programme start="20261207023000 -0500" stop="20261207030000 -0500" channel="Jpuffle5">
     <title>Bakugan Battle Brawlers</title>
-    <desc lang="en">A boy wants to be the best in ranking of an inter-dimensional game.</desc>
     <icon src="https://images.steamusercontent.com/ugc/17304613998359060649/9D88E596C1C1BF7C33DFA4A48A2CF3A632AA28D0/" />
   </programme>
   <programme start="20261207030000 -0500" stop="20261207033000 -0500" channel="Jpuffle5">
     <title>The New Adventures of Flash Gordon</title>
-    <desc lang="en">The adventures of the comic strip space hero and his friends as they battle the tyranny of Ming the Merciless on the planet Mongo.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018022928306/9ADC63ADADCCCC7FB0FD0F66462E0D520B7D5A2E/" />
   </programme>
   <programme start="20261207033000 -0500" stop="20261207040000 -0500" channel="Jpuffle5">
     <title>Fantastic Four</title>
-    <desc lang="en">Four costumed superheroes battle the world's most terrifying villains.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2483256482326849447/57D39671F0B540CA8D66F74065DEAAFA1C5FD35B/" />
   </programme>
   <programme start="20261207040000 -0500" stop="20261207043000 -0500" channel="Jpuffle5">
     <title>The Mighty Hercules</title>
-    <desc lang="en">The adventures of the heroic demigod of Greek mythology.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2483256482326876471/CF54E0FE5E99C953F04D715DBEDE9F483742EF14/" />
   </programme>
   <programme start="20261207043000 -0500" stop="20261207050000 -0500" channel="Jpuffle5">
     <title>Moby Dick and Mighty Mightor</title>
-    <desc lang="en">The adventures of a white whale who has become friends with two twelve-year-olds and a man endowed with incredible powers.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2462984028330127212/82C75032388C6C12CAF3D4E798D8742565B19507/" />
   </programme>
   <programme start="20261207050000 -0500" stop="20261207053000 -0500" channel="Jpuffle5">
     <title>Valley of the Dinosaurs</title>
-    <desc lang="en">American science teacher John Butler along with his wife Kim and their two children Katie and Greg, as well as their dog Digger, are on a rafting trip on the Amazon river. As they are going down the river, their boat gets caught in a dangerous current and capsizes. They are pulled into a whirlpool. When they surface they find themselves in a prehistoric valley where they meet caveman Gorak, his wife Gara and their two children Lok and Tana. The two families soon become friends and Gorak and his family help the Butlers in their many attempts to find a way to return home while trying to survive in the valley.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2483256482326837711/E0FB3D8A4548D0F2767EC565509C8F289695AD85/" />
   </programme>
   <programme start="20261207053000 -0500" stop="20261207060000 -0500" channel="Jpuffle5">
     <title>The Adventures of Gulliver</title>
-    <desc lang="en">The adventures of Gary Gulliver and his search for his missing father.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2462984028330119634/BBA54572A1E40B3C5976CA6FEC24646E8ED8FBAB/" />
   </programme>
-  <programme start="20261207060000 -0500" stop="20261207063000 -0500" channel="Jpuffle5">
-    <title>The Flintstone Comedy Show</title>
-    <desc lang="en">Fred and Barney have new positions as police officers, Wilma and Betty have jobs as newspaper reporters at The Bedrock Gazette with Captain Caveman. Pebbles and Bamm-Bamm are teenagers and they solve mysteries with Dino in a similar fashion to Scooby-Doo. The Flintstones have new neighbors named the Frankenstones, a family reminiscent of the Munsters.</desc>
+                                            <programme start="20261207060000 -0500" stop="20261207063000 -0500" channel="Jpuffle5">
+    <title>Flintstone Frolics</title>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061431923/2DD797755C6707280CB287024160DD5EBC25361C/" />
   </programme>
   <programme start="20261207063000 -0500" stop="20261207070000 -0500" channel="Jpuffle5">
     <title>Pink Panther and Pals</title>
-    <desc lang="en">An animated TV show about the adventures of a young Pink Panther and his friends.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2431453671043396616/B957D83409D9244E44EA4F32CFC6384AD85EC350/" />
   </programme>
   <programme start="20261207070000 -0500" stop="20261207073000 -0500" channel="Jpuffle5">
-    <title>Snorks</title>
-    <desc lang="en">The Snorks are playful, multicolored underwater creatures that use their built-in snorkels to dart about and make music.</desc>
+    <title>The Snorks</title>
     <icon src="https://images.steamusercontent.com/ugc/2462984028330026084/4D707D87D58A1740FDCABF683D0BE46B40E6965C/" />
   </programme>
   <programme start="20261207073000 -0500" stop="20261207080000 -0500" channel="Jpuffle5">
     <title>Looney Tunes</title>
-    <desc lang="en">The classic 1,034-short collection features Road Runner, Bugs Bunny, Daffy Duck, Porky Pig, Tweety, Speedy Gonzales, and much, much, much more. P.S. much, much, much more.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061422054/921B636CF42787B79F5E38CCF670419E5B34ECBB/" />
   </programme>
   <programme start="20261207080000 -0500" stop="20261207083000 -0500" channel="Jpuffle5">
-    <title>Tom and Jerry</title>
-    <desc lang="en">Tom the cat and Jerry the mouse are frenemies whose small squabbles spiral into traps, crashes and all-out cartoon mayhem. Sometimes they team up against a common enemy; other times one of them sides with the enemy against the other.</desc>
+    <title>Tom &amp; Jerry</title>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061429991/8EBE83E7EEA13333D8678188983E8F7775A7A1A0/" />
   </programme>
   <programme start="20261207083000 -0500" stop="20261207090000 -0500" channel="Jpuffle5">
     <title>Top Cat</title>
-    <desc lang="en">Top Cat, known as T.C. to his friends, is the fast-talking, streetwise leader of an alley cat gang in New York City's Hoagy's Alley. Constantly chasing get-rich-quick schemes, he clashes with local beat cop Officer Charlie Dibble while relying on his loyal crew.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061432922/5F4C4B918EA7748DACA1A7FC9EDF4254E9CECA8E/" />
   </programme>
   <programme start="20261207090000 -0500" stop="20261207093000 -0500" channel="Jpuffle5">
     <title>Yogi's Space Race</title>
-    <desc lang="en">Yogi Bear and his friends enter a race to different galaxies in space, but must battle a variety of space creatures out to see that they don't finish the race.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2462984028330081215/42108AB9E8B55B8E834547C627387F1C6025B9F4/" />
   </programme>
   <programme start="20261207093000 -0500" stop="20261207100000 -0500" channel="Jpuffle5">
     <title>The Jetsons</title>
-    <desc lang="en">Meet George Jetson and his quirky family: wife Jane, son Elroy and daughter Judy. Living in the automated, push-button world of the future hasn't made life any easier for the harried husband and father, who gets into one comical misadventure after another!</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061413963/1D34A02A066E45F75CD85239224DF4BA4EE0611D/" />
   </programme>
   <programme start="20261207100000 -0500" stop="20261207103000 -0500" channel="Jpuffle5">
     <title>Dexter's Laboratory</title>
-    <desc lang="en">Dexter, a boy-genius with a secret laboratory, constantly battles his sister Dee Dee, who always gains access despite his best efforts to keep her out, as well as his arch-rival and neighbor, Mandark.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2462984028330059107/65E1720B340630CC6446069D91E0C3EC3A735C15/" />
   </programme>
   <programme start="20261207103000 -0500" stop="20261207110000 -0500" channel="Jpuffle5">
     <title>Pokémon: Diamond and Pearl</title>
-    <desc lang="en">Covering the continuing adventures of series protagonist Ash Ketchum and Pikachu, and his best friend Brock, the two meet a new coordinator named Dawn, who travels with them through Sinnoh and enters Pokemon Contests.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2462984028330054950/B49C744B0670E80A1C429D11D21AE4F3946AB33B/" />
   </programme>
   <programme start="20261207110000 -0500" stop="20261207113000 -0500" channel="Jpuffle5">
-    <title>The Banana Splits Adventure Hour</title>
-    <desc lang="en">A pop group consisting of four anthropomorphic animals host a variety of cartoons, songs, and skits.</desc>
+    <title>The Banana Splits</title>
     <icon src="https://images.steamusercontent.com/ugc/2489997299060860672/EB98A390A0D2074DDE1FFFC5B70ACD10F69CE120/" />
   </programme>
   <programme start="20261207113000 -0500" stop="20261207120000 -0500" channel="Jpuffle5">
     <title>Magilla Gorilla</title>
-    <desc lang="en">Magilla Gorilla is a gorilla who spends his time languishing in the front display window of Melvin Peebles' pet shop, eating bananas and being a drain on the businessman's finances.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061428623/55719E5C65ACC784DAFC735742DDB2C632737EDA/" />
   </programme>
   <programme start="20261207120000 -0500" stop="20261207123000 -0500" channel="Jpuffle5">
     <title>Quick Draw McGraw</title>
-    <desc lang="en">Quick Draw McGraw is a dimwitted, lanky horse who causes chaos across the Old West. If he can get his six-shooter out of its holster at all, he usually shoots the wrong man. His partner, a Mexican burro named Baba Looey, does his best to help. Also on the show: cartoons featuring Snooper and Blabber, and Augie Doggie and Doggie Daddy.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997394333173118/80B23A1383CE58C566682AEE5C0CE2C42DA44303/" />
   </programme>
   <programme start="20261207123000 -0500" stop="20261207130000 -0500" channel="Jpuffle5">
     <title>Yogi Bear</title>
-    <desc lang="en">Yogi, a smooth, talkative forest bear looks to raid park goers' picnic baskets, while Park Ranger Smith tries to stop him.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299057394585/4014F02F073E24C1CAB007D36D8C7FDD12C073AB/" />
   </programme>
   <programme start="20261207130000 -0500" stop="20261207133000 -0500" channel="Jpuffle5">
-    <title>The Huckleberry Hound Show</title>
-    <desc lang="en">The adventures of a blue dog with a southern accent.</desc>
+    <title>Huckleberry Hound</title>
     <icon src="https://images.steamusercontent.com/ugc/2489997299057124393/341FEF9D08300E927CA0CBED820B71E9E046F0A6/" />
   </programme>
   <programme start="20261207133000 -0500" stop="20261207140000 -0500" channel="Jpuffle5">
     <title>The Looney Tunes Show</title>
-    <desc lang="en">An updated iteration of the classic Looney Tunes characters focusing on their satirical misadventures living in suburbia.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2431453671043391802/D5CB9A17595DE0C002DB747C3524B111F24A60E2/" />
   </programme>
   <programme start="20261207140000 -0500" stop="20261207143000 -0500" channel="Jpuffle5">
     <title>Heathcliff and the Catillac Cats</title>
-    <desc lang="en">Heathcliff is a streetwise orange house cat with thin black stripes. The Catillac Cats are a gang of alley cats run by Riff Raff. Together, they prowl the streets of Westfinster and get in trouble.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2431453671043381285/7E6A8839BF9F8C3BCF5DC0018315D731E6525323/" />
   </programme>
   <programme start="20261207143000 -0500" stop="20261207150000 -0500" channel="Jpuffle5">
     <title>The Flintstones</title>
-    <desc lang="en">The misadventures of two modern-day Stone Age families, the Flintstones and the Rubbles.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061414972/F4EFD0ADBBE9F8E600CABD91350C5E222264F5B3/" />
   </programme>
   <programme start="20261207150000 -0500" stop="20261207153000 -0500" channel="Jpuffle5">
     <title>Loopy De Loop</title>
-    <desc lang="en">The misadventures of Loopy De Loop, the kind, considerate and charming wolf, who tries to do good and change the bad reputation of his kind.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997394339437763/D23E1AF46482FC8839FA06BC9E3F982B17343C15/" />
   </programme>
   <programme start="20261207153000 -0500" stop="20261207160000 -0500" channel="Jpuffle5">
     <title>Lippy the Lion and Hardy Har Har</title>
-    <desc lang="en">The cartoon adventures of a Lion (Lippy) and his Hyena friend (Hardy Har Har)</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061436391/973260F3EFF4C79A6B18644D56E0E85DD0CDE41B/" />
   </programme>
   <programme start="20261207160000 -0500" stop="20261207180000 -0500" channel="Jpuffle5">
-    <title>The Polar Express (2004)</title>
-    <desc lang="en">On Christmas Eve, a young boy embarks on a magical adventure to the North Pole on the Polar Express, while learning about friendship, bravery, and the spirit of Christmas.</desc>
+    <title>The Polar Express</title>
     <icon src="https://images.steamusercontent.com/ugc/14477161656975201417/88752A15CFF787AB49CB8DC8990AB4876BEB7C6E/" />
   </programme>
   <programme start="20261207180000 -0500" stop="20261207200000 -0500" channel="Jpuffle5">
-    <title>Elf (2003)</title>
-    <desc lang="en">A man raised by Santa's elves travels from the North Pole to New York City to meet his biological father, who doesn't know he exists and is in desperate need of some Christmas spirit.</desc>
+    <title>Elf</title>
     <icon src="https://images.steamusercontent.com/ugc/14632060207890529250/FF40D2E7EAE2A2D5731B491B1A04103D314A48FE/" />
   </programme>
   <programme start="20261207200000 -0500" stop="20261207213000 -0500" channel="Jpuffle5">
-    <title>An All Dogs Christmas Carol (1998)</title>
-    <desc lang="en">Three canines itch and scratch their way through everything and anything in an effort to save Christmas from an evil spirit (Carface) who wants to use dogs from all over the world to ruin Christmas.</desc>
+    <title>An All Dogs Christmas Carol</title>
     <icon src="https://images.steamusercontent.com/ugc/17077447251185304189/6A34C313EDF845083B0F958FCD9DC0FC58D4EBF1/" />
-  </programme>
+  </programme>  
   <programme start="20261207213000 -0500" stop="20261207220000 -0500" channel="Jpuffle5">
     <title>My Little Pony: Friendship is Magic</title>
-    <desc lang="en">In the land of Equestria, a precocious but introverted bookworm named Twilight Sparkle is the personal protégé of its ruler, Princess Celestia. Sent to Ponyville to oversee a celebration, Twilight faces the return of a menace she feared and defeats it with the power of friendship she discovers with some locals. Now charged to learn more, Twilight and her new friends face life's challenges from personal problems to grave threats to the land with a growing appreciation of the friendship they share and the magic it makes possible.</desc>
     <icon src="https://images.steamusercontent.com/ugc/17789946771487598181/8084E74664F8A7070568FF94A92C7E1338B3E63C/" />
   </programme>
   <programme start="20261207220000 -0500" stop="20261207223000 -0500" channel="Jpuffle5">
     <title>Frosty the Snowman</title>
-    <desc lang="en">A living snowman and a little girl struggle to elude a greedy magician who is after the snowman's magic hat.</desc>
     <icon src="https://images.steamusercontent.com/ugc/17120607285976293254/0C56CADA1BBAD1164C2CFB47AF8B393DC18BC4A7/" />
   </programme>
   <programme start="20261207223000 -0500" stop="20261207230000 -0500" channel="Jpuffle5">
     <title>Boruto: Naruto Next Generations</title>
-    <desc lang="en">Naruto was a young shinobi with an incorrigible knack for mischief. He achieved his dream to become the greatest ninja in the village and his face sits atop the Hokage Monument. But this is not his story. A new generation of ninja are ready to take the stage, led by Naruto's own son, Boruto.</desc>
     <icon src="https://images.steamusercontent.com/ugc/11153242921354804899/586EA7D62356ADE59F13A0E3AD881EF6687CC0DB/" />
   </programme>
   <programme start="20261207230000 -0500" stop="20261207233000 -0500" channel="Jpuffle5">
     <title>Boruto: Naruto Next Generations</title>
-    <desc lang="en">Naruto was a young shinobi with an incorrigible knack for mischief. He achieved his dream to become the greatest ninja in the village and his face sits atop the Hokage Monument. But this is not his story. A new generation of ninja are ready to take the stage, led by Naruto's own son, Boruto.</desc>
     <icon src="https://images.steamusercontent.com/ugc/11153242921354804899/586EA7D62356ADE59F13A0E3AD881EF6687CC0DB/" />
   </programme>
   <programme start="20261207233000 -0500" stop="20261208000000 -0500" channel="Jpuffle5">
     <title>Boruto: Naruto Next Generations</title>
-    <desc lang="en">Naruto was a young shinobi with an incorrigible knack for mischief. He achieved his dream to become the greatest ninja in the village and his face sits atop the Hokage Monument. But this is not his story. A new generation of ninja are ready to take the stage, led by Naruto's own son, Boruto.</desc>
     <icon src="https://images.steamusercontent.com/ugc/11153242921354804899/586EA7D62356ADE59F13A0E3AD881EF6687CC0DB/" />
   </programme>
   <programme start="20261208000000 -0500" stop="20261208003000 -0500" channel="Jpuffle5">
     <title>Kimba, the White Lion</title>
-    <desc lang="en">The adventures of a brave and optimistic little white lion, moral leader for good animals in a jungle surrounded by dangers.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018031034995/AFB6FB9388CF5430A4AD55055DD2A04F07FFFF64/" />
   </programme>
   <programme start="20261208003000 -0500" stop="20261208010000 -0500" channel="Jpuffle5">
     <title>Kimba, the White Lion</title>
-    <desc lang="en">The adventures of a brave and optimistic little white lion, moral leader for good animals in a jungle surrounded by dangers.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018031034995/AFB6FB9388CF5430A4AD55055DD2A04F07FFFF64/" />
   </programme>
   <programme start="20261208010000 -0500" stop="20261208013000 -0500" channel="Jpuffle5">
     <title>Kimba, the White Lion</title>
-    <desc lang="en">The adventures of a brave and optimistic little white lion, moral leader for good animals in a jungle surrounded by dangers.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018031034995/AFB6FB9388CF5430A4AD55055DD2A04F07FFFF64/" />
   </programme>
   <programme start="20261208013000 -0500" stop="20261208020000 -0500" channel="Jpuffle5">
     <title>The New Adventures of Kimba the White Lion</title>
-    <desc lang="en">Kimba is a young ambitious lion cub who takes his father's place as emperor of the jungle when is father is killed by poachers. Even though his father's fate was met by the hands of humans, Leo is one of the few animals in the Jungle that doesn't fear or feel hatred toward humans. He is not alone either, he is guided by friends of his father to help create the best animal kingdom there can be.</desc>
     <icon src="https://images.steamusercontent.com/ugc/17014282685764030259/314E479587AEF52FF88728DE32ECA69D22FF4F43/" />
   </programme>
   <programme start="20261208020000 -0500" stop="20261208023000 -0500" channel="Jpuffle5">
     <title>The New Adventures of Kimba the White Lion</title>
-    <desc lang="en">Kimba is a young ambitious lion cub who takes his father's place as emperor of the jungle when is father is killed by poachers. Even though his father's fate was met by the hands of humans, Leo is one of the few animals in the Jungle that doesn't fear or feel hatred toward humans. He is not alone either, he is guided by friends of his father to help create the best animal kingdom there can be.</desc>
     <icon src="https://images.steamusercontent.com/ugc/17014282685764030259/314E479587AEF52FF88728DE32ECA69D22FF4F43/" />
   </programme>
   <programme start="20261208023000 -0500" stop="20261208030000 -0500" channel="Jpuffle5">
     <title>The New Adventures of Kimba the White Lion</title>
-    <desc lang="en">Kimba is a young ambitious lion cub who takes his father's place as emperor of the jungle when is father is killed by poachers. Even though his father's fate was met by the hands of humans, Leo is one of the few animals in the Jungle that doesn't fear or feel hatred toward humans. He is not alone either, he is guided by friends of his father to help create the best animal kingdom there can be.</desc>
     <icon src="https://images.steamusercontent.com/ugc/17014282685764030259/314E479587AEF52FF88728DE32ECA69D22FF4F43/" />
   </programme>
   <programme start="20261208030000 -0500" stop="20261208033000 -0500" channel="Jpuffle5">
     <title>Secret Squirrel</title>
-    <desc lang="en">A bucktoothed squirrel is the James Bond of the rodent world.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299060738171/3ADC95FFF6DA9C7898399C4F7F6BAB17F5415090/" />
   </programme>
   <programme start="20261208033000 -0500" stop="20261208040000 -0500" channel="Jpuffle5">
-    <title>Pixie and Dixie and Mr. Jinks</title>
-    <desc lang="en">Pixie and Dixie are two mice who have to deal with a Beatnik cat — Mr. Jinks — who lives in the house as well. And boy, does he hate those "meeces to pieces".</desc>
+    <title>Pixie &amp; Dixie</title>
     <icon src="https://images.steamusercontent.com/ugc/2489997299060923231/F62A592BC15D6BE4924E8A999374A6E8CA80CED3/" />
   </programme>
   <programme start="20261208040000 -0500" stop="20261208043000 -0500" channel="Jpuffle5">
-    <title>MGM Cartoons</title>
-    <desc lang="en">A compilation of theatrical shorts that were produced by Metro-Goldwyn-Mayer studios, spanning from the 1930s to the 1960s.</desc>
+    <title>MGM</title>
     <icon src="https://images.steamusercontent.com/ugc/2489997394333976027/120A6CA86B4DC716B7B247E168F7DB4EDF899D8D/" />
   </programme>
   <programme start="20261208043000 -0500" stop="20261208050000 -0500" channel="Jpuffle5">
     <title>The Kwicky Koala Show</title>
-    <desc lang="en">Kwicky can move very quickly, which means he essentially disappears whenever Wilferd Wolf is close to catching him. George and Joey are two stupid circus dogs, the Bungle Brothers. Crazy Claws is a wildcat that rips things to shreds, particularly his would-be captors, such as trapper Rawhide Clyde. Dirty Dawg and his sidekick Ratso are bums.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2467489697488819475/0203F1C48F500673DAAC5733A85D68902B9FCBE0/" />
   </programme>
   <programme start="20261208050000 -0500" stop="20261208053000 -0500" channel="Jpuffle5">
     <title>The Great Grape Ape</title>
-    <desc lang="en">The tender, passionate relationship between a 40-foot purple ape and his wisecracking canine pal.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061441812/28B423286271B43AEBCA605EF3BB617D25A495C4/" />
   </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="Jpuffle5">
     <title>The New Fred and Barney Show</title>
-    <desc lang="en">The lives of the modern stone age families Fred, Wilma, Barney and Betty residing in Bedrock. They deal with prehistoric quirks like dinosaur lawnmowers, mammoth showers and encounters with saber-toothed creatures in a humorous manner.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061431060/A915C256A6630609073AE10D0F5F7A0512AC79E9/" />
   </programme>
   <programme start="20261208060000 -0500" stop="20261208063000 -0500" channel="Jpuffle5">
-    <title>The Flintstone Comedy Show</title>
-    <desc lang="en">Fred and Barney have new positions as police officers, Wilma and Betty have jobs as newspaper reporters at The Bedrock Gazette with Captain Caveman. Pebbles and Bamm-Bamm are teenagers and they solve mysteries with Dino in a similar fashion to Scooby-Doo. The Flintstones have new neighbors named the Frankenstones, a family reminiscent of the Munsters.</desc>
+    <title>Flintstone Frolics</title>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061431923/2DD797755C6707280CB287024160DD5EBC25361C/" />
   </programme>
   <programme start="20261208063000 -0500" stop="20261208070000 -0500" channel="Jpuffle5">
     <title>Pink Panther and Pals</title>
-    <desc lang="en">An animated TV show about the adventures of a young Pink Panther and his friends.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2431453671043396616/B957D83409D9244E44EA4F32CFC6384AD85EC350/" />
   </programme>
   <programme start="20261208070000 -0500" stop="20261208073000 -0500" channel="Jpuffle5">
-    <title>Snorks</title>
-    <desc lang="en">The Snorks are playful, multicolored underwater creatures that use their built-in snorkels to dart about and make music.</desc>
+    <title>The Snorks</title>
     <icon src="https://images.steamusercontent.com/ugc/2462984028330026084/4D707D87D58A1740FDCABF683D0BE46B40E6965C/" />
   </programme>
   <programme start="20261208073000 -0500" stop="20261208080000 -0500" channel="Jpuffle5">
     <title>Looney Tunes</title>
-    <desc lang="en">The classic 1,034-short collection features Road Runner, Bugs Bunny, Daffy Duck, Porky Pig, Tweety, Speedy Gonzales, and much, much, much more. P.S. much, much, much more.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061422054/921B636CF42787B79F5E38CCF670419E5B34ECBB/" />
   </programme>
   <programme start="20261208080000 -0500" stop="20261208083000 -0500" channel="Jpuffle5">
-    <title>Tom and Jerry</title>
-    <desc lang="en">Tom the cat and Jerry the mouse are frenemies whose small squabbles spiral into traps, crashes and all-out cartoon mayhem. Sometimes they team up against a common enemy; other times one of them sides with the enemy against the other.</desc>
+    <title>Tom &amp; Jerry</title>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061429991/8EBE83E7EEA13333D8678188983E8F7775A7A1A0/" />
   </programme>
   <programme start="20261208083000 -0500" stop="20261208090000 -0500" channel="Jpuffle5">
     <title>Top Cat</title>
-    <desc lang="en">Top Cat, known as T.C. to his friends, is the fast-talking, streetwise leader of an alley cat gang in New York City's Hoagy's Alley. Constantly chasing get-rich-quick schemes, he clashes with local beat cop Officer Charlie Dibble while relying on his loyal crew.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061432922/5F4C4B918EA7748DACA1A7FC9EDF4254E9CECA8E/" />
   </programme>
   <programme start="20261208090000 -0500" stop="20261208093000 -0500" channel="Jpuffle5">
     <title>Yogi's Space Race</title>
-    <desc lang="en">Yogi Bear and his friends enter a race to different galaxies in space, but must battle a variety of space creatures out to see that they don't finish the race.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2462984028330081215/42108AB9E8B55B8E834547C627387F1C6025B9F4/" />
   </programme>
   <programme start="20261208093000 -0500" stop="20261208100000 -0500" channel="Jpuffle5">
     <title>The Jetsons</title>
-    <desc lang="en">Meet George Jetson and his quirky family: wife Jane, son Elroy and daughter Judy. Living in the automated, push-button world of the future hasn't made life any easier for the harried husband and father, who gets into one comical misadventure after another!</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061413963/1D34A02A066E45F75CD85239224DF4BA4EE0611D/" />
   </programme>
   <programme start="20261208100000 -0500" stop="20261208103000 -0500" channel="Jpuffle5">
     <title>Dexter's Laboratory</title>
-    <desc lang="en">Dexter, a boy-genius with a secret laboratory, constantly battles his sister Dee Dee, who always gains access despite his best efforts to keep her out, as well as his arch-rival and neighbor, Mandark.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2462984028330059107/65E1720B340630CC6446069D91E0C3EC3A735C15/" />
   </programme>
   <programme start="20261208103000 -0500" stop="20261208110000 -0500" channel="Jpuffle5">
     <title>Pokémon: Diamond and Pearl</title>
-    <desc lang="en">Covering the continuing adventures of series protagonist Ash Ketchum and Pikachu, and his best friend Brock, the two meet a new coordinator named Dawn, who travels with them through Sinnoh and enters Pokemon Contests.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2462984028330054950/B49C744B0670E80A1C429D11D21AE4F3946AB33B/" />
   </programme>
   <programme start="20261208110000 -0500" stop="20261208113000 -0500" channel="Jpuffle5">
-    <title>The Banana Splits Adventure Hour</title>
-    <desc lang="en">A pop group consisting of four anthropomorphic animals host a variety of cartoons, songs, and skits.</desc>
+    <title>The Banana Splits</title>
     <icon src="https://images.steamusercontent.com/ugc/2489997299060860672/EB98A390A0D2074DDE1FFFC5B70ACD10F69CE120/" />
   </programme>
   <programme start="20261208113000 -0500" stop="20261208120000 -0500" channel="Jpuffle5">
     <title>Magilla Gorilla</title>
-    <desc lang="en">Magilla Gorilla is a gorilla who spends his time languishing in the front display window of Melvin Peebles' pet shop, eating bananas and being a drain on the businessman's finances.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061428623/55719E5C65ACC784DAFC735742DDB2C632737EDA/" />
   </programme>
   <programme start="20261208120000 -0500" stop="20261208123000 -0500" channel="Jpuffle5">
     <title>Quick Draw McGraw</title>
-    <desc lang="en">Quick Draw McGraw is a dimwitted, lanky horse who causes chaos across the Old West. If he can get his six-shooter out of its holster at all, he usually shoots the wrong man. His partner, a Mexican burro named Baba Looey, does his best to help. Also on the show: cartoons featuring Snooper and Blabber, and Augie Doggie and Doggie Daddy.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997394333173118/80B23A1383CE58C566682AEE5C0CE2C42DA44303/" />
   </programme>
   <programme start="20261208123000 -0500" stop="20261208130000 -0500" channel="Jpuffle5">
     <title>Yogi Bear</title>
-    <desc lang="en">Yogi, a smooth, talkative forest bear looks to raid park goers' picnic baskets, while Park Ranger Smith tries to stop him.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299057394585/4014F02F073E24C1CAB007D36D8C7FDD12C073AB/" />
   </programme>
   <programme start="20261208130000 -0500" stop="20261208133000 -0500" channel="Jpuffle5">
-    <title>The Huckleberry Hound Show</title>
-    <desc lang="en">The adventures of a blue dog with a southern accent.</desc>
+    <title>Huckleberry Hound</title>
     <icon src="https://images.steamusercontent.com/ugc/2489997299057124393/341FEF9D08300E927CA0CBED820B71E9E046F0A6/" />
   </programme>
   <programme start="20261208133000 -0500" stop="20261208140000 -0500" channel="Jpuffle5">
     <title>The Looney Tunes Show</title>
-    <desc lang="en">An updated iteration of the classic Looney Tunes characters focusing on their satirical misadventures living in suburbia.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2431453671043391802/D5CB9A17595DE0C002DB747C3524B111F24A60E2/" />
   </programme>
   <programme start="20261208140000 -0500" stop="20261208143000 -0500" channel="Jpuffle5">
     <title>Heathcliff and the Catillac Cats</title>
-    <desc lang="en">Heathcliff is a streetwise orange house cat with thin black stripes. The Catillac Cats are a gang of alley cats run by Riff Raff. Together, they prowl the streets of Westfinster and get in trouble.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2431453671043381285/7E6A8839BF9F8C3BCF5DC0018315D731E6525323/" />
   </programme>
   <programme start="20261208143000 -0500" stop="20261208150000 -0500" channel="Jpuffle5">
     <title>The Flintstones</title>
-    <desc lang="en">The misadventures of two modern-day Stone Age families, the Flintstones and the Rubbles.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061414972/F4EFD0ADBBE9F8E600CABD91350C5E222264F5B3/" />
   </programme>
   <programme start="20261208150000 -0500" stop="20261208153000 -0500" channel="Jpuffle5">
     <title>Loopy De Loop</title>
-    <desc lang="en">The misadventures of Loopy De Loop, the kind, considerate and charming wolf, who tries to do good and change the bad reputation of his kind.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997394339437763/D23E1AF46482FC8839FA06BC9E3F982B17343C15/" />
   </programme>
   <programme start="20261208153000 -0500" stop="20261208160000 -0500" channel="Jpuffle5">
     <title>Lippy the Lion and Hardy Har Har</title>
-    <desc lang="en">The cartoon adventures of a Lion (Lippy) and his Hyena friend (Hardy Har Har)</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061436391/973260F3EFF4C79A6B18644D56E0E85DD0CDE41B/" />
   </programme>
   <programme start="20261208160000 -0500" stop="20261208163000 -0500" channel="Jpuffle5">
     <title>Yogi's Treasure Hunt</title>
-    <desc lang="en">Yogi and the gang go on treasure hunts all around the world, as assigned by Top Cat. They travel on board their ship, the S.S. Jelly Roger. Dick Dastardly and Muttley follow them with their ship, the S.S. Dirty Tricks, and try to beat Yogi and his friends to the treasure by engaging in their usual dirty tricks.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061418003/503BEBD6C1FED319DC2D1344EBE4892579F734B5/" />
   </programme>
   <programme start="20261208163000 -0500" stop="20261208170000 -0500" channel="Jpuffle5">
-    <title>Augie Doggie and Doggie Daddy</title>
-    <desc lang="en">The domestic adventures of Doggie Daddy, a single-parent dog raising his son, Augie Doggie. Augie sometimes gets his dear old dad in trouble, but the love between father and son usually wins out.</desc>
+    <title>Augie Doggie</title>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061405409/612F5309D2EE8BB466808D40D58C666547D753F3/" />
   </programme>
   <programme start="20261208170000 -0500" stop="20261208173000 -0500" channel="Jpuffle5">
     <title>Foster's Home for Imaginary Friends</title>
-    <desc lang="en">A boy and his beloved imaginary friend are able to stay together at an orphanage of sorts for imaginary friends that children have outgrown to be adopted by new children.</desc>
     <icon src="https://images.steamusercontent.com/ugc/16016070430328159272/485AF450BD7798D183F9118FC6D561F12ADA3DC6/" />
   </programme>
   <programme start="20261208173000 -0500" stop="20261208180000 -0500" channel="Jpuffle5">
     <title>Chowder</title>
-    <desc lang="en">In Marzipan City, excitable young food-loving Chowder is the apprentice of Mung Daal, a very old chef who runs a catering company with his wife Truffles and assistant Shnitzel.</desc>
     <icon src="https://images.steamusercontent.com/ugc/9926405062864879678/8B87C78A7C5C75E36A6A238030A4CCD6117360F7/" />
   </programme>
   <programme start="20261208180000 -0500" stop="20261208183000 -0500" channel="Jpuffle5">
     <title>Camp Lazlo</title>
-    <desc lang="en">Bean Scout Lazlo, a fun-loving, free-spirited monkey, and his two bunkmates Raj and Clam, wreak havoc on a very structured summer camp.</desc>
     <icon src="https://images.steamusercontent.com/ugc/16091432683772865442/234B415266E96B220643542DBB95F404249F9074/" />
-  </programme>
+  </programme>  
   <programme start="20261208183000 -0500" stop="20261208190000 -0500" channel="Jpuffle5">
     <title>Ed, Edd n Eddy's Jingle Jingle Jangle</title>
-    <desc lang="en">Eddy, sick of getting cheap presents for Christmas, plans to get adopted by one of the neighborhood kids so he can mooch off of their presents.</desc>
     <icon src="https://images.steamusercontent.com/ugc/18279990301346911169/3689390FAC893454939DF83EBDC7446F83189E61/" />
   </programme>
   <programme start="20261208190000 -0500" stop="20261208210000 -0500" channel="Jpuffle5">
-    <title>Elf (2003)</title>
-    <desc lang="en">A man raised by Santa's elves travels from the North Pole to New York City to meet his biological father, who doesn't know he exists and is in desperate need of some Christmas spirit.</desc>
+    <title>Elf</title>
     <icon src="https://images.steamusercontent.com/ugc/14632060207890529250/FF40D2E7EAE2A2D5731B491B1A04103D314A48FE/" />
   </programme>
   <programme start="20261208210000 -0500" stop="20261208230000 -0500" channel="Jpuffle5">
-    <title>The Polar Express (2004)</title>
-    <desc lang="en">On Christmas Eve, a young boy embarks on a magical adventure to the North Pole on the Polar Express, while learning about friendship, bravery, and the spirit of Christmas.</desc>
+    <title>The Polar Express</title>
     <icon src="https://images.steamusercontent.com/ugc/14477161656975201417/88752A15CFF787AB49CB8DC8990AB4876BEB7C6E/" />
   </programme>
   <programme start="20261208230000 -0500" stop="20261208233000 -0500" channel="Jpuffle5">
     <title>Boruto: Naruto Next Generations</title>
-    <desc lang="en">Naruto was a young shinobi with an incorrigible knack for mischief. He achieved his dream to become the greatest ninja in the village and his face sits atop the Hokage Monument. But this is not his story. A new generation of ninja are ready to take the stage, led by Naruto's own son, Boruto.</desc>
     <icon src="https://images.steamusercontent.com/ugc/11153242921354804899/586EA7D62356ADE59F13A0E3AD881EF6687CC0DB/" />
   </programme>
   <programme start="20261208233000 -0500" stop="20261209000000 -0500" channel="Jpuffle5">
     <title>Boruto: Naruto Next Generations</title>
-    <desc lang="en">Naruto was a young shinobi with an incorrigible knack for mischief. He achieved his dream to become the greatest ninja in the village and his face sits atop the Hokage Monument. But this is not his story. A new generation of ninja are ready to take the stage, led by Naruto's own son, Boruto.</desc>
     <icon src="https://images.steamusercontent.com/ugc/11153242921354804899/586EA7D62356ADE59F13A0E3AD881EF6687CC0DB/" />
   </programme>
   <programme start="20261209000000 -0500" stop="20261209003000 -0500" channel="Jpuffle5">
     <title>The New Adventures of Kimba the White Lion</title>
-    <desc lang="en">Kimba is a young ambitious lion cub who takes his father's place as emperor of the jungle when is father is killed by poachers. Even though his father's fate was met by the hands of humans, Leo is one of the few animals in the Jungle that doesn't fear or feel hatred toward humans. He is not alone either, he is guided by friends of his father to help create the best animal kingdom there can be.</desc>
     <icon src="https://images.steamusercontent.com/ugc/17014282685764030259/314E479587AEF52FF88728DE32ECA69D22FF4F43/" />
   </programme>
   <programme start="20261209003000 -0500" stop="20261209010000 -0500" channel="Jpuffle5">
     <title>Kimba, the White Lion</title>
-    <desc lang="en">The adventures of a brave and optimistic little white lion, moral leader for good animals in a jungle surrounded by dangers.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018031034995/AFB6FB9388CF5430A4AD55055DD2A04F07FFFF64/" />
   </programme>
   <programme start="20261209010000 -0500" stop="20261209013000 -0500" channel="Jpuffle5">
     <title>Kimba, the White Lion</title>
-    <desc lang="en">The adventures of a brave and optimistic little white lion, moral leader for good animals in a jungle surrounded by dangers.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018031034995/AFB6FB9388CF5430A4AD55055DD2A04F07FFFF64/" />
   </programme>
   <programme start="20261209013000 -0500" stop="20261209020000 -0500" channel="Jpuffle5">
     <title>Kimba, the White Lion</title>
-    <desc lang="en">The adventures of a brave and optimistic little white lion, moral leader for good animals in a jungle surrounded by dangers.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018031034995/AFB6FB9388CF5430A4AD55055DD2A04F07FFFF64/" />
   </programme>
   <programme start="20261209020000 -0500" stop="20261209023000 -0500" channel="Jpuffle5">
     <title>Kimba, the White Lion</title>
-    <desc lang="en">The adventures of a brave and optimistic little white lion, moral leader for good animals in a jungle surrounded by dangers.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018031034995/AFB6FB9388CF5430A4AD55055DD2A04F07FFFF64/" />
   </programme>
   <programme start="20261209023000 -0500" stop="20261209030000 -0500" channel="Jpuffle5">
     <title>Kimba, the White Lion</title>
-    <desc lang="en">The adventures of a brave and optimistic little white lion, moral leader for good animals in a jungle surrounded by dangers.</desc>
     <icon src="https://images.steamusercontent.com/ugc/33323018031034995/AFB6FB9388CF5430A4AD55055DD2A04F07FFFF64/" />
   </programme>
   <programme start="20261209030000 -0500" stop="20261209033000 -0500" channel="Jpuffle5">
     <title>Secret Squirrel</title>
-    <desc lang="en">A bucktoothed squirrel is the James Bond of the rodent world.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299060738171/3ADC95FFF6DA9C7898399C4F7F6BAB17F5415090/" />
   </programme>
   <programme start="20261209033000 -0500" stop="20261209040000 -0500" channel="Jpuffle5">
-    <title>Pixie and Dixie and Mr. Jinks</title>
-    <desc lang="en">Pixie and Dixie are two mice who have to deal with a Beatnik cat — Mr. Jinks — who lives in the house as well. And boy, does he hate those "meeces to pieces".</desc>
+    <title>Pixie &amp; Dixie</title>
     <icon src="https://images.steamusercontent.com/ugc/2489997299060923231/F62A592BC15D6BE4924E8A999374A6E8CA80CED3/" />
   </programme>
   <programme start="20261209040000 -0500" stop="20261209043000 -0500" channel="Jpuffle5">
-    <title>MGM Cartoons</title>
-    <desc lang="en">A compilation of theatrical shorts that were produced by Metro-Goldwyn-Mayer studios, spanning from the 1930s to the 1960s.</desc>
+    <title>MGM</title>
     <icon src="https://images.steamusercontent.com/ugc/2489997394333976027/120A6CA86B4DC716B7B247E168F7DB4EDF899D8D/" />
   </programme>
   <programme start="20261209043000 -0500" stop="20261209050000 -0500" channel="Jpuffle5">
     <title>The Kwicky Koala Show</title>
-    <desc lang="en">Kwicky can move very quickly, which means he essentially disappears whenever Wilferd Wolf is close to catching him. George and Joey are two stupid circus dogs, the Bungle Brothers. Crazy Claws is a wildcat that rips things to shreds, particularly his would-be captors, such as trapper Rawhide Clyde. Dirty Dawg and his sidekick Ratso are bums.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2467489697488819475/0203F1C48F500673DAAC5733A85D68902B9FCBE0/" />
   </programme>
   <programme start="20261209050000 -0500" stop="20261209053000 -0500" channel="Jpuffle5">
     <title>The Great Grape Ape</title>
-    <desc lang="en">The tender, passionate relationship between a 40-foot purple ape and his wisecracking canine pal.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061441812/28B423286271B43AEBCA605EF3BB617D25A495C4/" />
   </programme>
   <programme start="20261209053000 -0500" stop="20261209060000 -0500" channel="Jpuffle5">
     <title>The New Fred and Barney Show</title>
-    <desc lang="en">The lives of the modern stone age families Fred, Wilma, Barney and Betty residing in Bedrock. They deal with prehistoric quirks like dinosaur lawnmowers, mammoth showers and encounters with saber-toothed creatures in a humorous manner.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061431060/A915C256A6630609073AE10D0F5F7A0512AC79E9/" />
   </programme>
   <programme start="20261209060000 -0500" stop="20261209063000 -0500" channel="Jpuffle5">
-    <title>The Flintstone Comedy Show</title>
-    <desc lang="en">Fred and Barney have new positions as police officers, Wilma and Betty have jobs as newspaper reporters at The Bedrock Gazette with Captain Caveman. Pebbles and Bamm-Bamm are teenagers and they solve mysteries with Dino in a similar fashion to Scooby-Doo. The Flintstones have new neighbors named the Frankenstones, a family reminiscent of the Munsters.</desc>
+    <title>Flintstone Frolics</title>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061431923/2DD797755C6707280CB287024160DD5EBC25361C/" />
   </programme>
   <programme start="20261209063000 -0500" stop="20261209070000 -0500" channel="Jpuffle5">
     <title>Pink Panther and Pals</title>
-    <desc lang="en">An animated TV show about the adventures of a young Pink Panther and his friends.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2431453671043396616/B957D83409D9244E44EA4F32CFC6384AD85EC350/" />
   </programme>
   <programme start="20261209070000 -0500" stop="20261209073000 -0500" channel="Jpuffle5">
-    <title>Snorks</title>
-    <desc lang="en">The Snorks are playful, multicolored underwater creatures that use their built-in snorkels to dart about and make music.</desc>
+    <title>The Snorks</title>
     <icon src="https://images.steamusercontent.com/ugc/2462984028330026084/4D707D87D58A1740FDCABF683D0BE46B40E6965C/" />
   </programme>
   <programme start="20261209073000 -0500" stop="20261209080000 -0500" channel="Jpuffle5">
     <title>Looney Tunes</title>
-    <desc lang="en">The classic 1,034-short collection features Road Runner, Bugs Bunny, Daffy Duck, Porky Pig, Tweety, Speedy Gonzales, and much, much, much more. P.S. much, much, much more.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061422054/921B636CF42787B79F5E38CCF670419E5B34ECBB/" />
   </programme>
   <programme start="20261209080000 -0500" stop="20261209083000 -0500" channel="Jpuffle5">
-    <title>Tom and Jerry</title>
-    <desc lang="en">Tom the cat and Jerry the mouse are frenemies whose small squabbles spiral into traps, crashes and all-out cartoon mayhem. Sometimes they team up against a common enemy; other times one of them sides with the enemy against the other.</desc>
+    <title>Tom &amp; Jerry</title>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061429991/8EBE83E7EEA13333D8678188983E8F7775A7A1A0/" />
   </programme>
   <programme start="20261209083000 -0500" stop="20261209090000 -0500" channel="Jpuffle5">
     <title>Top Cat</title>
-    <desc lang="en">Top Cat, known as T.C. to his friends, is the fast-talking, streetwise leader of an alley cat gang in New York City's Hoagy's Alley. Constantly chasing get-rich-quick schemes, he clashes with local beat cop Officer Charlie Dibble while relying on his loyal crew.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061432922/5F4C4B918EA7748DACA1A7FC9EDF4254E9CECA8E/" />
   </programme>
   <programme start="20261209090000 -0500" stop="20261209093000 -0500" channel="Jpuffle5">
     <title>Yogi's Space Race</title>
-    <desc lang="en">Yogi Bear and his friends enter a race to different galaxies in space, but must battle a variety of space creatures out to see that they don't finish the race.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2462984028330081215/42108AB9E8B55B8E834547C627387F1C6025B9F4/" />
   </programme>
   <programme start="20261209093000 -0500" stop="20261209100000 -0500" channel="Jpuffle5">
     <title>The Jetsons</title>
-    <desc lang="en">Meet George Jetson and his quirky family: wife Jane, son Elroy and daughter Judy. Living in the automated, push-button world of the future hasn't made life any easier for the harried husband and father, who gets into one comical misadventure after another!</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061413963/1D34A02A066E45F75CD85239224DF4BA4EE0611D/" />
   </programme>
   <programme start="20261209100000 -0500" stop="20261209103000 -0500" channel="Jpuffle5">
     <title>Dexter's Laboratory</title>
-    <desc lang="en">Dexter, a boy-genius with a secret laboratory, constantly battles his sister Dee Dee, who always gains access despite his best efforts to keep her out, as well as his arch-rival and neighbor, Mandark.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2462984028330059107/65E1720B340630CC6446069D91E0C3EC3A735C15/" />
   </programme>
   <programme start="20261209103000 -0500" stop="20261209110000 -0500" channel="Jpuffle5">
     <title>Pokémon: Diamond and Pearl</title>
-    <desc lang="en">Covering the continuing adventures of series protagonist Ash Ketchum and Pikachu, and his best friend Brock, the two meet a new coordinator named Dawn, who travels with them through Sinnoh and enters Pokemon Contests.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2462984028330054950/B49C744B0670E80A1C429D11D21AE4F3946AB33B/" />
   </programme>
   <programme start="20261209110000 -0500" stop="20261209113000 -0500" channel="Jpuffle5">
-    <title>The Banana Splits Adventure Hour</title>
-    <desc lang="en">A pop group consisting of four anthropomorphic animals host a variety of cartoons, songs, and skits.</desc>
+    <title>The Banana Splits</title>
     <icon src="https://images.steamusercontent.com/ugc/2489997299060860672/EB98A390A0D2074DDE1FFFC5B70ACD10F69CE120/" />
   </programme>
   <programme start="20261209113000 -0500" stop="20261209120000 -0500" channel="Jpuffle5">
     <title>Magilla Gorilla</title>
-    <desc lang="en">Magilla Gorilla is a gorilla who spends his time languishing in the front display window of Melvin Peebles' pet shop, eating bananas and being a drain on the businessman's finances.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061428623/55719E5C65ACC784DAFC735742DDB2C632737EDA/" />
   </programme>
   <programme start="20261209120000 -0500" stop="20261209123000 -0500" channel="Jpuffle5">
     <title>Quick Draw McGraw</title>
-    <desc lang="en">Quick Draw McGraw is a dimwitted, lanky horse who causes chaos across the Old West. If he can get his six-shooter out of its holster at all, he usually shoots the wrong man. His partner, a Mexican burro named Baba Looey, does his best to help. Also on the show: cartoons featuring Snooper and Blabber, and Augie Doggie and Doggie Daddy.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997394333173118/80B23A1383CE58C566682AEE5C0CE2C42DA44303/" />
   </programme>
   <programme start="20261209123000 -0500" stop="20261209130000 -0500" channel="Jpuffle5">
     <title>Yogi Bear</title>
-    <desc lang="en">Yogi, a smooth, talkative forest bear looks to raid park goers' picnic baskets, while Park Ranger Smith tries to stop him.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299057394585/4014F02F073E24C1CAB007D36D8C7FDD12C073AB/" />
   </programme>
   <programme start="20261209130000 -0500" stop="20261209133000 -0500" channel="Jpuffle5">
-    <title>The Huckleberry Hound Show</title>
-    <desc lang="en">The adventures of a blue dog with a southern accent.</desc>
+    <title>Huckleberry Hound</title>
     <icon src="https://images.steamusercontent.com/ugc/2489997299057124393/341FEF9D08300E927CA0CBED820B71E9E046F0A6/" />
   </programme>
   <programme start="20261209133000 -0500" stop="20261209140000 -0500" channel="Jpuffle5">
     <title>The Looney Tunes Show</title>
-    <desc lang="en">An updated iteration of the classic Looney Tunes characters focusing on their satirical misadventures living in suburbia.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2431453671043391802/D5CB9A17595DE0C002DB747C3524B111F24A60E2/" />
   </programme>
   <programme start="20261209140000 -0500" stop="20261209143000 -0500" channel="Jpuffle5">
     <title>Heathcliff and the Catillac Cats</title>
-    <desc lang="en">Heathcliff is a streetwise orange house cat with thin black stripes. The Catillac Cats are a gang of alley cats run by Riff Raff. Together, they prowl the streets of Westfinster and get in trouble.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2431453671043381285/7E6A8839BF9F8C3BCF5DC0018315D731E6525323/" />
   </programme>
   <programme start="20261209143000 -0500" stop="20261209150000 -0500" channel="Jpuffle5">
     <title>The Flintstones</title>
-    <desc lang="en">The misadventures of two modern-day Stone Age families, the Flintstones and the Rubbles.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061414972/F4EFD0ADBBE9F8E600CABD91350C5E222264F5B3/" />
   </programme>
   <programme start="20261209150000 -0500" stop="20261209153000 -0500" channel="Jpuffle5">
     <title>Loopy De Loop</title>
-    <desc lang="en">The misadventures of Loopy De Loop, the kind, considerate and charming wolf, who tries to do good and change the bad reputation of his kind.</desc>
     <icon src="https://images.steamusercontent.com/ugc/2489997394339437763/D23E1AF46482FC8839FA06BC9E3F982B17343C15/" />
   </programme>
   <programme start="20261209153000 -0500" stop="20261209160000 -0500" channel="Jpuffle5">
     <title>Lippy the Lion and Hardy Har Har</title>
-    <desc lang="en">The cartoon adventures of a Lion (Lippy) and his Hyena friend (Hardy Har Har)</desc>
+    <icon src="https://images.steamusercontent.com/ugc/2489997299061436391/973260F3EFF4C79A6B18644D56E0E85DD0CDE41B/" />
+  </programme>
+  <programme start="20261209160000 -0500" stop="20261209163000 -0500" channel="Jpuffle5">
+    <title>Yogi's Treasure Hunt</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997299061418003/503BEBD6C1FED319DC2D1344EBE4892579F734B5/" />
+  </programme>
+  <programme start="20261209163000 -0500" stop="20261209170000 -0500" channel="Jpuffle5">
+    <title>Augie Doggie</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997299061405409/612F5309D2EE8BB466808D40D58C666547D753F3/" />
+  </programme>
+  <programme start="20261209170000 -0500" stop="20261209173000 -0500" channel="Jpuffle5">
+    <title>Peter Potamus</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997299061426663/2D976BCA33AF628144A4D918E97FF7982DAC696A/" />
+  </programme>
+  <programme start="20261209173000 -0500" stop="20261209180000 -0500" channel="Jpuffle5">
+    <title>Hokey Wolf</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997299061426663/2D976BCA33AF628144A4D918E97FF7982DAC696A/" />
+  </programme>
+  <programme start="20261209180000 -0500" stop="20261209183000 -0500" channel="Jpuffle5">
+    <title>Loopy De Loop</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997299061426663/2D976BCA33AF628144A4D918E97FF7982DAC696A/" />
+  </programme>
+  <programme start="20261209183000 -0500" stop="20261209190000 -0500" channel="Jpuffle5">
+    <title>Snooper and Blabber</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997299061407709/919465212566680EEF4B5C634AE36F50AA3D9F0F/" />
+  </programme>  
+  <programme start="20261209190000 -0500" stop="20261209210000 -0500" channel="Jpuffle5">
+    <title>Willy Wonka &amp; the Chocolate Factory</title>
+    <icon src="https://images.steamusercontent.com/ugc/16480001000524268073/E137081735ABAC96D2D8BE2B0F750081D0FEF2D8/" />
+  </programme>
+  <programme start="20261209210000 -0500" stop="20261209230000 -0500" channel="Jpuffle5">
+    <title>Elf</title>
+    <icon src="https://images.steamusercontent.com/ugc/14632060207890529250/FF40D2E7EAE2A2D5731B491B1A04103D314A48FE/" />
+  </programme>  
+  <programme start="20261209230000 -0500" stop="20261210000000 -0500" channel="Jpuffle5">
+    <title>A Space Ghost Christmas</title>
+    <icon src="https://images.steamusercontent.com/ugc/16245871102729338965/515BF1621E8C5CE8C1D173661DDD00A77118AA85/" />
+  </programme>
+  <programme start="20261210000000 -0500" stop="20261210003000 -0500" channel="Jpuffle5">
+    <title>Kimba, the White Lion</title>
+    <icon src="https://images.steamusercontent.com/ugc/33323018031034995/AFB6FB9388CF5430A4AD55055DD2A04F07FFFF64/" />
+  </programme>
+  <programme start="20261210003000 -0500" stop="20261210010000 -0500" channel="Jpuffle5">
+    <title>Kimba, the White Lion</title>
+    <icon src="https://images.steamusercontent.com/ugc/33323018031034995/AFB6FB9388CF5430A4AD55055DD2A04F07FFFF64/" />
+  </programme>
+  <programme start="20261210010000 -0500" stop="20261210013000 -0500" channel="Jpuffle5">
+    <title>Kimba, the White Lion</title>
+    <icon src="https://images.steamusercontent.com/ugc/33323018031034995/AFB6FB9388CF5430A4AD55055DD2A04F07FFFF64/" />
+  </programme>
+  <programme start="20261210013000 -0500" stop="20261210020000 -0500" channel="Jpuffle5">
+    <title>Kimba, the White Lion</title>
+    <icon src="https://images.steamusercontent.com/ugc/33323018031034995/AFB6FB9388CF5430A4AD55055DD2A04F07FFFF64/" />
+  </programme>
+  <programme start="20261210020000 -0500" stop="20261210023000 -0500" channel="Jpuffle5">
+    <title>Kimba, the White Lion</title>
+    <icon src="https://images.steamusercontent.com/ugc/33323018031034995/AFB6FB9388CF5430A4AD55055DD2A04F07FFFF64/" />
+  </programme>
+  <programme start="20261210023000 -0500" stop="20261210030000 -0500" channel="Jpuffle5">
+    <title>The New Adventures of Kimba the White Lion</title>
+    <icon src="https://images.steamusercontent.com/ugc/17014282685764030259/314E479587AEF52FF88728DE32ECA69D22FF4F43/" />
+  </programme>
+  <programme start="20261210030000 -0500" stop="20261210033000 -0500" channel="Jpuffle5">
+    <title>Secret Squirrel</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997299060738171/3ADC95FFF6DA9C7898399C4F7F6BAB17F5415090/" />
+  </programme>
+  <programme start="20261210033000 -0500" stop="20261210040000 -0500" channel="Jpuffle5">
+    <title>Pixie &amp; Dixie</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997299060923231/F62A592BC15D6BE4924E8A999374A6E8CA80CED3/" />
+  </programme>
+  <programme start="20261210040000 -0500" stop="20261210043000 -0500" channel="Jpuffle5">
+    <title>MGM</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997394333976027/120A6CA86B4DC716B7B247E168F7DB4EDF899D8D/" />
+  </programme>
+  <programme start="20261210043000 -0500" stop="20261210050000 -0500" channel="Jpuffle5">
+    <title>The Kwicky Koala Show</title>
+    <icon src="https://images.steamusercontent.com/ugc/2467489697488819475/0203F1C48F500673DAAC5733A85D68902B9FCBE0/" />
+  </programme>
+  <programme start="20261210050000 -0500" stop="20261210053000 -0500" channel="Jpuffle5">
+    <title>The Great Grape Ape</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997299061441812/28B423286271B43AEBCA605EF3BB617D25A495C4/" />
+  </programme>
+  <programme start="20261210053000 -0500" stop="20261210060000 -0500" channel="Jpuffle5">
+    <title>The New Fred and Barney Show</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997299061431060/A915C256A6630609073AE10D0F5F7A0512AC79E9/" />
+  </programme>
+  <programme start="20261210060000 -0500" stop="20261210063000 -0500" channel="Jpuffle5">
+    <title>Flintstone Frolics</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997299061431923/2DD797755C6707280CB287024160DD5EBC25361C/" />
+  </programme>
+  <programme start="20261210063000 -0500" stop="20261210070000 -0500" channel="Jpuffle5">
+    <title>Pink Panther and Pals</title>
+    <icon src="https://images.steamusercontent.com/ugc/2431453671043396616/B957D83409D9244E44EA4F32CFC6384AD85EC350/" />
+  </programme>
+  <programme start="20261210070000 -0500" stop="20261210073000 -0500" channel="Jpuffle5">
+    <title>The Snorks</title>
+    <icon src="https://images.steamusercontent.com/ugc/2462984028330026084/4D707D87D58A1740FDCABF683D0BE46B40E6965C/" />
+  </programme>
+  <programme start="20261210073000 -0500" stop="20261210080000 -0500" channel="Jpuffle5">
+    <title>Looney Tunes</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997299061422054/921B636CF42787B79F5E38CCF670419E5B34ECBB/" />
+  </programme>
+  <programme start="20261210080000 -0500" stop="20261210083000 -0500" channel="Jpuffle5">
+    <title>Tom &amp; Jerry</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997299061429991/8EBE83E7EEA13333D8678188983E8F7775A7A1A0/" />
+  </programme>
+  <programme start="20261210083000 -0500" stop="20261210090000 -0500" channel="Jpuffle5">
+    <title>Top Cat</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997299061432922/5F4C4B918EA7748DACA1A7FC9EDF4254E9CECA8E/" />
+  </programme>
+  <programme start="20261210090000 -0500" stop="20261210093000 -0500" channel="Jpuffle5">
+    <title>Yogi's Space Race</title>
+    <icon src="https://images.steamusercontent.com/ugc/2462984028330081215/42108AB9E8B55B8E834547C627387F1C6025B9F4/" />
+  </programme>
+  <programme start="20261210093000 -0500" stop="20261210100000 -0500" channel="Jpuffle5">
+    <title>The Jetsons</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997299061413963/1D34A02A066E45F75CD85239224DF4BA4EE0611D/" />
+  </programme>
+  <programme start="20261210100000 -0500" stop="20261210103000 -0500" channel="Jpuffle5">
+    <title>Dexter's Laboratory</title>
+    <icon src="https://images.steamusercontent.com/ugc/2462984028330059107/65E1720B340630CC6446069D91E0C3EC3A735C15/" />
+  </programme>
+  <programme start="20261210103000 -0500" stop="20261210110000 -0500" channel="Jpuffle5">
+    <title>Pokémon: Diamond and Pearl</title>
+    <icon src="https://images.steamusercontent.com/ugc/2462984028330054950/B49C744B0670E80A1C429D11D21AE4F3946AB33B/" />
+  </programme>
+  <programme start="20261210110000 -0500" stop="20261210113000 -0500" channel="Jpuffle5">
+    <title>The Banana Splits</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997299060860672/EB98A390A0D2074DDE1FFFC5B70ACD10F69CE120/" />
+  </programme>
+  <programme start="20261210113000 -0500" stop="20261210120000 -0500" channel="Jpuffle5">
+    <title>Magilla Gorilla</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997299061428623/55719E5C65ACC784DAFC735742DDB2C632737EDA/" />
+  </programme>
+  <programme start="20261210120000 -0500" stop="20261210123000 -0500" channel="Jpuffle5">
+    <title>Quick Draw McGraw</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997394333173118/80B23A1383CE58C566682AEE5C0CE2C42DA44303/" />
+  </programme>
+  <programme start="20261210123000 -0500" stop="20261210130000 -0500" channel="Jpuffle5">
+    <title>Yogi Bear</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997299057394585/4014F02F073E24C1CAB007D36D8C7FDD12C073AB/" />
+  </programme>
+  <programme start="20261210130000 -0500" stop="20261210133000 -0500" channel="Jpuffle5">
+    <title>Huckleberry Hound</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997299057124393/341FEF9D08300E927CA0CBED820B71E9E046F0A6/" />
+  </programme>
+  <programme start="20261210133000 -0500" stop="20261210140000 -0500" channel="Jpuffle5">
+    <title>The Looney Tunes Show</title>
+    <icon src="https://images.steamusercontent.com/ugc/2431453671043391802/D5CB9A17595DE0C002DB747C3524B111F24A60E2/" />
+  </programme>
+  <programme start="20261210140000 -0500" stop="20261210143000 -0500" channel="Jpuffle5">
+    <title>Heathcliff and the Catillac Cats</title>
+    <icon src="https://images.steamusercontent.com/ugc/2431453671043381285/7E6A8839BF9F8C3BCF5DC0018315D731E6525323/" />
+  </programme>
+  <programme start="20261210143000 -0500" stop="20261210150000 -0500" channel="Jpuffle5">
+    <title>The Flintstones</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997299061414972/F4EFD0ADBBE9F8E600CABD91350C5E222264F5B3/" />
+  </programme>
+  <programme start="20261210150000 -0500" stop="20261210153000 -0500" channel="Jpuffle5">
+    <title>Loopy De Loop</title>
+    <icon src="https://images.steamusercontent.com/ugc/2489997394339437763/D23E1AF46482FC8839FA06BC9E3F982B17343C15/" />
+  </programme>
+  <programme start="20261210153000 -0500" stop="20261210160000 -0500" channel="Jpuffle5">
+    <title>Lippy the Lion and Hardy Har Har</title>
     <icon src="https://images.steamusercontent.com/ugc/2489997299061436391/973260F3EFF4C79A6B18644D56E0E85DD0CDE41B/" />
   </programme>
 </tv>
