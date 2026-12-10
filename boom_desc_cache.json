@@ -329,7 +329,7 @@
  },
  "cn|.hack//SIGN (and friends)": {
   "desc": "",
-  "t": 1796916272.6692622
+  "t": 1796933843.17413
  },
  "cn|2 Stupid Dogs/Super Secret Secret Squirrel": {
   "desc": "“Two Stupid Dogs” follows the lives of two dogs: the overly excited Little Dog (the dachshund) and easy-paced Big Dog (the sheepdog). These crazy canines don't know how to fit in the world, and they definitely don't have any know-how. They often find themselves in commonplace situations (going to the drive-in, walking through the mall, working on the farm), some not so common situations (stuck on a space shuttle, a contestant on a game show, getting mistaken for the prime minister) and even in some familiar situations (little red riding hood, Noah's ark, and Hanzel and Gretel). But no matter the situation, their stupidity usually leads them to calamitous results.",
@@ -685,7 +685,7 @@
  },
  "cn|Dragon Ball Z: Ocean Dub": {
   "desc": "",
-  "t": 1796916245.560521
+  "t": 1796933821.0593543
  },
  "cn|Dragonball": {
   "desc": "Dragonball Gohanverse is a web-animated series based on the Dragon Ball franchise, created by Daitomodachi. It revolves around Emo Gohan, a depressed, foul-mouthed and hard-drinking version of Gohan from Universe 7DT.",
@@ -1353,7 +1353,7 @@
  },
  "cn|Scary Godmother": {
   "desc": "",
-  "t": 1796916259.9417238
+  "t": 1796933832.6409872
  },
  "cn|Scooby-Doo and Scrappy-Doo": {
   "desc": "The adventures of the mystery solving dog and his nephew.",
@@ -1585,7 +1585,7 @@
  },
  "cn|The Grim & Evil Show": {
   "desc": "",
-  "t": 1796916271.965349
+  "t": 1796933842.6021757
  },
  "cn|The Grim Adventures of Billy and Mandy": {
   "desc": "The exploits of the Grim Reaper, who has been forced into being the best friend of two children. A spin-off of the show Grim & Evil.",
@@ -1839,10 +1839,20 @@
   "show": "Bah, Humduck! A Looney Tunes Christmas",
   "t": 1796489945.8701534
  },
+ "movie|Billy & Mandy Save Christmas": {
+  "desc": "Santa has been turned into a vampire, and only Billy and Mandy can turn him back and save Christmas.",
+  "show": "Billy & Mandy Save Christmas",
+  "t": 1796933776.003398
+ },
  "movie|Boomerang Zoo": {
   "desc": "",
   "show": "Boomerang Zoo",
   "t": 1795701158.1458547
+ },
+ "movie|Care Bears Nutcracker Suite": {
+  "desc": "An animated version, starring the Care Bears, of the fairy tale that inspired the famous ballet.",
+  "show": "Care Bears Nutcracker Suite (1988)",
+  "t": 1796933776.18194
  },
  "movie|Casper": {
   "desc": "An afterlife therapist and his daughter meet a friendly young ghost when they move into a crumbling mansion in order to rid the premises of wicked spirits.",
@@ -1953,6 +1963,11 @@
   "desc": "Paul Blart is back and better than ever after 6 years of upholding and protecting the public citizens of his local mall in West Orange, NJ. His wife of 6 days leaves him and he loses his Mom unexpectedly, then Paul receives a letter that invites him and his daughter out to Las Vegas for a security convention for the elite mall cops, he is pulled into action to save his kidnapped daughter from art thieves at the Wynn Hotel and resort.",
   "show": "Paul Blart: Mall Cop 2 (2015)",
   "t": 1796354208.7392628
+ },
+ "movie|Popeye's Voyage: The Quest for Pappy": {
+  "desc": "Popeye, Olive and Bluto head out to find Popeye's long lost Pappy.",
+  "show": "Popeye's Voyage: The Quest for Pappy (2004)",
+  "t": 1796933776.0867472
  },
  "movie|Scooby-Doo": {
   "desc": "After an acrimonious break up, the Mystery Inc. gang are individually brought to an island resort to investigate strange goings on.",
