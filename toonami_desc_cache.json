@@ -172,6 +172,10 @@
 "n": "A Fort's Best Friend is Not a Mother",
 "o": "Wilton's mother comes to visit and tries to tell him how to run the fort."
 },
+"1062|1|32": {
+"n": "Lieutenant O'Rourke, Front and Center",
+"o": "O'Rourke enterprises is in trouble when O'Rourke gets promoted to officer."
+},
 "1063|1|1": {
 "n": "Tempestuous Temperaments",
 "o": "Fuu is a part-time teahouse worker whose life changes forever when two vagabond warriors, Mugen and Jin, stumble into her place of business and end up in hot water with the local magistrate."
@@ -283,6 +287,10 @@
 "10821|1|10": {
 "n": "A Snowy Day",
 "o": "It's a snowy day and we're going outside to play. Before doing that, we observe snowflake patterns with Mr. Salt and Mrs. Pepper. In a Blue Skidoo segment, we help a calendar kid to fix the scene depicted in a calendar picture to match the winter season. We also help Blue to figure what she's missing when she loses some winter clothing items while trying to get dressed to go outside."
+},
+"10821|1|11": {
+"n": "The Trying Game",
+"o": "This episode is all about trying our best in the hopes of learning something, or getting even better at something we already know how to do. With Blue's encouragement, Steve takes up juggling, advancing from one ball, to two, to three. We help Tickety to tell what time it is by associating times with familiar objects and rituals. In Storybook Forest, we find Grown-Up Baby Bear and explore possible future career options for her, noting that she can be anything she wants to be. We also help young animals to find their parents, noting that some animals change forms as they grow up."
 },
 "10821|1|2": {
 "n": "What Time Is It for Blue?",
@@ -852,6 +860,10 @@
 "n": "Bilko's Bopster",
 "o": "When jazz drummer Skinny Sanders joins the platoon, Bilko dreams of forming a band and touring Europe."
 },
+"11747|4|16": {
+"n": "Bilko's Hollywood Romance",
+"o": "A film star's agent decides that a romance with a soldier would be a good public relations exercise. Bilko gets chosen but in next to no time he becomes to powerful."
+},
 "11747|4|6": {
 "n": "Bilko Joins the Navy",
 "o": "When word of a big crap game for sailors only gets around Bilko Paparelli, and Zimmerman join the navy to take part  but somehow they all end up at sea and have problems getting back ashore."
@@ -1051,6 +1063,14 @@
 "12406|1|6": {
 "n": "Fuzzy Lumpkins! / Himeko the Princess!",
 "o": "Fuzzy Lumpkins: Fuzzy Lumpkins keeps driving the girls and friends away while they try to enjoy a trip to the woods.\n\nPrincess Morbucks: Classmate Princess Morbucks (Himeko) is hit by the black Z-Rays and plots to outshine the Powerpuff Girls."
+},
+"12406|1|7": {
+"n": "Make It Come True! Momoko's Love / Heinous Trio? The Amoeba Boys!",
+"o": "Blossom is given the task of being the bodyguard of her favorite TV hero, Johnny Cosmo when Mojo threatens him.\n\nThe Amoeba Boys (now including a lady) attempt to become villains with little success."
+},
+"12406|1|8": {
+"n": "The Attractive Lady! Sedusa Part 1 / The Attractive Lady! Sedusa Part 2",
+"o": "A local shop owner and the Girl's friend, Annie is hit by black Z-rays turning her into the monster Sedusa! She attempts to glamour herself to win the heart of her friend Jason."
 },
 "12444|2|16": {
 "n": "Patty, the Witness",
@@ -3504,6 +3524,10 @@
 "n": "Herman’s Child Psychology",
 "o": "Eddie is upset that his family does not treat him cruelly because he thinks this means they don’t care about him. When Eddie decides to run away from home, Herman employs a little child psychology, which naturally backfires. Various circumstances eventually lead to Herman’s getting involved with a dancing bear."
 },
+"1712|2|10": {
+"n": "A Man for Marilyn",
+"o": "To provide poor unfortunate Marilyn with a future husband, Grandpa tries to turn a frog into a prince.  Conveniently, he chooses a nearsighted frog who won’t be put off by Marilyn’s hideous looks.  Not realizing that the potion has failed, Grandpa and Herman mistake a passing stranger for their princely frog."
+},
 "1712|2|2": {
 "n": "Herman, the Master Spy",
 "o": "In this Cold War episode, a Russian fishing trawler picks up a scuba-diving Herman in its haul of fish and mistakes him for the missing link. The crew members report their find to Moscow, claiming it puts the Soviets ahead in the “missing link race”. The response from the Commissar is that Herman is an American spy."
@@ -4032,6 +4056,10 @@
 "n": "Devil Doll",
 "o": "In the theater, the crew watches as a ventriloquist traps a human soul inside his dummy in \"Devil Doll\" (1964).\n\nMeanwhile, on the SOL, Mike thinks that the demon called Pitch is a bad influence on Crow."
 },
+"1952|8|20": {
+"n": "Space Mutiny",
+"o": "In the theater, the crew watches as a beefcake space pilot attempts to stop a mutiny on a ship with a giant boiler room in \"Space Mutiny\" (1988).\n\nMeanwhile, on the SOL, Crow is pretty sure he is a Bellerian."
+},
 "1952|8|4": {
 "n": "The Deadly Mantis",
 "o": "In the theater, the crew watches as a praying mantis is exposed to atomic radiation and attacks the North Pole in \"The Deadly Mantis\" (1957).\n\nMeanwhile, on Earth, Pearl, Bobo, and Dr. Peanut accidentally (with help from Mike) detonate a bomb that destroys the planet. The crew holds a memorial service for Pearl only for her to call them and vow to hunt them down across space."
@@ -4099,6 +4127,10 @@
 "1974|6|4": {
 "n": "Who Was That Masked Man?",
 "o": "Bob is puzzled when his henpecked patient, Mr. Petersen, asserts himself with far-reaching consequences."
+},
+"1974|6|5": {
+"n": "Carlin's New Suit",
+"o": "Bob deals with the amusing problems of an improbable paternity suit and a phone paging service that never pages him."
 },
 "1988|1|10": {
 "n": "Mandora: the Evil Chaser",
@@ -4919,6 +4951,14 @@
 "2126|5|2": {
 "n": "Mail Order Hero",
 "o": "Joe Nameth guest stars as himself in this episode where Bobby lies to his friends when he tells them that he knows Joe Nameth.  This leads Cindy to make up a bogus letter stating that Bobby is dying and his last wish is to meet the football star."
+},
+"2126|5|20": {
+"n": "The Snooperstar",
+"o": "Marcia plants a bogus story in her diary to bait Cindy after she gets fed up with Cindy's nonstop snooping.  The bait is a story about Marcia contacting a talent scout after submitting a picture of Cindy and the talent scout wants Cindy to be the next Shirley Temple."
+},
+"2126|5|21": {
+"n": "The Hustler",
+"o": "The Brady family tries to figure out who would send them a pool table and later learn that Mike's boss, Mr. Matthews is the one.  Meanwhile, Bobby becomes obsessed about the game and begins betting everyone including Mr. Matthews."
 },
 "2126|5|3": {
 "n": "Snow White and the Seven Bradys",
@@ -5803,6 +5843,10 @@
 "2251|3|20": {
 "n": "Latka the Playboy",
 "o": "After Latka is rejected by a snobbish, but beautiful woman at Mario's, he decides to change his image by taking some time off and studying Playboy magazines and English language tapes.  When Latka reemerges from his sabbatical, he has lost his accent and now is a lounge lizard who goes by the name, Vic Ferrarri.  He soon easily picks up on the woman who had rebuffed him earlier.  Although amused, the cabbies become concerned about the changes Latka has gone through, since he has now lost all of his nice qualities and is constantly hitting on Elaine.  Alex tells Latka/Vic off, and later Latka appears at Alex's apartment, saying that he's sorry and doesn't want to be Vic anymore.  Alex works with Latka and manages to get the old Latka back, although there is a twinge in Latka's eye that suggests Vic isn't gone forever.."
+},
+"2251|4|1": {
+"n": "Jim the Psychic",
+"o": "Jim announces he has psychic dreams and unfortunately, he has had one about Alex, culminating in his death. The gang becomes increasingly worried about Alex, when one by one, all of the events Jim dreamed about start coming true. However, Alex continues to reject Jim's superstitions. Louie becomes so worried about Alex, he comes to Alex's apartment to take him somewhere (so the final part of Jim's dream doesn't come true, since he is to meet his doom that evening at home), but possibly to spite Louie, Alex decides to stay and tempt fate. In the end, it turns out that the doom Jim dreamed about was a girl scout knocking at Alex's door, instead of his death, but when Louie leaves, Alex actually appears very relieved that Jim's premonition was wrong."
 },
 "2274|1|1": {
 "n": "Get Away From My Mom",
@@ -7031,6 +7075,10 @@
 "2824|2|5": {
 "n": "Time Tunnel",
 "o": "On the day that Daylight Saving Time ends in the fall, the Petes celebrate the extra hour by taking advantage of the \"time warp\" to do something momentous. This year, however, Big Pete is overcome by hormones and asks Ellen out on an official date. He enlists the help of his nemesis, \"Endless\" Mike Hellstrom, to help the date go smoothly. Mike lends Big Pete his customized Ford Mustang convertible and teaches him the nuances of dating. When things don't work out right, Big Pete is forced to use the power of the time warp to fix things with Ellen before their friendship is lost forever."
+},
+"2824|2|7": {
+"n": "Halloweenie",
+"o": "The brothers Pete come to the rescue of fellow trick-or-treaters when the Pumpkin Eaters threaten to ruin Halloween for Wellsville."
 },
 "2824|3|1": {
 "n": "35 Hours",
@@ -8383,6 +8431,14 @@
 "30991|1|5": {
 "n": "Jamming with Edward",
 "o": "The Bebop crew tries to crack the case of mysterious satellite drawings appearing on the Earth’s surface, but they’ll need help from a hacker know as Radical Edward to earn their bounty!"
+},
+"30991|1|6": {
+"n": "Ganymede Elegy",
+"o": "When a case takes the Bebop crew to Jet’s old stomping ground, the big man crosses paths with an old lover – and her wanted boyfriend."
+},
+"30991|1|7": {
+"n": "Toys in the Attic",
+"o": "When an unusual, blob-like space creature infects Ein, Faye, and Jet, Spike and Radical Edward must figure out a way to save their friends."
 },
 "3107|1|1": {
 "n": "Rain, Rain Go Away",
@@ -10680,6 +10736,10 @@
 "n": "Encounter of Destiny",
 "o": "Following their narrow victory against Purple Shadow, Project D's reputation is at stake after a pair of imposters parade around Saitama. Initially Takumi seems oblivious to the incident, but takes notice after he is mistakenly blamed for taking advantage of a girl. Meanwhile, the final stage of Project D's expeditions is upon them, and is to be the hardest yet."
 },
+"40424|4|4": {
+"n": "Revenge Battle of Fate",
+"o": "Kanagawa's Second Line will be against RT Katagiri, where Takumi encounters Kai Kogashiwa: a former rival from Irohazaka; graduated from street racing and now a professional racer with his MR-S. However, Takumi is starting to show a \"Zone\" that had evolved from the Purple Shadow races, a zone that even Ryosuke cannot explain. The winner of this race is up in the air."
+},
 "4097|1|20": {
 "n": "Episode 20",
 "o": ""
@@ -11095,6 +11155,14 @@
 "42705|1|35": {
 "n": "The Continuing Journey",
 "o": "It is the day of graduation, Ippo has also obtained his. At his high school, he became The Star, Idol of all students. This awareness leads logically significant upsurge in new boxers Club Kamogawa, known mainly through Takamura, Aoki and Kimura. But most do not have the mind needed to make boxing, and quickly brought back to reality by Takamura which they all did make a fool of jogging. Only a poor fan Ippo Yamada, managed to keep up, somehow."
+},
+"42705|1|36": {
+"n": "The Champ and I",
+"o": "Ippo finally meets the champion in its class, Eiji Date. The latter is there to comment on the evening's matches as a guest. It turns out that date and Takamura are old friends. It is then time fighting. Aoki and Kimura wins them narrowly, and ranks both 5 of their category. Takamura broke his opponent as usual. Ippo meanwhile, is ranked 10 ° in its class. A few days later, the right fist Ippo is healed and he immediately asked by Newest Eiji in person for a sparring."
+},
+"42705|1|37": {
+"n": "A Thing to Strive For",
+"o": "Ippo gets to get up, the game resumes. Date returned, and hardly the match resumed, Ippo is again stuck in the ropes. Date then returns its corkscrew, trying to anticipate where Ippo Date will strike, and protects his body. But the blow-out date is very accurate and comes crashing right in the heart of Ippo. The latter is then locked again, and again takes the left of Date. Our young boxer collapses into the ring for the 2nd time. Date who just wanted to test this one, decided to no longer use and Sparring resumes..."
 },
 "42705|1|4": {
 "n": "Shadow Boxing",
@@ -12932,6 +13000,10 @@
 "n": "Expo 2068",
 "o": "A lorry carrying an atomic core reactor to the new Manicougan power complex falls into the hands of the Mysterons who intend to strike the Atlantic Seaboard of North America."
 },
+"486|1|26": {
+"n": "The Launching",
+"o": "When the Mysterons threaten to destroy President Roberts within twelve hours, Scarlet is assigned as bodyguard to the sceptical President. But when 11 hours pass without incident, Scarlet begins to suspect that he is guarding the wrong target!"
+},
 "4899|1|14": {
 "n": "Affair in T'Sien Cha",
 "o": "An American schoolteacher, an ancient walled city, a missing train and a valuable cargo lost in China."
@@ -14660,6 +14732,10 @@
 "n": "It's Not My Fault, Is It?",
 "o": "When Brenda turns down his marriage proposal, Lenny, the hearbroken lad, quits his job and sinks into a fit of depression."
 },
+"645|2|24": {
+"n": "Don't Give Up the Office",
+"o": "Rhoda has one little problem with money; she doesn't have any, and it's forcing her window-dressing firm out of business."
+},
 "6460|1|19": {
 "n": "The Snowstorm",
 "o": "A big snowstorm causes havoc in Busytown."
@@ -15956,11 +16032,13 @@
 "movie_year": {
 "5 centimeters per second|": "2025",
 "batman beyond return of the joker|": "2000",
+"jingle all the way|": "1996",
 "jumanji|": "1995",
 "justice league crisis on two earths|": "2010",
 "lupin iii the castle of cagliostro|": "",
 "miracle on 34th street|": "1947",
 "my neighbor totoro|": "1988",
+"pokemon the first movie|": "",
 "the addams family|": "1991",
 "the land before time|": "1988",
 "the legendary super saiyan|": "",
@@ -17195,6 +17273,10 @@
 "nm": "",
 "ov": ""
 },
+"blue s clues|1|11": {
+"nm": "The Trying Game",
+"ov": "Steve and Blue try new things, and improve and things they already know by trying harder."
+},
 "blue s clues|1|2": {
 "nm": "",
 "ov": ""
@@ -17458,6 +17540,10 @@
 "captain scarlet and the mysterons|1|25": {
 "nm": "Expo 2068",
 "ov": "A lorry carrying an atomic core reactor to the new Manicougan power complex falls into the hands of the Mysterons who intend to strike the Atlantic Seaboard of North America."
+},
+"captain scarlet and the mysterons|1|26": {
+"nm": "The Launching",
+"ov": "When the Mysterons threaten to destroy President Roberts within twelve hours, Scarlet is assigned as bodyguard to the sceptical President."
 },
 "car 54 where are you|1|19": {
 "nm": "Toody's Paradise",
@@ -17914,6 +18000,14 @@
 "cowboy bebop|1|5": {
 "nm": "Ballad of Fallen Angels",
 "ov": "While searching for Mao Yenrai, an executive of the Red Dragon Syndicate, Spike ends up confronting Vicious, his old enemy."
+},
+"cowboy bebop|1|6": {
+"nm": "Sympathy for the Devil",
+"ov": "Spike and Jet chase a dangerous enemy who, despite having the appearance of a little boy, is altered genetically due to a meteor shower on earth."
+},
+"cowboy bebop|1|7": {
+"nm": "Heavy Metal Queen",
+"ov": "Spike, Faye and Jet are all after Decker, a bounty head in possession of high explosives. They meet V.T, a female space trucker, and team up with her to catch Decker on a dangerous chase through an abandoned mine."
 },
 "cromartie high school|1|10": {
 "nm": "",
@@ -19935,6 +20029,10 @@
 "nm": "",
 "ov": ""
 },
+"f troop|1|32": {
+"nm": "",
+"ov": ""
+},
 "family double dare|3|18": {
 "nm": "",
 "ov": ""
@@ -20082,6 +20180,14 @@
 "fighting spirit|1|35": {
 "nm": "The Counting Journey",
 "ov": "Ippo graduates and takes photos with people from his school. New people join the gym and are put to the test by running with Takemura, Ippo, Aoki, and Kimura."
+},
+"fighting spirit|1|36": {
+"nm": "The Champ and I",
+"ov": "Kimura, Aoki, and Takemura each fight their match. Ippo spars with the featherweight champion, Date."
+},
+"fighting spirit|1|37": {
+"nm": "A Thing to Strive For",
+"ov": "Dante uses his secret weapon on Ippo, the fact that Date used it on Ippo made Okita challenge Ippo to a real match."
 },
 "fighting spirit|1|4": {
 "nm": "Shado bokushingu",
@@ -22303,6 +22409,10 @@
 "nm": "",
 "ov": ""
 },
+"initial d first stage|4|4": {
+"nm": "",
+"ov": ""
+},
 "inspector gadget|1|1": {
 "nm": "Gadget in Winterland",
 "ov": "Gadget is on holiday at the Winter Olympics where Dr. Claw plans to sabotage the games by replacing the torch bearer. Gadget also faces the M.A.D. yodeler and a Yeti-like Snowbot."
@@ -24187,6 +24297,10 @@
 "nm": "",
 "ov": ""
 },
+"mystery science theater 3000|8|20": {
+"nm": "",
+"ov": ""
+},
 "mystery science theater 3000|8|4": {
 "nm": "The Incredible Melting Man",
 "ov": "In an intriguing coincidence, Crow finally gets to direct his first film, \"Earth vs. Soup,\" in between viewing \"The Incredible Melting Man (1977)\", a film about a incredibly '70s physician trying to stop an astronaut from graduall..."
@@ -24775,6 +24889,14 @@
 "nm": "Fajî ramukinsu!/Himeko na purinsesu!",
 "ov": ""
 },
+"powerpuff girls z|1|7": {
+"nm": "",
+"ov": ""
+},
+"powerpuff girls z|1|8": {
+"nm": "",
+"ov": ""
+},
 "ranma|2|11": {
 "nm": "",
 "ov": ""
@@ -24968,6 +25090,10 @@
 "ov": ""
 },
 "rhoda|2|23": {
+"nm": "",
+"ov": ""
+},
+"rhoda|2|24": {
 "nm": "",
 "ov": ""
 },
@@ -26931,6 +27057,10 @@
 "nm": "Latka the Playboy",
 "ov": "Latka creates a suave but obnoxious alter ego, Vic Ferrari, to help him score with the ladies. However, nobody likes his new persona, and Alex tries to convince him to bring the old Latka back."
 },
+"taxi|4|1": {
+"nm": "Jim the Psychic",
+"ov": "Jim has a vision that Alex will die on Thursday at 7 p.m.. Louie is convinced that it is real, but Alex refuses to believe it. Latka is not allowed to talk for a week after a run-in with Tony."
+},
 "teen titans|1|13": {
 "nm": "Car Trouble",
 "ov": "Cyborg is in a chase around the city when various villains get their hands on his newly-built \"T-Car.\""
@@ -27199,6 +27329,10 @@
 "nm": "",
 "ov": ""
 },
+"the adventures of pete pete|2|7": {
+"nm": "",
+"ov": ""
+},
 "the adventures of pete pete|3|10": {
 "nm": "Pinned",
 "ov": "Big Pete tries to get his varsity letter by joining the wrestling team."
@@ -27307,6 +27441,10 @@
 "nm": "Who Was That Masked Man?",
 "ov": "After having a fight with his wife, Mr. Peterson strikes up a surprising friendship with Mr. Carlin. The Hartleys go to a costume party."
 },
+"the bob newhart show|6|5": {
+"nm": "Carlin's New Suit",
+"ov": "Howard returns from Japan and brings Bob a beeper as a gift. Mr. Carlin's hit with a paternity suit."
+},
 "the brady bunch|5|10": {
 "nm": "Try, Try Again",
 "ov": "After Marcia and Cindy are chosen to participate in their class' ballet recital but Jan isn't, a dejected Jan decides to quit ballet altogether, realizing that she doesn't have the aptitude for it. Carol suggests she try other activities such as other forms of dance as Jan is sure to find one she both likes and is good at. But activity after activity seems ultimately to fail for Jan. Greg comes up with a plan to cheer Jan up, not really realizing that his plan only masks the problem of Jan really needing to find something at which she's good. As Jan tries harder and harder to find that perfect activity, she may unwittingly stumble onto her real talent. Meanwhile, Mike is preparing a gourmet dinner whose menu is top secret. Carol and Alice are dying to find out what's on the menu. Mike may have one major flaw with his dinner which is no fault of his cooking skill."
@@ -27350,6 +27488,14 @@
 "the brady bunch|5|2": {
 "nm": "",
 "ov": ""
+},
+"the brady bunch|5|20": {
+"nm": "The Snooperstar",
+"ov": "Marcia is angry at Cindy, who has been reading her diary. For revenge, she starts writing bogus entries, which say that talent scouts are interested in Cindy becoming the \"next Shirley Temple.\""
+},
+"the brady bunch|5|21": {
+"nm": "The Hustler",
+"ov": "The Bradys get a new pool table (as a thank you gift from Mr. Matthews for Mike's recent performance). Bobby soon becomes an expert in billiards and - during a family party - beats Mike's boss in a game of pool."
 },
 "the brady bunch|5|3": {
 "nm": "Snow White and the Seven Bradys",
@@ -27951,6 +28097,10 @@
 "nm": "Herman's Child Psychology",
 "ov": "Eddie's friend Charlie Pike convinces him to run away from home. Herman encourages the boy, using child psychology as seen on 'Leave it to Beaver.' Lily is outraged and sends Herman out to look for Eddie, but Herman finds a bear cub that escaped from the local circus instead."
 },
+"the munsters|2|10": {
+"nm": "A Man for Marilyn",
+"ov": "Since none of Marylin's suitors ever get past the front door, Grandpa decides to turn a frog into her own personal prince. A nearsighted one at that, to compensate for her 'plain looks'. When the rest of the family is out to the drive-in, Marylin accidentally locks herself in her room. A young man passing by mistakingly thinks she is being held prisoner. The rest of the family assume the young man is the frog, turned into a prince, and promptly tie him up in the basement while getting Marylin's black wedding gown ready."
+},
 "the munsters|2|2": {
 "nm": "Herman, the Master Spy",
 "ov": "The Munsters are off for a picnic at Paradise Cove. While out scuba diving, Herman is caught in the net of Russian Trawler #47. The Russians very excitedly think they've caught a missing link between man and fish. Moscow, however, is convinced Herman is a new kind of American spy."
@@ -28138,6 +28288,10 @@
 "the phil silvers show|4|15": {
 "nm": "",
 "ov": ""
+},
+"the phil silvers show|4|16": {
+"nm": "Bilko's Hollywood Romance",
+"ov": "Hollywood star Monica Malamar is ordered to clean up her image & embarks on a romance with Bilko. When he reaches Hollywood he plays the shy, country boy but it's not long before he's up to his scheming tricks."
 },
 "the phil silvers show|4|7": {
 "nm": "",
@@ -29584,6 +29738,7 @@
 "Its The Great Pumpkin Charlie Brown": "Join the Peanuts gang for a timeless adventure as Charlie Brown preps for a party, Snoopy sets his sights on the Red Baron, and Linus patiently awaits a pumpkin patch miracle.",
 "Jackie Chan Adventures - Fright Night Fight": "",
 "Jin-Roh - The Wolf Brigade": "A member of an elite paramilitary counter-terrorism unit becomes traumatized after witnessing the suicide bombing of a young girl and is forced to undergo retraining. However, unbeknownst to him, he becomes a key player in a dispute between rival police divisions, as he finds himself increasingly involved with the sister of the girl he saw die.",
+"Jingle All the Way": "A collection of three classic TV episodes; Date with the Angels, Adventures of Long John Silvers and Crossroads",
 "Joe 90": "Joe 90 is a 1960s British science-fiction television series following the adventures of a nine-year-old child, Joe McClaine, who starts a double life as a schoolboy-turned-spy when his scientist father invents a device capable of duplicating and transferring expert knowledge and experience from one human brain to another. Equipped with the skills of the foremost academic and military minds, Joe is recruited by the World Intelligence Network and, becoming its \"Most Special Agent\", pursues the ideal of world peace and saving human life.",
 "Johnny Bravo": "Johnny Bravo tells the story of a biceps-bulging, karate-chopping free spirit who believes he is a gift from God to the women of the earth. Unfortunately for Johnny, everyone else sees him as a narcissistic Mama's boy with big muscles and even bigger hair. In short, he is the quintessential guy who 'just doesn't get it.' No matter what he does, or where he finds himself, he always winds up being his own worst enemy.",
 "Jumanji": "Judy and Peter Shepherd are two kids that found a board game called \"Jumanji\". With each turn, the two of them are given a \"game clue\" and then sucked into a dangerous jungle until they solve their clue. There they meet Alan Parrish, who was trapped in the Jumanji jungle because he had never seen his clue.",
@@ -29632,6 +29787,7 @@
 "Paranorman": "Set in the 1960s, the series, packed with mystery and suspense, Paranormal depicts the adventures of Dr. Refaat Ismail, a single hematologist who finds himself faced with a series of supernatural events.",
 "Patlabor": "Patlabor: The TV Series is an anime television series, created by Headgear, animated by Sunrise, and based on the Patlabor anime franchise.",
 "Pokemon Origins": "Follow Red as he travels through the Kanto region, encounters Team Rocket, battles his rival, and  challenges the Pokémon League!",
+"Pokemon The First Movie": "Determined to prove its superiority, a bio-engineered Pokémon called Mewtwo lures Ash, Pikachu and others into a Pokémon match like none before.",
 "Pokémon": "Join Ash accompanied by his partner Pikachu, as he travels through many regions, meets new friends and faces new challenges on his quest to become a Pokémon Master.",
 "Ranma ½": "Ranma Saotome, a teenage martial artist, and his father Genma travel to the 'cursed training ground' of Jusenkyo in China. There, despite the warnings of the Chinese guard, they fall into the cursed springs. From now on, whenever Ranma is doused in cold water, he turns into a girl and a cute, well-built redhead at that. Hot water changes him back into a man again, but only until the next time. To make matters worse, his father engages him to Akane Tendo, a girl who hates boys.",
 "Rhoda": "After 7 years of living in the US, we returned to tour our country of origin, Israel. Since we have started reading the Bible our interest in this precious country had increased tremendously, so we have decided to embark on a special journey to visit all the wonderful and biblical places that it has to offer.",
@@ -101518,6 +101674,7 @@
 "outlaw star": "287073",
 "patlabor": "393352",
 "pokemon origins": "273616",
+"pokemon the first movie": null,
 "pokémon": "409490",
 "ranma ½": "466616",
 "reboot": "73025",

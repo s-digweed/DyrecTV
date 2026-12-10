@@ -1,18 +1,18 @@
 # ============================================================
-# RUN STATUS  (2026-12-09 15:57 UTC)
+# RUN STATUS  (2026-12-10 17:43 UTC)
 #   SIMKL resolver   : ON — 0 extra S/E this run
 #   OMDb descriptions: ON
-#   descriptions     : 1065 episode-specific, 8 fixed show-blurb, 61 generic, 20 none (see generic_desc.txt)
+#   descriptions     : 969 episode-specific, 10 fixed show-blurb, 59 generic, 12 none (see generic_desc.txt)
 #   TAM index        : loaded
-#   S/E by name      : 623  (manual pins: 10)
-#   S/E by absolute  : 12
-#   S/E + desc / TAM : 39  (name+S/E+synopsis taken straight from TAM)
-#   master map       : 34  (S/E from your hand-verified sheet)
-#   episode guide    : 187  (authoritative IMDb/TMDB/wiki guide, keyed by absolute #)
-#   abs-resolve Snick: 129  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
+#   S/E by name      : 610  (manual pins: 12)
+#   S/E by absolute  : 10
+#   S/E + desc / TAM : 46  (name+S/E+synopsis taken straight from TAM)
+#   master map       : 26  (S/E from your hand-verified sheet)
+#   episode guide    : 171  (authoritative IMDb/TMDB/wiki guide, keyed by absolute #)
+#   abs-resolve Snick: 70  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
 #   repeat-fill      : 4  (re-airings backfilled from a named sibling by episodeNumber)
-#   names from TAM   : 231
-#   S/E withheld     : 46  (listed below)
+#   names from TAM   : 315
+#   S/E withheld     : 31  (listed below)
 # ============================================================
 # NEEDS S/E: we have the correct episode NAME (from the feed or
 # TAM) + description, but couldn't confidently resolve a season/
@@ -22,10 +22,7 @@
 # The trailing  epNum=  is the feed episodeNumber (blank = the API
 # gave none, so a guide can't key on it).
 # ============================================================
-    ("2 Stupid Dogs", "Chameleon"): (, ),   # epNum=2
     ("Captain America", "Doorway to Doom, When the Commissar Commands, Duel Or Die"): (, ),   # epNum=10
-    ("Cromartie High School", "Suda!! Cromartie Girls Highschool"): (, ),   # epNum=26
-    ("Cyborg 009", "Synchro Warp: Tuning Leap (Mutant Warriors Arc)"): (, ),   # epNum=40
     ("Fantastic Four", "Rama-Tut"): (, ),   # epNum=18
     ("GaoGaiGar", "Cain's Legacy"): (, ),   # epNum=13
     ("Home Movies", "Yoko (aka We'll Always Have Tuesday)"): (, ),   # epNum=5
@@ -34,14 +31,8 @@
     ("Lupin the Third: Part II", "Alter-Ego Maniac"): (, ),   # epNum=57
     ("Lupin the Third: Part II", "Kooky Kabuki - Part One"): (, ),   # epNum=55
     ("Lupin the Third: Part II", "Kooky Kabuki - Part Two"): (, ),   # epNum=56
-    ("Lupin the Third: Part II", "Mercy Mercy Me"): (, ),   # epNum=54
     ("Ranma ½", "Two, Too Violent Girls: Ling-Ling & Lung-Lung"): (, ),   # epNum=58
     ("Rurouni Kenshin", "The Reverse Blade Sword vs. the Zanbatou"): (, ),   # epNum=5
     ("Sailor Moon", "A Friend in Wolf's Clothing"): (, ),   # epNum=20
     ("Sailor Moon", "Jupiter Comes Thundering In"): (, ),   # epNum=21
-    ("Sailor Moon", "Molly's Folly"): (, ),   # epNum=19
-    ("Sailor Moon", "Worth a Princess's Ransom"): (, ),   # epNum=18
     ("Slayers", "KNOCK OUT! The Saillune Family Feud!"): (, ),   # epNum=11
-    ("Street Fighter II V", "Shudder! The Despot's Commander"): (, ),   # epNum=17
-    ("Voltron", "My Brother Is A Robeast"): (, ),   # epNum=17
-    ("X-Men: The Animated Series", "Time Fugitives (Part 1)"): (, ),   # epNum=20
