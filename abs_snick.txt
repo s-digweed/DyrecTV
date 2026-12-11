@@ -1,37 +1,36 @@
 # ============================================================
-# ABSOLUTE-RESOLVE REVIEW  (2026-12-10 17:43 UTC)
-#   auto-filled nameless slots: 28
+# ABSOLUTE-RESOLVE REVIEW  (2026-12-11 19:01 UTC)
+#   auto-filled nameless slots: 27
 # The feed gave only an episodeNumber (no name) for these, so the
 # S/E, episode name and synopsis below were resolved straight from
 # that absolute index via the DBs -- NOT corroborated against a feed
 # name. Verify, then lock good ones into the master map (keyed
 # show|episodeNumber); the master map overrides this tier.
 # ============================================================
-    Blue's Clues  #10  ->  S01E10  "A Snowy Day"
-    Cousin Skeeter  #3  ->  S01E03  "Air Skeeter"
-    David the Gnome  #19  ->  S01E19  "The Shadowless Stone"
-    F Troop  #32  ->  S01E32  "Lieutenant O'Rourke, Front and Center"
+    Adventures of Superman  #84  ->  S05E06  "Disappearing Lois"
+    Bewitched  #57  ->  S02E21  "Fastest Gun on Madison Avenue"
+    Blue's Clues  #12  ->  S01E12  "Blue Wants to Play a Game"
+    Count Duckula  #49  ->  S03E04  "Bombay Duck or 1,001 Transylvanian Nights"
     Family Double Dare  #75  ->  S03E23  "Episode 23"
-    Flipper (1964)  #15  ->  S01E15  "The Misanthrope"
-    Flipper (1995)  #47  ->  S03E03  "Swimming with Sharks"
-    Gullah Gullah Island  #47  ->  S03E07  "Binyah Binyah's Parade"
-    Gumby Adventures  #4  ->  S01E04  "Gumbot / Guitar Magic / Gumbitty Doo Dah"
+    Flipper (1964)  #17  ->  S01E17  "The Lifeguard"
+    Flipper (1995)  #49  ->  S03E05  "Sea Demons"
+    Green Acres  #32  ->  S01E32  "Uncle Ollie"
+    Gullah Gullah Island  #49  ->  S03E09  "Food, Glorious Food"
     Gumby Adventures  #5  ->  S01E05  "A Miner Affair / All Cooped Up / Gumby's Circus"
     Gumby Adventures  #6  ->  S01E06  "The Elephant and the Dragon / Denali's House / Ostrich Feathers"
     Gumby Adventures  #7  ->  S01E07  "Birthday Party in the Middle Ages / The Big City / Of Note"
-    Inspector Gadget  #3  ->  S01E03  "Gadget at the Circus"
-    Lassie (1954)  #47  ->  S02E21  "The Hawk"
+    Gumby Adventures  #9  ->  S01E09  "The Fliver 500 / Minga Sitting / A Real Seal"
+    Hey Dude  #39  ->  S03E13  "Stick Around"
+    Inspector Gadget  #5  ->  S01E05  "Health Spa"
     Lassie (1954)  #48  ->  S02E22  "The Tree House"
     Lassie (1954)  #49  ->  S02E23  "The Visitor"
     Lassie (1954)  #50  ->  S02E24  "The Raft"
-    Legends of the Hidden Temple (1993)  #29  ->  S01E29  "The Keys to the Alhambra"
-    My Brother and Me  #12  ->  S01E12  "Candy Sale"
-    Rhoda  #49  ->  S02E24  "Don't Give Up the Office"
-    Rocket Power  #63  ->  S02E19  "It Came From Planet Merv"
-    Taxi  #67  ->  S04E01  "Jim the Psychic"
-    The Bob Newhart Show  #125  ->  S06E05  "Carlin's New Suit"
-    The Brady Bunch  #115  ->  S05E20  "The Snooperstar"
-    The Brady Bunch  #116  ->  S05E21  "The Hustler"
-    The Munsters  #48  ->  S02E10  "A Man for Marilyn"
-    The Phil Silvers Show  #123  ->  S04E16  "Bilko's Hollywood Romance"
-    The Wild Thornberrys  #45  ->  S02E25  "Black and White and Mom All Over"
+    Lassie (1954)  #52  ->  S02E26  "The Vet"
+    Mister Ed  #39  ->  S02E13  "Ed's Bed"
+    My Three Sons  #27  ->  S01E27  "Soap Box Derby"
+    Salute Your Shorts  #14  ->  S02E01  "Goodbye Michael, Hello Pinsky"
+    The Adventures of Pete & Pete  #19  ->  S02E06  "Inspector 34"
+    The Lucy Show  #136  ->  S06E04  "Lucy, the Starmaker"
+    The Many Loves of Dobie Gillis  #52  ->  S02E13  "What's My Lion?"
+    The Patty Duke Show  #84  ->  S03E12  "Patty, the Candy Striper"
+    The Secret World of Alex Mack  #20  ->  S02E07  "The Secret World of Ray Alvarado"
