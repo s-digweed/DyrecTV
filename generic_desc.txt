@@ -1,19 +1,20 @@
 # ============================================================
-# DESCRIPTION REPORT  (2026-12-11 19:01 UTC)
-#   episode-specific: 918
+# DESCRIPTION REPORT  (2026-12-12 17:44 UTC)
+#   episode-specific: 904
 #   fixed show-blurb: 12  (hand-supplied, intentional)
-#   generic (blurb) : 80
-#   none            : 12
+#   generic (blurb) : 90
+#   none            : 4
 # These programmes do NOT have an episode-specific description.
 # Reason is given after each line, with the feed episodeNumber
 # (epNum=, blank = the API gave none). To set a real one, paste into
 # DESC_OVERRIDE (titles / sub-titles / S-E stay untouched):
 #   ("<show>", "<episode>"): "the real episode description",
 # ============================================================
+    ("A Flintstone Family Christmas", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
+    ("Allegra's Window", "Small Is Beautiful"): "",   # epNum=4  S/E set but no DB/OMDb/TAM episode overview
+    ("Animaniacs Christmas Special", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("Beavis And Butthead Do America", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Captain America", "Doorway to Doom, When the Commissar Commands, Duel Or Die"): "",   # epNum=10  no S/E resolved -> show-level blurb
-    ("DBZ Abridged Christmas Tree of Might 1", "(no episode name)"): "",   # epNum=  no description found anywhere
-    ("DBZ Abridged Christmas Tree of Might 2", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("Dragon Ball", "Final Match: Goku vs. Tien"): "",   # epNum=97  no S/E resolved -> show-level blurb
     ("Family Double Dare", "Episode 23"): "",   # epNum=75  S/E set but no DB/OMDb/TAM episode overview
     ("Fantastic Four", "Rama-Tut"): "",   # epNum=18  no S/E resolved -> show-level blurb
@@ -30,18 +31,18 @@
     ("Interstella 5555: The 5tory of the 5ecret 5tar 5ystem (2003)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Jingle All the Way (1996)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Johnny Bravo", "Third Dork From the Sun"): "",   # epNum=149  S/E set but no DB/OMDb/TAM episode overview
-    ("Justice League Comfort and Joy", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("Lupin the Third: Part II", "Alter-Ego Maniac"): "",   # epNum=57  no S/E resolved -> show-level blurb
     ("Lupin the Third: Part II", "Gettin' Jigen with It"): "",   # epNum=58  no S/E resolved -> show-level blurb
-    ("Lupin the Third: Part II", "Kooky Kabuki - Part Two"): "",   # epNum=56  no S/E resolved -> show-level blurb
+    ("Lupin the Third: Part II", "Madame Prefers Them Hand-Dipped"): "",   # epNum=59  no S/E resolved -> show-level blurb
     ("Pokemon The First Movie", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Ranma ½", "Two, Too Violent Girls: Ling-Ling & Lung-Lung"): "",   # epNum=58  no S/E resolved -> show-level blurb
     ("Sailor Moon", "An Artful Attack"): "",   # epNum=24  no S/E resolved -> show-level blurb
+    ("Sailor Moon", "Grandpa's Follies"): "",   # epNum=26  no S/E resolved -> show-level blurb
     ("Sailor Moon", "Mercury's Mental Match"): "",   # epNum=23  no S/E resolved -> show-level blurb
     ("Sailor Moon", "The Power of Friendship"): "",   # epNum=22  no S/E resolved -> show-level blurb
-    ("Slayers", "KNOCK OUT! The Saillune Family Feud!"): "",   # epNum=11  no S/E resolved -> show-level blurb
+    ("Sailor Moon", "Too Many Girlfriends"): "",   # epNum=25  no S/E resolved -> show-level blurb
     ("Slayers", "MONEY! Crush Those Bounty Hunters!"): "",   # epNum=13  no S/E resolved -> show-level blurb
-    ("Space Ghost Christmas", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
+    ("Voltron", "Pidge's Home Planet"): "",   # epNum=20  no S/E resolved -> show-level blurb
     ("Voltron", "The Buried Castle"): "",   # epNum=19  no S/E resolved -> show-level blurb
     ("What Would You Do? (1991)", "Driving a Monster Truck"): "",   # epNum=17  S/E set but no DB/OMDb/TAM episode overview
     ("What Would You Do? (1991)", "Marc Goes Down the Pie Slide"): "",   # epNum=16  S/E set but no DB/OMDb/TAM episode overview

@@ -296,6 +296,10 @@
 "n": "Blue Wants to Play a Game",
 "o": "Today, all sorts of games are being played at the Blue's Clues house, starting with hide-and-seek. We help Steve find Blue and he'd like to play again, but it would seem Blue doesn't want to play any more hide-and-seek. We help Shovel and Pail with a jigsaw puzzle. Later, into a skiddoo segment, we play Gingerbred Boy's game, which is a riddle game to find his house."
 },
+"10821|1|13": {
+"n": "The Grow Show",
+"o": "As we come in, Steve thinks that maybe we've grown some and it turns out that Blue's been growing too. As we focus on growing, we learn all about how plants grow. We also find out where they grow when we help some Felt Friends. In addition, an investigation with Shovel and Pail helps us to learn about length and volume."
+},
 "10821|1|2": {
 "n": "What Time Is It for Blue?",
 "o": "In this episode, we're concerned with what time it is and while we try to figure it out, we help our friends and have some fun along the way. We help out Tickety Tock after disturbing her and causing her to lose her numbers and bells. We do some cleaning by picking up some clothes and stuffed animals and putting them in Steve's closet. We also skidoo into a jungle and have some fun finding animals by imitating their sounds."
@@ -1820,6 +1824,14 @@
 "n": "",
 "o": ""
 },
+"12971|3|42": {
+"n": "",
+"o": ""
+},
+"12971|3|43": {
+"n": "",
+"o": ""
+},
 "12971|3|5": {
 "n": "Gohan Attacks",
 "o": "Frieza claims his first victim, Krillin, and Gohan must summon every ounce of his strength in order to save his friend. Can the young Saiyan put a stop to Freiza’s ruthless onslaught, or is he destined to become the next victim?"
@@ -2440,6 +2452,22 @@
 "n": "Majin-Buu Transforms",
 "o": "Majin Buu reappears, ready for battle, but rather than continue his fight against Gohan, Buu stages a clever deception to absorb Gotenks and Piccolo. With the wisdom of Piccolo and the power of Super Saiyan Gotenks, Buu transforms into “Super Buu!”"
 },
+"12971|9|13": {
+"n": "The Old Kai's Weapon",
+"o": "After absorbing Piccolo and Gotenks, Majin Buu’s powers have increased exponentially! Armed with some new tricks, Majin Buu is poised for global destruction. Now that Gohan is alone and weakening, is there anyone who can stop the monster?"
+},
+"12971|9|14": {
+"n": "Ready to Fuse?",
+"o": "Goku watches helplessly from Other World as Majin Buu sets his sights on Gohan. Luckily the Old Kai reveals a secret source of power that could save the day. Is Goku ready to bond with his son and put an end to Majin Buu’s reign of terror?"
+},
+"12971|9|15": {
+"n": "Union of Rivals",
+"o": "After Majin Buu absorbs Gohan, Goku’s plan to join forces with his son is ruined. But an unlikely ally arrives on the scene—Vegeta! Will the Saiyan Prince put aside his differences and agree to merge with Goku?"
+},
+"12971|9|16": {
+"n": "Meet Vegito",
+"o": "The bodies of Goku and Vegeta join to form a new Saiyan warrior. The monster Majin Buu is impressed by the strength of his new opponent, but refuses to take him seriously. Will Majin Buu’s arrogance be his undoing?"
+},
 "12971|9|2": {
 "n": "Buu Against Buu",
 "o": "The Battle of the Buus begins as Majin Buu fights his evil counterpart! The good Buu gets a taste of his own medicine when he’s turned into chocolate! Evil Buu gobbles him up, and a horrible transformation takes place! Who is this radical new Buu?"
@@ -2567,6 +2595,10 @@
 "1323|2|6": {
 "n": "Night of the Living Monster Bots",
 "o": "Dr. Wily unleashes horror movie monster robots, which attack everything in sight."
+},
+"1323|2|7": {
+"n": "Curse of the Lion Men",
+"o": "Dr. Wily's robots discover humanoid lion creatures, which use their strange power to turn people into lions."
 },
 "1323|2|8": {
 "n": "The Day the Moon Fell",
@@ -2819,6 +2851,10 @@
 "13674|1|43": {
 "n": "Haman's Victory",
 "o": "The Gryps Laser aims for Granada. The AEUG plans to make an alliance with the Zeon against the Titans in order to stop the laser."
+},
+"13674|1|44": {
+"n": "The Gate of Zedan",
+"o": "Jamitov gives Jerid the mission to assassinate Haman. Sarah launches in battle against Kamille and the Argama's forces. Haman arrives on Zedan (formerly A Baoa Qu) and turns the tables on Jamitov and Jerid. Kamille fights against Sarah, who is then taken to the Argama and held captive."
 },
 "13674|1|5": {
 "n": "Father and Son",
@@ -3352,6 +3388,10 @@
 "n": "Uncles a Go-Go",
 "o": "It is figured out that in order for Jeannie to be married, one of her uncles must approve of the husband to be. Two uncles end up showing; Vasmir and Azmir; and causing a whole heap of trouble for Tony."
 },
+"1660|5|11": {
+"n": "The Wedding",
+"o": "Jeannie and her master's wedding day arrives and NASA wants photos of the wedding. -- only genies don't photograph!"
+},
 "1660|5|2": {
 "n": "Djinn, Djinn, the Pied Piper",
 "o": "Djinn Djinn, the uniform hating dog, returns, wreaking havoc with General Schaeffer's dog."
@@ -3513,6 +3553,10 @@
 "o": ""
 },
 "1664|4|1": {
+"n": "",
+"o": ""
+},
+"1664|4|2": {
 "n": "",
 "o": ""
 },
@@ -3683,6 +3727,10 @@
 "177|5|10": {
 "n": "I.R.'s First Bike",
 "o": "I.R. gets a bike for Christmas. Learning of his inexperience, Weasel tries to help him."
+},
+"177|5|11": {
+"n": "The Sorcerer's a Dentist",
+"o": "Back in the medieval times, Weasel is a dentist with wizardry powers with Baboon as his envious nurse."
 },
 "177|5|2": {
 "n": "I Am Viking",
@@ -3899,6 +3947,10 @@
 "1835|4|8": {
 "n": "Aw, Here It Goes To Hollywood (2)",
 "o": "Kenan and Kel meet up with Britney Spears, David Alan Grier and end up making and unexpected appearance and the Julie Brown show."
+},
+"1835|4|9": {
+"n": "The Graduates",
+"o": "Kenan's senior prank on Principal Horn ends up getting him removed from the graduation exercises - and his parents and family best not know, or he's in deeper than usual!"
 },
 "1890|1|1": {
 "n": "Freefall",
@@ -4267,6 +4319,10 @@
 "1988|1|34": {
 "n": "Queen of 8 Legs",
 "o": "Mumm-Ra finds out that the Kingdom of Webs has a new Queen, Spidera.  Mumm-Ra thinks he can lure Lion-O into her lair.  He transforms into a diamond fairy and casts a spell on Lion-O.  Snarf follows them and gets trapped in the Kingdom of Webs.  Lion-O tries to save him but ends up having to call the other Thundercats.  Eventually they confront and beat Spidera."
+},
+"1988|1|36": {
+"n": "The Evil Harp of Charr-Nin",
+"o": "Wilykit and Kat find an ancient harp that has a genie in it.  His name is Charr-Nin. Mumm-Ra appears to the genie and tells him that if he destroys the Thundercats, he will be freed from his eternal prison in the harp.  Foolishly, Char-Nin agrees, and begins trapping the Thundercats in his harp one by one.  Mumm-Ra's plan works, and he betrays Charr-Nin. During their arguing, the Thundercats manage to escape, leaving Mumm-Ra and Charr-Nin battling beneath the earth."
 },
 "1988|1|4": {
 "n": "The Slaves of Castle Plun-Darr",
@@ -4688,6 +4744,10 @@
 "n": "1000 Years of Courage",
 "o": "The family is buried under a thousand years of sediment."
 },
+"2085|2|7": {
+"n": "Courage Meets the Mummy",
+"o": "A mummy seeks revenge on the two people who wrongfully entombed him."
+},
 "2098|1|11": {
 "n": "Be a Clown",
 "o": "The Joker infiltrates the birthday party of Mayor Hill's son in order to plant a bomb."
@@ -4879,6 +4939,10 @@
 "210879|1|8": {
 "n": "Beauty on the Run",
 "o": "Sanosuke's friend has died from an opium overdose. However, Kenshin and Sanosuke are perplexed at how he even got his hands on the drug, since opium is banned and too expensive for the average person to afford. Then a mysterious woman, Megumi Takani, appears before them. Kenshin and the others fight off Kanryu Takeda's private army who is trying to capture Megumi. However, Megumi is carrying opium..."
+},
+"210879|1|9": {
+"n": "The Oniwabanshu Strike",
+"o": "Hyottoko, a member of the Oniwaban group, raids Kamiya Dojo, where Megumi is hiding. He unleashes his special attack \"Fire Breath,\" in which he breathes fire from his mouth, onto Kenshin and Sanosuke. Anticipating the defeat of Kenshin and the others at the appearance of the powerful middle-ranked spy, Megumi tries to flee the scene, but Kaoru stops her and says \"He's fighting for you,\" telling her to believe in Kenshin's strength."
 },
 "210879|2|17": {
 "n": "",
@@ -5148,6 +5212,10 @@
 "n": "The Bad Old Days",
 "o": "Rob starts to feel like he does too much housework when Buddy warns him about the decline of the American male."
 },
+"2132|1|29": {
+"n": "Sol and the Sponsor",
+"o": "Rob faces a dilemma when a rambunctious old army pal must be told he cannot attend a special dinner party that the Petries are throwing to make an impression with an Alan Brady Show sponsor."
+},
 "2132|1|8": {
 "n": "To Tell or Not to Tell",
 "o": "Rob wonders if Laura will go back into show business after someone is ill."
@@ -5395,6 +5463,10 @@
 "2166|1|18": {
 "n": "Deadly Blasts of Hot Air",
 "o": "Space Ghost is the host and the following skits are included:\n\nCold Open: The Camera Loves Me\n\nOpening: Living Ghost\n\nBrak's School Daze: Gym Class\n\nHuman Resources\n\nWater\n\nZorak's Nuggets of Joy: Shoe\n\nMail Bag Day: Zorak Doggie\n\nLearnin' to Talk Italian: Lesson Four (Useful Terms)\n\nRanch Dip\n\nPoet's Corner Theme\n\nPoet's Corner: Aunt Martha\n\nBaloney Sandwich\n\nThe Cartoon Planet Storybook: What Goes Around, Comes Around\n\nWhere is my Sandwich?\n\nImaginary\n\nCount Floyd: Count Floyd's First Movie\n\nI'm a Cucumber\n\nMantisland\n\nOh Fun Key Bay Bee\n\nMail Bag Day: Mantis Bottle\n\nMr. Blinky #1 (Trolley Bells)\n\nMuh Nuh Muh Nuh\n\nClosing Theme"
+},
+"2166|1|19": {
+"n": "Toot! Toot!",
+"o": "Space Ghost hosts with the following skits:\n\nCold Open: Tip\n\nOpening: Living Ghost\n\nCooking With Brak 1 (Pu Pu Pu)\n\nD'ya Know What I Was Just Thinking?\n\nZorak's Nuggets of Joy: Snack\n\nRamblin' and Wanderin'\n\nMail Bag Day Theme: Opening\n\nMail Bag Day: Venus\n\nPage 2 (The Rest of The Story): Morty Khan\n\nPoet's Corner Theme\n\nPoet's Corner: Tangerine Who?\n\nDon't Send in The Clowns\n\nMail Bag Day Theme: Opening\n\nMail Bag Day: We Love You, Man\n\nChuckie Monkey in Fairyland\n\nThe Word For Today is Gracias\n\nMetalhead\n\nThe Cartoon Planet Storybook: What Does My Second Cousin Do?\n\nZorak's Helpful Hints Theme\n\nZorak's Helpful Hints: Underwear\n\nLearn to be Evil\n\nClosing Theme"
 },
 "2166|1|2": {
 "n": "Monkey Trouble",
@@ -5964,6 +6036,10 @@
 "n": "Director's Cut",
 "o": "Duane has written a rock opera based on Franz Kafka's 'Metamorphosis,'and he wants Brendon to direct. But the collaboration has a few bugs."
 },
+"2274|1|7": {
+"n": "It Was Supposed to Be Funny",
+"o": "Brendon decides to add some comic relief to his documentary about Melissa's grandfather, but nobody is laughing."
+},
 "2274|2|10": {
 "n": "History",
 "o": "Mr. Lynch is tutoring Brendon, who is failing History. His lack of historical perspective is evident through his movies, which star the evil George Washington, the evil Picasso and the evil Annie Oakley."
@@ -6103,6 +6179,10 @@
 "22888|1|1": {
 "n": "The Music Ball / Shrink-a-Dink / Hatching Out",
 "o": "The Music Ball:\n\nA package parachutes into Gumby's ranch. The only writing on it are the words \"Top Secret\". \"Let's open it!\" It turns out to be a golden ball that randomly freaks out whenever Gumby and friends play music. They decide to use the strange object to get on Johnny Carson and MTV, after lunch, of course. Wouldn't you know it, the Blockheads steal it while they're eating, and they have a downright unnessecary chase scene to recover it. The short ends with Gumby's strange, phantasmagoric concert.\n\nShrink-a-Dink:\n\nPokey's unsure about a visit to Professor Kapp's lab, but eventually gives into his peers. They all go to the lab where the Professor unveils his shrinking machine. As everyone but Pokey patiently wait in the machine's area of influence, Pokey accidentally turns the machine on, shrinking everyone to the size of an ant. When enough time has been killed by unimportant events, Pokey unshrinks everyone and vows never to eat candy again.\n\nHatching Out:\n\nThe first half of this cartoon features Gumby being stalked and horribly devoured by a Tyrannosaurus, both in the Toy Store and on his ranch. A second later, everyone else arrives to find the dinosaur napping in the hay. Fortunately, Denali scares it off with a few ice cubes, but it left behind an egg. Prickle decides to dump it in a passing garbage truck. It hatches moments later, with Gumby inside. Turns out the whole thing was a dream brought on by too many nature documentaries about the mating habits of dinosaurs before bedtime."
+},
+"22888|1|10": {
+"n": "Melon Felons / Merry-Go-Pumpkin / Time Kapp-Sule",
+"o": "Melon Felons:\n\nBefore Gumby leaves for his next gig, he tells Denali to squirt some super-growth formula on his watermelons. His chore done, Denali goes to sleep, giving the Blockheads free access to Gumby's melons. They make off with half of the crop before Gumby's livestock notices. The Blockheads sell the watermelons in town, but the formula makes them grow huge, have eyes, and run around smashing things. Denali redeems himself by popping the fruits like balloons with chunks of ice, ending their reign of terror. The newspaper tells the story of the melon thieves and the heroic mastodon, discretely forgetting to mention that it was Gumby's stupid fault that they got all mutated to begin with. I bet he greased a few palms.\n\nMerry-Go-Pumpkin:\n\nIt's little sister Minga's birthday, and that means a full day at Pumpkin Land Amusement Park, the pumpkinest place on Earth. There's a plethora of pumpkin-based foods, such as Pokey's much-desired Pumpkin Puff; pumpkin-themed rides like the Pumpkin Train and the Pumpkin Ferris Wheel; and, of course, attendants with evil Jack O'Lantern heads. Hooray! The action revolves around the Blockheads, who've jumped the fence and broken into the park. After a merry chase, the Blockheads are flattened by a giant pumpkin, and Pokey eats so many Pumpkin Puffs that he turns into a pumpkin himself.\n\nTime Kapp-Sule:\n\nProfessor Kapp has invented a really real time machine, and, together with Gumby, Pokey, and Denali, he goes for a merry trip to Egypt, 2001 B.C., where he and Gumby are instantly enslaved. They telephone Prickle, who's still in the present, and have him bring them back, but he has some sort of problem with figuring out a simple keypad, so he keeps sending them to the wrong year. The traveling clay figures visit roughly a half-dozen popular historical events, completely screwing up the time line, before Prickle figures it out and brings them back to 1988."
 },
 "22888|1|11": {
 "n": "The Search / Educational TV / Band Contest",
@@ -6876,6 +6956,10 @@
 "n": "MONEY! Knock Out Those Bounty Hunters!",
 "o": "Lina, Gourry and Amelia finally arrive in Seyruun and see the wanted poster. To their surprise Lina and Gourry find themselves on the wanted poster. Amelia, the Lady of Justice captures them, stating that she just carries out her holy mission. Lina and Gourry are handed over to two bounty hunters, Zangulus and Vrumugun. After sealing Lina's magic and taking away Gourry's swords they are both placed in jail. But Lina and Gourry somehow manage to escape. Outraged Lina and Gourry challenge the bounty hunters. They are cornered by strong counter-attack of Zangulus and Vrumagun. Amelia, dismayed in judging who is good and who is not, manipulates a strong incantation, saying \"whoever stays alive is good!\" and blows up the entire area. Lina and Gourry barely survive it, and continue their journey to Sairaag where they are told the person responsible for the wanted poster can be found."
 },
+"26318|1|14": {
+"n": "NAVIGATION! An Invitation to Sairaag!",
+"o": "Lina and her friends are still pursued by the bounty hunters. They try to lose them in the mountains to no avail. Our heroes have no time for a meal and their empty stomachs is taking a toll on them. They follow their noses into a cave where the smell of delicious food emanates. But it is a trap setup by Zangulus and Vrumugan... They narrowly escape from the cave and escape on a raft in a rapid stream. Zangulus and Vrumugan try to catch on, but finally Lina's magic knocks them out and the pursuers are thrown into the water."
+},
 "26318|1|2": {
 "n": "BAD! Mummy Men Aren't My Type!",
 "o": "Lina and Gourry go to a magic shop in town to sell the treasures that Lina snatched from the bandits. However an item from the booty, a knife, is cursed and it turns the shopkeeper violent and a hullabaloo starts. Lina and Gourry fight a hard battle but the chaos is brought to a sudden stop by a single bark of the shopkeeper's wife. While they are relieved, a mummy called Zolf, attacks our heroes with the evil trolls. He is looking for one of the items Lina possesses. Lina and Gourry are fighting their way out. However, on the same evening, Zolf shows up to their room again with a mysterious person."
@@ -6927,6 +7011,10 @@
 "26453|1|4": {
 "n": "Love & Peace",
 "o": "Vash finds himself in the middle of a hostage crisis when outlaws take the mayor’s daughter - and Meryl and Milly - captive. He quickly discovers that these bad guys might not actually be the bad guys"
+},
+"26453|1|5": {
+"n": "Hard Puncher",
+"o": "With an entire town after the bounty on his head, Vash must contend with the dangerously destructive Nebraska Brothers - while saving the very same villagers who are bent on bringing him in!"
 },
 "2723|1|13": {
 "n": "XIII",
@@ -7067,6 +7155,10 @@
 "2730|4|1": {
 "n": "The Business Manager",
 "o": "Ricky hires a business manager, and Lucy finds him tighter with money than Ricky."
+},
+"2730|4|2": {
+"n": "Mertz and Kurtz",
+"o": "Fred's globetrotting old vaudeville partner, Barney Kurtz, shows up, so Fred says he's a real-estate tycoon (with a red-headed maid to prove it). Actually, Barney's a cook in the Bronx, but his grandson is coming for a visit, so it's on with the show."
 },
 "2751|4|10": {
 "n": "Skeleton in the Closet",
@@ -7383,6 +7475,10 @@
 "2886|1|17": {
 "n": "The Lifeguard",
 "o": "Flipper leads Bud to a beach where Lynn Borden lies half conscious after falling off a boat 20 miles at sea."
+},
+"2886|1|18": {
+"n": "The Day of the Shark",
+"o": "Porter Ricks, Sandy and Marine Researcher Dr Williams Tollner go to sea to investigate a school of lemon sharks which have invaded Coral Key Park."
 },
 "2886|1|3": {
 "n": "SOS Dolphin",
@@ -7928,6 +8024,10 @@
 "n": "Mary the Writer",
 "o": "Mary decides to take a creative writing course, and is less than delighted with the criticism Lou levels at her efforts."
 },
+"2962|7|3": {
+"n": "Sue Ann's Sister",
+"o": "Sue Ann becomes deeply depressed when her sister arrives and gets an offer to do a competing homemaker show in Minneapolis."
+},
 "30093|1|1": {
 "n": "Gundam Fight Begins! The Gundam That Fell to Earth",
 "o": "As the Gundam Fight is about to begin, Domon Kasshu, the Gundam Fighter of Neo Japan, arrives on Earth after his Shining Gundam has unexpectedly veered off course and crashes in Rome."
@@ -8048,6 +8148,10 @@
 "n": "A Knights' Pride! Gundam Rose Stolen",
 "o": "George and Domon are set to fight each other, but the King of Neo France says there is no need, so he locks up Gundam Rose. However, George's feelings are so strong he steals Gundam Rose and challenges Domon to a fight."
 },
+"30093|1|37": {
+"n": "Sai Saici's New Attack! Blazing Dragon Gundam",
+"o": "The day before he is to fight Domon, Sai Saici isn't at all worried about the match. However after reading his father's will he decides to win the Battle Royale to revive the Shaolin Temple which was one of his father's wishes."
+},
 "30093|1|4": {
 "n": "Challenge! The Red Rose Knight",
 "o": "In his eagerness, Domon interrupts a fight between Neo France's representative, George de Sand, and another opponent, but George, disgusted at this cavalier attitude, refuses to accept the challenge."
@@ -8140,6 +8244,10 @@
 "n": "Blues",
 "o": "Humanity is plagued with attacks by a race of sea mutants dedicated to eradicating mankind. Our last hope is the Blue Submarine No. 6 and her crew, made up of the best personnel available as they fight for the fate of all mankind."
 },
+"30431|1|2": {
+"n": "Pilots",
+"o": "After surviving another undersea battle with Zorndyke’s forces, the crew of Blue Submarine No. 6 returns to base for repairs. While on base, Tetsu continues to display his trademark lack of concern for authority and continues to annoy Mayumi."
+},
 "3043|1|2": {
 "n": "Signals",
 "o": "Mouse meets the magical Golden Joe. With the money The Eye gave him, they go buy a tank. Skillet explodes."
@@ -8175,6 +8283,10 @@
 "3043|2|11": {
 "n": "Pre-Reckoning",
 "o": "Rooster finds $65,000 in a brown paper sack in an alley from a botched robbery at Rhoda's. He wants to keep the money, but Liquor talks him into returning it."
+},
+"3043|2|12": {
+"n": "Farewell",
+"o": "As Mouse, Skillet, Peanut Cop, and the Termin-lady approach and kill Shark, C. J. Muff reveals himself and the Corn Droid recks havoc. Oh, and a main character dies."
 },
 "3043|2|2": {
 "n": "Surgery Circus",
@@ -8327,6 +8439,10 @@
 "30669|1|12": {
 "n": "Rando Rises, Kuwabara Falls",
 "o": "Yusuke, Kuwabara, and young Shorin are the only fighters still standing in the Genkai Tournament. Yet Rando has not been found. Could this mean that Shorin is actually Rando? Or is the demon lurking somewhere in the shadows? The truth will soon be known, as Kuwabara faces Shorin on the haunted field of battle."
+},
+"30669|1|13": {
+"n": "Yusuke vs. Rando: 99 Attacks",
+"o": "Kuwabara's body lays broken. Shorin is nowhere to be found. And with Yusuke's energy dwindling every minute, the evil Rando reveals his true and monstrous form. Now, can the injured Yusuke battle the human-hunting demon and close the case? How can he, when Rando has ninety-nine deadly techniques in his arsenal."
 },
 "30669|1|2": {
 "n": "Koenma Appears",
@@ -9056,6 +9172,10 @@
 "n": "Gorilla Tactics",
 "o": "A black pearl on which Lupin has set his sights is stolen just ahead of him by... a gang of three gorillas?! What would gorillas want with jewels? Lupin thinks, while setting up a decoy plan. When the gorillas next appear, they take both the jewels he set out from them, and Fujiko as well. This scene smells of a put-up job... That guardian of justice, Zenigata, doesn't give up either!"
 },
+"31572|2|36": {
+"n": "The Riddle of Tsukikage Castle",
+"o": "This job, oddly enough, is at Goemon's request. The will of an old man, Kuranari, says that whoever solves the \"mystery\" and finds his inheritance can have it. Lupin takes the challenge of deciphering the code. But the Fuuma Ninja are also plotting to take the treasure for themselves. The end of the battle over the mystery culminates on the roof of the castle tower. Where is the legendary sword, Tsukikagemaru?!"
+},
 "31572|2|4": {
 "n": "50 Ways to Leave Your 50-Foot Lover",
 "o": "At Loch Ness, Scotland, the mysterious monster Nessie shows itself charmed by Fujiko's singing. Doctor Oz, seeing this, decides to use Fujiko to draw out Nessie so that he can capture it and show it all over the world. There is also revenge involved. It's a fight to the death between Nessie and Oz's dinosaur robot. Will Lupin let Oz get away with his scheme?"
@@ -9131,6 +9251,10 @@
 "31713|1|21": {
 "n": "Compulsion Towards Vengeance",
 "o": "While Ken struggles to recover while chained to a bed, Ryu is about to be implanted a cyberchip that would put him under complete Bison's control. Guile and Nash find Zangief's jeep, which brings them to a lead to Bison's island. Fei Long arrives in Barcelona and, as soon as he hears of Dorai's supposed death, rushes to the hospital where he meets Interpol Chief Barrack. Meanwhile, during a conversation with Cammy, Balrog starts to fear that Dorai might not be dead."
+},
+"31713|1|22": {
+"n": "Rising Dragon, Into the Sky",
+"o": "Ken finally awakes from his tormented sleep, but he's too weak to break his chains. His struggles though awaken his ability to handle the Hadou technique and to break free from his prison. Ryu is implanted with the cyberchip and falls under Bison's control. Nash and Guile decide to take action and infiltrate Shadowlaw's island."
 },
 "31713|1|24": {
 "n": "Nightmare Reunion",
@@ -9648,6 +9772,14 @@
 "n": "A Friend in Wolf's Clothing",
 "o": "Still in love with Nephrite, Naru becomes an unwilling tool in the power struggle between Nephrite and Zoisite."
 },
+"3570|1|25": {
+"n": "Jupiter Comes Thundering In",
+"o": "Queen Beryl partially awakens the evil entity Metalia and sends Zoisite and Kunzite to find the Seven Great Youma and their Rainbow Crystals. Meanwhile, the tomboyish Makoto Kino transfers into Usagi's school and falls for a crane-game whiz at the arcade."
+},
+"3570|1|26": {
+"n": "The Power of Friendship",
+"o": "Naru is still very depressed after Nephrite's death. Usagi and Umino decide to take her to Yokohama to cheer her up. There, a kindly priest is attacked by Zoisite. Mamoru realizes that he is Tuxedo Mask, and drops a locket on the ground, where Usagi finds it."
+},
 "3570|1|3": {
 "n": "Talk Radio",
 "o": "All the girls in town are tuning in to the late-night radio program called \"Midnight Zero\" that reads out love letters sent in by the listeners. Meanwhile, a strange sleeping sickness is plaguing the town, causing people to fall into a coma-like state, including Ms. Haruna and Naru."
@@ -10140,6 +10272,10 @@
 "n": "The Legend of the Armor",
 "o": "Talpa dons his warlords' armors to directly attack the heroes and steal their armors for himself."
 },
+"35993|1|18": {
+"n": "Talpa's Triumph",
+"o": "Ryo must find a way to defeat Talpa without destroying his captured friends."
+},
 "35993|1|2": {
 "n": "Glory for Anubis",
 "o": "Talpa dispatches his warlord Anubis to find Mia as a way of drawing out the warriors."
@@ -10235,6 +10371,10 @@
 "3611|2|18": {
 "n": "I Are Music Man",
 "o": "I.R. competes against Weasel in a music concert."
+},
+"3611|2|19": {
+"n": "Buffalo Gals",
+"o": "A group of female bikers break into Cow and Chicken's house, and start gnawing on their carpet. One of the bikers has a crush on Cow, and invites her to join the Buffalo Gals. It's up to Chicken to save his sister."
 },
 "3611|2|2": {
 "n": "The Laughing Puddle",
@@ -10415,6 +10555,10 @@
 "3727|2|8": {
 "n": "That's Show Business",
 "o": "Muldoon's sister Peggy lands a part in the play \"Waiting for Wednesday\" and the boys of the 53rd Precinct become financial backers before learning that it's a gritty play about police brutality."
+},
+"3727|2|9": {
+"n": "Toody Undercover",
+"o": "Toody winds up undercover as part of a mob ring. His intimate knowledge of the area (bank layouts, burglar alarms & patrolmen habits) makes him a better crook than cop."
 },
 "37419|1|11": {
 "n": "The Fog at Iselina",
@@ -10776,6 +10920,10 @@
 "n": "Tree Guesses",
 "o": "Dr. Claw has concocted a chemical compound that decomposes wood at an accelerated rate, which he threatens to unleash upon the world's forests in exchange for a hefty ransom."
 },
+"4035|1|6": {
+"n": "The Boat",
+"o": "Gadget is assigned to board a cruise ship and safeguard the passenger's priceless jewelry from Dr. Claw's clutches."
+},
 "4035|1|60": {
 "n": "Birds of a Feather",
 "o": "In Turkey a M.A.D. agent uses his birds to steal a very valuable gemstone from an exhibition."
@@ -10975,6 +11123,10 @@
 "4229|2|107": {
 "n": "LABretto",
 "o": "The story of how Dexter was born and how he built his lab, in the style of a musical."
+},
+"4229|2|39": {
+"n": "Ice Cream Scream",
+"o": "Dexter will do anything to make the ice cream vendor stop to get some ice cream."
 },
 "4229|2|85": {
 "n": "Dad is Disturbed",
@@ -11384,6 +11536,10 @@
 "n": "The Wizard's Ambition",
 "o": "The dark wizard comes for Deedlit. What does he want with her?"
 },
+"42713|1|12": {
+"n": "Final Battle! Marmo, the Dark Island",
+"o": "The climax begins as our heroes head for the dark island of Marmo."
+},
 "42713|1|2": {
 "n": "Blazing Departure",
 "o": "The story of the series begins with a goblin invasion."
@@ -11512,6 +11668,10 @@
 "n": "Snugglejuice",
 "o": "Its Pranksgiving in the Neitherworld, and Beetlejuice's rival Pondscum (\"\"Pondscum...Germs Pondscum\"\") looks as if he's going to beat out BJ for the title of Grand High Prankster. Pondscum proves himself to be lower than a Sandworm's belly when he frames BJ for a crime he didn't commit and gets him sentenced to rehabilitation in NeitherNeitherLand. (Have you seen NeitherNeitherLand? Shudder.) Beetlejuice comes out of the ordeal as Snugglejuice, the Cutest Being in the Neitherworld. Can Lydia reverse the process (and help BJ win the Prank Tournament)?"
 },
+"4288|4|40": {
+"n": "Recipe for Disaster",
+"o": "Lydia's Caesar salad comes to life and attempts to take over the Neitherworld with his legion of surly vegetables. Can BJ and Lydia usurp Caesar and get the rightful rulers of Aroma back on the throne?"
+},
 "4288|4|51": {
 "n": "A Very Grimm Fairy Tale",
 "o": "Beetlejuice is threatened into telling the Sappy-Faced Ghouls a fairy tale, and they don't want to hear one they already know. But they know them all! BJ finally resorts to inventing a story on the spot, featuring himself, Lydia, Flubbo, and other Neitherworld characters."
@@ -11603,6 +11763,10 @@
 "4289|2|7": {
 "n": "The Secret World of Ray Alvarado",
 "o": "After a collision with a pole during a baseball game, Ray gets superpowers and goes public. He even negotiates an endorsement deal with the plant. When Ray finds himself trapped and submitted to test after test, he uses his powers to escape from the plant."
+},
+"4289|2|8": {
+"n": "Rat Trap",
+"o": "Alex makes the track team, but will she compete in the big meet once she realizes the plant is spying on her?"
 },
 "4289|3|22": {
 "n": "Friends Like That",
@@ -12204,6 +12368,10 @@
 "n": "Age Before Duty",
 "o": "Max is bewildered when his young contact dies of old age.\n\nMax goes to meet CONTROL Agent Carruthers and finds Carruthers dying of old age. The problem is that Carruthers is only 28 years old. After that, more and more agents are rapidly aging and dying, thanks to a new invention by KAOS, Dorian Gray Paint. The paint ages the real person once it's put on a picture of that person. They turn  Max, 99, and the Chief into senior citizens right before they locate KAOS HQ."
 },
+"4455|5|12": {
+"n": "Is This Trip Necessary?",
+"o": "Everyone important in Washington suffers bad dreams and the president orders CONTROL to discover why. At that moment, KAOS' Mad Pharmacist Jarvis Pim appears on TV to demand $50 million in ransom. If he doesn't get it, he'll use his new hallucinogenic drug on the entire population of the city. Max and 99 track Pim to the Dartfoot Spring Water Company, where Pim captures them using \"the old mortar in the mortar trick.\""
+},
 "4455|5|2": {
 "n": "Ironhand",
 "o": "When IH Industries acquires KAOS, Max and 99 attempt Operation Baby Buggy Switch to stop the new head of KAOS, Ironhand, a man with an iron fist, from obtaining The Anti-Anti_Anti-Missle-Missle plans."
@@ -12472,6 +12640,10 @@
 "n": "40%, 40%, 20%",
 "o": "Cyborg's real strength comes not from his robot parts, but from his favorite song."
 },
+"45140|3|11": {
+"n": "Grube's Fairytales",
+"o": "Robin tries to teach the Titans valuable life lessons by reading them fairytales, but the others co-opt his stories and spin them into their own twisted yarns."
+},
 "45140|3|2": {
 "n": "Leg Day",
 "o": "After a humiliating defeat, Raven and the Titans work on building their lower body strength, becoming the \"League of Legs.\""
@@ -12639,6 +12811,10 @@
 "45194|3|6": {
 "n": "Homicide - DR-06",
 "o": "Joe and Bill review the progress report of a homicide (thus the name of the episode). Joe has invited Bill and his wife to his apartment for dinner. The dinner is constantly interrupted by neighbors asking for advice and complaining about a loud party. One neighbor calls to say that someone is breaking into the coin boxes in the laundry room. Joe and Bill grab their guns and investigate."
+},
+"45194|3|7": {
+"n": "Robbery - DR-15",
+"o": "Joe and Bill are working the robbery desk. They handle a variety of complaints about a truck hijacking, a bank robbery and a robbery of a neighborhood market. A woman complains about \"thieving birds\" and another thinks her wallet had been stolen, but  misplaced it in her coat."
 },
 "453|1|13": {
 "n": "Ed the Tout",
@@ -12835,6 +13011,10 @@
 "4574|2|1": {
 "n": "Till Death Do Us Part (1)",
 "o": "The X-Men are divided and conquered, by none other than a friend they had thought dead."
+},
+"4574|2|10": {
+"n": "Beauty & the Beast",
+"o": "Beast falls in love with his patient, a blind woman named Carly, and though the feelings are mutual, her mutant-hating father and anti-mutant sentiment drive a split between the pair. Meanwhile, Wolverine seeks to take down the Friends of Humanity from the inside out."
 },
 "4574|2|2": {
 "n": "Till Death Do Us Part (2)",
@@ -13284,6 +13464,10 @@
 "n": "Trial by Treehouse",
 "o": "Smuggler plans citywide blackout."
 },
+"4899|2|7": {
+"n": "Sparrowhawk",
+"o": "Las Vegas on vacation with a king as bodyguards, and an assassin's menace."
+},
 "495|1|5": {
 "n": "Zip in Space",
 "o": ""
@@ -13543,6 +13727,10 @@
 "5368|2|26": {
 "n": "The Vet",
 "o": "Jeff decides he wants to be a veterinarian, and his first patient is the Miller cow."
+},
+"5368|2|27": {
+"n": "Lassie's Double",
+"o": "Ellen accidentally brings home a valuable champion collie from a dog show rather than Lassie--and is accused of theft!"
 },
 "5368|2|3": {
 "n": "The Kittens",
@@ -13940,6 +14128,10 @@
 "n": "Ranma and the Evil Within",
 "o": "Happosai separates Ranma's girl and boy bodies using a magical incense. However, the girl body ends up with all of Ranma's evil, turning it into a vicious spirit that wants to enslave the male Ranma to her will."
 },
+"57706|1|60": {
+"n": "Enter Ken and His Copycat Kerchief",
+"o": "The infamous martial artist Copycat Ken is loose in Furikan, able to not only copy people's moves, but also their appearance and strength and turn it against them."
+},
 "57706|1|9": {
 "n": "True Confessions! A Girl's Hair is Her Life!",
 "o": "Akane's accidental haircut brings a temporary reprieve in Ranma and Ryoga's fighting. Stunned, she wanders off alone, thinking about the loss of the one thing that wasn't 'tomboyish' about her."
@@ -14196,6 +14388,10 @@
 "n": "To Master the Onixpected!",
 "o": "After watching Elite Four member Bruno on TV, Ash and his friends decide to do training in the mountains to be as strong as Bruno. However, they meet Bruno and he manipulates them to do some menial tasks for him. Meanwhile, a giant Onix is on a rampage."
 },
+"60572|1|74": {
+"n": "The Ancient Puzzle of Pokémopolis",
+"o": "While training, Ash and his friends accidentally uncover the ruins of Pokémopolis, an ancient city. After a bit of research, they find a giant Gengar and a giant Alakazam starting to fight. Then, a giant Jigglypuff appears to put them to sleep."
+},
 "60572|1|8": {
 "n": "The Path to the Pokémon League",
 "o": "On the way to Vermillion City, Ash meets AJ, a Gym Leader at an unsanctioned Gym who has 98 wins and zero losses. They battle, and Ash is surprised that AJ's Ground-type Sandshrew can easily beat his Flying-type Pokémon."
@@ -14347,6 +14543,10 @@
 "606|2|22": {
 "n": "Mirror, Mirror, on the Ed",
 "o": "The Eds join the neighborhood kids in a game of Truth or Dare."
+},
+"606|2|23": {
+"n": "Hot Buttered Ed",
+"o": "Ed, Edd and Eddy wake up early so they can be the first ones at the swimming hole. When they arrive, they find all the good spots are taken."
 },
 "606|2|3": {
 "n": "Knock Knock Who's Ed?",
@@ -14800,6 +15000,10 @@
 "n": "Sea Demons",
 "o": "When Jackie and Chris go out to look for sea monsters they end up stranded on Albino Island and make a new friend..."
 },
+"6223|3|6": {
+"n": "Missing",
+"o": "An old friend of Holly goes diving with Cap & Alex and ends up missing."
+},
 "6223|4|1": {
 "n": "Wreck of the Zephyr",
 "o": "When Courtney's mom comes to visit, they end up fighting about everything and Sara ends up in a dangerous situation..."
@@ -14899,6 +15103,10 @@
 "6223|4|9": {
 "n": "Hurricane",
 "o": "Keith and Pamela elect to remain at the institute with Aphrodite, a dolphin in the final stages of a difficult pregnancy, as a Category 4 hurricane bears down on their island."
+},
+"63164|1|1": {
+"n": "I Am Sergeant Keroro! / Sergeant Keroro Rising",
+"o": "The Hinata family has a new member - a frog from outer space! Keroro’s invasion of Earth doesn’t go exactly as planned, and he ends up running a vacuum instead of ruling the planet. But hey, at least he gets his own room!"
 },
 "6332|1|2": {
 "n": "Return of the Beast (2)",
@@ -15324,6 +15532,10 @@
 "n": "The Blade of Marmora",
 "o": "Keith and Shiro travel to a hard-to-find base in an effort to align with the Blade of Marmora. Keith must fight to unlock the truth about his past."
 },
+"66558|2|9": {
+"n": "The Belly of the Weblum",
+"o": "The Paladins split up to gather resources for a showdown with Zarkon. Hunk and Keith travel into the belly of a planet-devouring creature."
+},
 "67487|2|10": {
 "n": "Choose Love!",
 "o": "The Tick, Arthur, Dot, and the rest of the family must battle The Duke and AEGIS itself. Miss Lint reveals her true goal and Superian weighs the pros and cons of accidental genocide."
@@ -15370,6 +15582,10 @@
 },
 "6758|1|38": {
 "n": "Dustin & Alison vs. Jason & Kema",
+"o": ""
+},
+"6758|1|39": {
+"n": "Anthony & Tina vs. John & Stephanie",
 "o": ""
 },
 "69113|1|1": {
@@ -16080,6 +16296,10 @@
 "n": "Aftermath",
 "o": "The alien machine is destroyed and Optimus went up with it, but the explosion sets off a quantum surge that changes the planet - and several of the robots. In his new, more powerful transmetal body, Megatron hopes to take out the Maximals before they have a chance to regroup and recover."
 },
+"958|2|10": {
+"n": "Transmutate",
+"o": "A series of earthquakes uncovers a heavily damaged stasispod. Out of it comes a freakish robot - barely sentient, but with extremely powerful weapons. Scoffed at by the others, both Silverbolt and Rampage sense a kindred spirit, each in their own way."
+},
 "958|2|2": {
 "n": "Coming of the Fuzors (1)",
 "o": "A new breed of transformer, robots with two animals mixed together when in beast form."
@@ -16315,6 +16535,10 @@
 "ov": ""
 },
 "12 oz mouse|2|11": {
+"nm": "",
+"ov": ""
+},
+"12 oz mouse|2|12": {
 "nm": "",
 "ov": ""
 },
@@ -16894,6 +17118,10 @@
 "nm": "The Tale of the Closet Keepers",
 "ov": "Aliens kidnap several youngsters from Earth to put on display in their zoo."
 },
+"are you afraid of the dark 1990|4|12": {
+"nm": "",
+"ov": ""
+},
 "batman beyond|2|10": {
 "nm": "Mind Games",
 "ov": "A young girl with telepathic powers calls to Batman for help."
@@ -17274,6 +17502,10 @@
 "nm": "Aftermath",
 "ov": "After the destruction of the alien artefact, a quantum surge hits the planet, transforming Rattrap, Cheetor and Megatron into more powerful 'transmetals'."
 },
+"beast wars|2|10": {
+"nm": "Transmutate",
+"ov": "A damaged stasis pod reveals a deformed, monstrous robot - dangerous to both Maximal and Predacon. Nevertheless, both Rampage and Silverbolt cultivate a friendship with her. However, the Maximal/Predacon war soon tears the lifefor..."
+},
 "beast wars|2|2": {
 "nm": "Coming of the Fuzors: Part 1",
 "ov": "Two stasis pods give birth to a new breed of Transformer: the Fuzors, robots with two animals mixed together in their beast form. Megatron has recruited both for the Predacon cause."
@@ -17315,6 +17547,10 @@
 "ov": ""
 },
 "beetlejuice|4|38": {
+"nm": "",
+"ov": ""
+},
+"beetlejuice|4|40": {
 "nm": "",
 "ov": ""
 },
@@ -17542,6 +17778,10 @@
 "nm": "",
 "ov": ""
 },
+"blue s clues|1|13": {
+"nm": "",
+"ov": ""
+},
 "blue s clues|1|2": {
 "nm": "",
 "ov": ""
@@ -17742,6 +17982,10 @@
 "nm": "Blues",
 "ov": "Humanity is under constant assault by a terrifying race of sea mutants with only one purpose: eradicating all humans. Mankind's last hope lies with the Blue Submarine No. 6 and her dedicated crew-who have joined together to fight for man's survival."
 },
+"blue submarine no 6|1|2": {
+"nm": "Pilots",
+"ov": "With Zorndyke's forces held at bay, for the moment, after another undersea battle, Blue Submarine and her crew return to base for much-needed repairs. On base, Tetsu flaunts his lack of respect for authority, while simultaneously ..."
+},
 "captain america|1|3": {
 "nm": "",
 "ov": ""
@@ -17894,6 +18138,10 @@
 "nm": "That's Show Business",
 "ov": "Muldoon's sister Peggy lands a part in the play \"Waiting for Wednesday\" and the boys of the 53rd Precinct become financial backers before learning that it's a gritty play about police brutality."
 },
+"car 54 where are you|2|9": {
+"nm": "Toody Undercover",
+"ov": "Toody winds up undercover as part of a mob ring. His intimate knowledge of the area (bank layouts, burglar alarms &amp; patrolmen habits) makes him a better crook than cop."
+},
 "cartoon planet|1|10": {
 "nm": "",
 "ov": ""
@@ -17924,6 +18172,10 @@
 },
 "cartoon planet|1|18": {
 "nm": "Deadly Blasts of Hot Air",
+"ov": ""
+},
+"cartoon planet|1|19": {
+"nm": "Toot! Toot!",
 "ov": ""
 },
 "cartoon planet|1|3": {
@@ -18114,6 +18366,10 @@
 "nm": "",
 "ov": ""
 },
+"courage the cowardly dog|2|7": {
+"nm": "Nowhere TV/Mega Muriel the Magnificent",
+"ov": "\"Nowhere TV\" The biggest lottery in Nowhere history is about to be announced, and the Family is anxious to learn if they've won. But their TV breaks, and the repairman arrives in the form of our favorite thief, Le Quack."
+},
 "cousin skeeter|1|1": {
 "nm": "",
 "ov": ""
@@ -18203,6 +18459,10 @@
 "ov": ""
 },
 "cow and chicken|2|18": {
+"nm": "",
+"ov": ""
+},
+"cow and chicken|2|19": {
 "nm": "",
 "ov": ""
 },
@@ -18379,6 +18639,10 @@
 "ov": ""
 },
 "dexter s laboratory|2|107": {
+"nm": "",
+"ov": ""
+},
+"dexter s laboratory|2|39": {
 "nm": "",
 "ov": ""
 },
@@ -18633,6 +18897,10 @@
 "dragnet 1967|3|6": {
 "nm": "Homicide: DR-06",
 "ov": "Friday and Gannon investigate the murder of a man found in an alley, with no leads or witnesses. Friday invites Gannon and his wife, and a date over to his apartment for a dinner party."
+},
+"dragnet 1967|3|7": {
+"nm": "Robbery: DR-15",
+"ov": "Gannon &amp; Friday work in the Robbery Division. Several victims identify the same man as being the criminal. The detectives try to find him, as well as evidence that will convict him."
 },
 "dragon ball z abridged|1|3": {
 "nm": "",
@@ -19558,6 +19826,22 @@
 "nm": "Ghosts from Tomorrow",
 "ov": "Trunks vows to stop the future from repeating itself; Cell can't wait for the future to unfold. It's all up for grabs as the two warriors prepare for battle. Only one future will survive. Whose will it be?"
 },
+"dragon ball z|9|13": {
+"nm": "The Cell Games",
+"ov": "Realizing that his powers are no match for his opponent, Trunks accepts defeat, only to be given a second chance when Cell proposes a tournament! Is Cell really interested in competition, or does he have a sinister motive?"
+},
+"dragon ball z|9|14": {
+"nm": "",
+"ov": ""
+},
+"dragon ball z|9|15": {
+"nm": "",
+"ov": ""
+},
+"dragon ball z|9|16": {
+"nm": "",
+"ov": ""
+},
 "dragon ball z|9|2": {
 "nm": "Saiyans Emerge",
 "ov": "Trunks and Vegeta emerge from the time chamber after a year of intense training. Goku and Gohan are next into the room, but with Cell nearing his ultimate form, can the fighters afford to wait another day?"
@@ -19930,6 +20214,14 @@
 "nm": "",
 "ov": ""
 },
+"dragon ball|3|42": {
+"nm": "",
+"ov": ""
+},
+"dragon ball|3|43": {
+"nm": "",
+"ov": ""
+},
 "dragon ball|3|5": {
 "nm": "",
 "ov": ""
@@ -20187,6 +20479,10 @@
 "ov": ""
 },
 "ed edd n eddy|2|22": {
+"nm": "",
+"ov": ""
+},
+"ed edd n eddy|2|23": {
 "nm": "",
 "ov": ""
 },
@@ -20630,6 +20926,10 @@
 "nm": "Lifeguard",
 "ov": "Flipper saves a woman from drowning. Porter Ricks contacts her husband and, when he hears his wife's story, decides to do one more study to see if Flipper really can save lives."
 },
+"flipper 1964|1|18": {
+"nm": "",
+"ov": ""
+},
 "flipper 1964|1|3": {
 "nm": "",
 "ov": ""
@@ -20998,6 +21298,10 @@
 "nm": "Sea Demons",
 "ov": "Jackie and Chris encounter a man presumed dead while searching for sea monsters."
 },
+"flipper 1995|3|6": {
+"nm": "",
+"ov": ""
+},
 "flipper 1995|4|10": {
 "nm": "Free Diving",
 "ov": "Champion free-driver, Stephanie, will do anything to break the world free-driving record, including risking her life. Tom and Flipper race to the rescue when Stephanie lapses into unconsciousness hundreds of feet under the ocean surface."
@@ -21310,6 +21614,10 @@
 "nm": "",
 "ov": ""
 },
+"g gundam|1|37": {
+"nm": "",
+"ov": ""
+},
 "g gundam|1|4": {
 "nm": "Challenge! The Red Rose Knight",
 "ov": "It is time for the 'Gundam Fight' tournament! Each country sends a Gundam to Earth for this prestigious tournament in the hopes of winning power and glory for their homeland!"
@@ -21505,6 +21813,10 @@
 "get smart 1965|5|11": {
 "nm": "Age Before Duty",
 "ov": "Everyone in CONTROL is aging rapidly and Max and 99 must find out why before they die of old age."
+},
+"get smart 1965|5|12": {
+"nm": "Is This Trip Necessary?",
+"ov": "Everybody in CONTROL is suffering from bad dreams. Max and 99 have to investigate KAOS's operations at the Dartfoot Spring Water Company."
 },
 "get smart 1965|5|2": {
 "nm": "Ironhand",
@@ -21942,6 +22254,10 @@
 "nm": "",
 "ov": ""
 },
+"gumby adventures|1|10": {
+"nm": "",
+"ov": ""
+},
 "gumby adventures|1|11": {
 "nm": "",
 "ov": ""
@@ -22270,6 +22586,10 @@
 "nm": "Brendon Gets Rabies",
 "ov": "Brendon volunteers to take care of a vacationing couple's pet cat. However, it escapes its house and later turns up with rabies."
 },
+"home movies|1|7": {
+"nm": "It Was Supposed to Be Funny",
+"ov": "Brendon films a documentary about Melissa's grandfather that was supposed to be funny."
+},
 "home movies|2|10": {
 "nm": "History",
 "ov": "Brendon works on his new film, \"Starboy and the Captain of Outer Space\" instead of studying for history class."
@@ -22442,6 +22762,10 @@
 "nm": "I.R.'s First Bike",
 "ov": "I.R. gets a bike for Christmas. Learning of his inexperience, Weasel tries to help him."
 },
+"i am weasel|5|11": {
+"nm": "The Sorcerer's a Dentist",
+"ov": "Back in the medieval times, Weasel is a dentist with wizardry powers with Baboon as his envious nurse."
+},
 "i am weasel|5|2": {
 "nm": "I Am Viking",
 "ov": "Weasel and I.R. are Vikings, who are ready, willing and able to pillage and plunder anything in sight. However, is it not too late to join The Red Guy in being a Viking cheerleader?"
@@ -22517,6 +22841,10 @@
 "i dream of jeannie|5|10": {
 "nm": "Uncle a Go-Go",
 "ov": "Two of Jeannie's English uncles show up to approve Tony prior to their marriage."
+},
+"i dream of jeannie|5|11": {
+"nm": "The Wedding",
+"ov": "Tony and Jeannie finally get married at a big public wedding, though unfortunately genies don't photograph."
 },
 "i dream of jeannie|5|2": {
 "nm": "Djinn Djinn, the Pied Piper",
@@ -22634,6 +22962,10 @@
 "nm": "The Business Manager",
 "ov": "After Lucy gets several months behind in all the bills, Ricky hires a no-nonsense business manager who puts her on a strict budget. Lucy comes up with a scheme to get some extra money that soon has her rolling in cash."
 },
+"i love lucy|4|2": {
+"nm": "Mertz and Kurtz",
+"ov": "Lucy pretends to be Fred and Ethel's maid to impress Fred's old vaudeville partner."
+},
 "i spy 1965|1|15": {
 "nm": "The Tiger",
 "ov": "Kelly's sent on a suicide mission to spring a trap before a world renowned humanitarian blunders into it to rescue his daughter."
@@ -22713,6 +23045,10 @@
 "i spy 1965|2|6": {
 "nm": "Trial by Treehouse",
 "ov": "Kelly and Alexander are tasked with apprehending the mastermind of a scheme to turn city-wide power outages into a marketable commodity. 2 complications; Alexander has little confidence in his aide and cover identity, an agent wit..."
+},
+"i spy 1965|2|7": {
+"nm": "Sparrowhawk",
+"ov": "Alexander and Kelly receive the unenviable assignment of guarding a spoiled, teenage king."
 },
 "initial d first stage|1|8": {
 "nm": "Time's Almost Up",
@@ -22941,6 +23277,10 @@
 "inspector gadget|1|59": {
 "nm": "",
 "ov": ""
+},
+"inspector gadget|1|6": {
+"nm": "Health Spa",
+"ov": "Inspector Gadget foils Dr. Claw's plans to destroy him while on a vacation at a health spa."
 },
 "inspector gadget|1|60": {
 "nm": "Tree Guesses",
@@ -23314,6 +23654,10 @@
 "nm": "Aww, Here It Goes to Hollywood: Part 1",
 "ov": "Kel wins a trip to the Orange Soda festival in a radio contest. However, after taking the wrong plane, he and Kenan end up in Hollywood. After finding out the flight time to the Orange Soda festival, the duo decide to explore Holl..."
 },
+"kenan kel|4|9": {
+"nm": "Aww, Here It Goes to Hollywood: Part 2",
+"ov": "Kenan and Kel have an adventure or two on a trip to Hollywood."
+},
 "lassie 1954|1|1": {
 "nm": "Inheritance",
 "ov": "Young Jeff Miller inherits a neighbor's collie and, while Lassie has trouble adapting to the Miller home, she is mistreated by the deceased's misanthropic hired man Wills who hangs on to steal the deceased's hidden cash."
@@ -23465,6 +23809,10 @@
 "lassie 1954|2|26": {
 "nm": "The Vet",
 "ov": "Jeff's practice at being a vet results in the Miller cow not giving milk which he and Porky try to correct with ever worsening outcomes while the adult Millers and Brockways are away at a school board meeting."
+},
+"lassie 1954|2|27": {
+"nm": "Lassie's Double",
+"ov": "The Millers mistakenly take a show collie home from the county fair instead of Lassie and legal charges are exchanged between the couple watching the show collie for owners in Europe and the Millers."
 },
 "lassie 1954|2|3": {
 "nm": "The Kittens",
@@ -23737,6 +24085,10 @@
 "mega man|2|6": {
 "nm": "Night of the Living Monster Bots",
 "ov": "Dr. Wily tries to film a movie with robots he made based on the classic Universal movie monsters, but Mega Man interferes with his plans."
+},
+"mega man|2|7": {
+"nm": "",
+"ov": ""
 },
 "mega man|2|8": {
 "nm": "The Day the Moon Fell",
@@ -24870,6 +25222,10 @@
 "nm": "",
 "ov": ""
 },
+"nick arcade|1|39": {
+"nm": "",
+"ov": ""
+},
 "nickelodeon guts|1|28": {
 "nm": "",
 "ov": ""
@@ -25166,6 +25522,10 @@
 "nm": "Siba of the Shitenno Enters!",
 "ov": "As the Pokemon League draws closer, Ash and the gang seek advice from Bruno, a member of the Elite Four."
 },
+"pok mon|1|74": {
+"nm": "Fierce Battle! Ancient Pokémon",
+"ov": "While training, our heroes discover some ancient ruins. Relics found at the site summon ancient Pokémon, that, according to ancient legend, will destroy everything."
+},
 "pok mon|1|8": {
 "nm": "Pokemon riigu e no Michi",
 "ov": "With two badges, Ash begins to get cocky. He challenges A.J., a trainer that no one has been able to beat, because of his Sandshrew."
@@ -25332,6 +25692,10 @@
 },
 "record of lodoss war|1|11": {
 "nm": "Light... A Girl Guided by the Gods",
+"ov": ""
+},
+"record of lodoss war|1|12": {
+"nm": "",
 "ov": ""
 },
 "record of lodoss war|1|2": {
@@ -25662,6 +26026,10 @@
 "nm": "",
 "ov": ""
 },
+"ronin warriors|1|18": {
+"nm": "",
+"ov": ""
+},
 "ronin warriors|1|2": {
 "nm": "Oni Mashou! Shuten no moukou",
 "ov": "Talpa sends the Dark Warlord of Cruelty Anubis to eliminate the Ronin Warriors, telling him to target Mia as the Warriors will fight to protect her."
@@ -25743,6 +26111,10 @@
 "ov": ""
 },
 "rurouni kenshin|1|8": {
+"nm": "",
+"ov": ""
+},
+"rurouni kenshin|1|9": {
 "nm": "",
 "ov": ""
 },
@@ -26470,6 +26842,10 @@
 "nm": "Protocol",
 "ov": "A DJ at the club passes Lain a plain brown envelope containing a computer chip of unknown origins. Hoping to learn more about the clandestine technology, Lain abducts a young boy for a \"date.\""
 },
+"sgt frog|1|1": {
+"nm": "",
+"ov": ""
+},
 "shin chan|1|1": {
 "nm": "",
 "ov": ""
@@ -26668,6 +27044,10 @@
 },
 "slayers|1|12": {
 "nm": "Lovely! Amelia no Mahou Shugyou",
+"ov": ""
+},
+"slayers|1|14": {
+"nm": "Navigation! Sairaag e no Shoutaijou!",
 "ov": ""
 },
 "slayers|1|2": {
@@ -26978,6 +27358,10 @@
 "nm": "Partners in Danger Chapter 1: Guilty",
 "ov": "Robbie is framed for robbery, and only Spider-Man and Jameson believe that he's innocent. Can they find enough evidence to prove it before Robbie meets some old \"friends\" in prison?"
 },
+"spider man the animated series|4|2": {
+"nm": "Partners in Danger Chapter 2: The Cat",
+"ov": "Doctor Octopus and Kingpin break Felicia's father, John Hardesky aka The Cat, from prison. As a boy, The Cat witnessed the creation of Captain America and knows the formula they used. Now Kingpin wants the information for himself."
+},
 "spider man the animated series|5|10": {
 "nm": "Secret Wars, Chapter 2: The Gauntlet of the Red Skull",
 "ov": "Spider-Man and his team plan to infiltrate the Red Skull's base, along with a group of freedom fighter from the destroyed planet."
@@ -27239,6 +27623,10 @@
 "ov": ""
 },
 "street fighter ii v|1|21": {
+"nm": "",
+"ov": ""
+},
+"street fighter ii v|1|22": {
 "nm": "",
 "ov": ""
 },
@@ -27529,6 +27917,10 @@
 "teen titans|3|10": {
 "nm": "Can I Keep Him?",
 "ov": "Beast Boy has been secretly keeping one of Killer Moth's insects as a pet and asks Starfire to help hide him from the others. But Starfire becomes too attached."
+},
+"teen titans|3|11": {
+"nm": "Bunny Raven or How to Make a Titananimal Disappear",
+"ov": "Raven and the titans are sucked into Mumbo's hat where they play by his rules."
 },
 "teen titans|3|2": {
 "nm": "X",
@@ -28094,6 +28486,10 @@
 "nm": "The Bad Old Days",
 "ov": "Buddy laments the decline of the American male and yearns for the \"good old days\". Rob starts to feel he does too much housework. He has a nightmare about the bad circumstances of the \"old days\"."
 },
+"the dick van dyke show|1|29": {
+"nm": "Sol and the Sponsor",
+"ov": "Rob faces a dilemma when a rambunctious old army pal must be told he cannot attend a special dinner party that the Petries are throwing to make an impression with an Alan Brady Show sponsor."
+},
 "the dick van dyke show|1|9": {
 "nm": "The Unwelcome Houseguest",
 "ov": "Buddy and his wife can't take their German Shepherd, Larry, with them on a three-day weekend. Buddy wants Rob to keep Larry for the weekend, but Rob refuses because he hasn't talked it over with Laura. The next time we see Rob, he..."
@@ -28433,6 +28829,10 @@
 "the mary tyler moore show|7|2": {
 "nm": "Mary the Writer",
 "ov": "Mary tries to sell an article she wrote to a magazine and is not happy with the feedback she receives from Lou."
+},
+"the mary tyler moore show|7|3": {
+"nm": "Sue Ann's Sister",
+"ov": "Sue Ann's sister gets an offer to do a rival cooking show in Minneapolis."
 },
 "the mighty thor|1|1": {
 "nm": "",
@@ -29046,6 +29446,10 @@
 "nm": "",
 "ov": ""
 },
+"the secret world of alex mack|2|8": {
+"nm": "Rat Trap",
+"ov": "Alex makes the track team, but will she compete in the big meet once she realizes the plant is spying on her?"
+},
 "the secret world of alex mack|3|24": {
 "nm": "Nightmare in Paradise",
 "ov": "Alex's powers and wits are put to the test when a local school bully begins to pick on her. Meanwhile, Annie's attempt to pass off GC-161-related material to her dad puts George under Plant suspicion."
@@ -29326,6 +29730,10 @@
 "nm": "Queen of 8 Legs",
 "ov": "Mumm-Ra uses the birth of a powerful spider-queen to his advantage by luring the Thundercats into her deadly web."
 },
+"thundercats|1|36": {
+"nm": "The Evil Harp of Charr-Nin",
+"ov": "Wilykit and Wilykat find a magic harp containing a genie named Charr-Nin. Mumm-Ra later offers to free him in exchange for destroying the Thundercats."
+},
 "thundercats|1|6": {
 "nm": "The Terror of Hammerhand",
 "ov": "Lion-O must defend a herd of unicorns and rescue snarf from the threat posed by a gang of pirate raiders known as the Berserkers."
@@ -29353,6 +29761,10 @@
 "trigun|1|4": {
 "nm": "Love & Peace",
 "ov": "Vash finds himself in the middle of a hostage crisis when outlaws take the mayor's daughter - and Meryl and Milly - captive. He quickly discovers that these bad guys might not actually be the bad guys!"
+},
+"trigun|1|5": {
+"nm": "Hard Puncher",
+"ov": "With an entire town after the bounty on his head, Vash must contend with the dangerously destructive Nebraska Brothers - while saving the very same villagers who are bent on bringing him in!"
 },
 "ufo|1|10": {
 "nm": "The Square Triangle",
@@ -29639,6 +30051,10 @@
 "ov": ""
 },
 "yuyu hakusho|1|12": {
+"nm": "",
+"ov": ""
+},
+"yuyu hakusho|1|13": {
 "nm": "",
 "ov": ""
 },
@@ -29946,6 +30362,10 @@
 "nm": "",
 "ov": ""
 },
+"zeta gundam|1|44": {
+"nm": "",
+"ov": ""
+},
 "zeta gundam|1|5": {
 "nm": "",
 "ov": ""
@@ -30032,6 +30452,7 @@
 "5 Centimeters Per Second": "After transferring to the same elementary school, Takaki and Akari become fast friends, bonding over the constant upheaval of moving from town to town. Just as their feelings for each other start to blossom, their shared happiness comes to an end when both of their families are forced to relocate. As the seasons change, Takaki and Akari begin to wonder if they will ever be able to see each other again, and share their secret feelings.",
 "8 Men After": "Song Cha fell in love with Wan Ni at first sight, and snatched Wan Ni and Hu En's bride on their wedding day, and forcefully married Wan Ni.After the marriage, Song Cha protected his wife domineeringly, and Wan Ni was gradually moved by Song Cha.When Hu En learned that Wan Ni had changed her mind, he felt jealous and accidentally killed Wan Ni's father and framed the blame on Song Cha.The three of them faced off in an abandoned factory. Hu En wanted to kill the two of them, but Song Cha counterattacked.In the end, the police arrived and punished Hu En. Song Cha got his wish after pursuing his wife, but he was also punished for the crime he committed.",
 "A Charlie Brown Thanksgiving": "Turkey, cranberries, pumpkin pie... and the Peanuts gang to share them with. This is going to be the greatest Thanksgiving ever! The fun begins when Peppermint Patty invites herself and her pals to Charlie Brown's house for a REALLY big turkey party. Good grief! All our hero can cook is cold cereal and maybe toast. Is Charlie Brown doomed? Not when Linus, Snoopy and Woodstock chip in to save the (Thanksgiving) Day. With such good friends, Charlie Brown - and all of us - have so many reasons to be thankful.",
+"A Flintstone Family Christmas": "While the Flintstones and the Rubbles are waiting for Pebbles, Bamm-Bamm and the twins to begin the holiday festivities, they end up tring to teach a homeless boy about values.",
 "A Home of Our Own": "In 1960s Los Angeles an energetic widow and her six children try to make a dream of theirs come true: to have a home of their own. They leave L.A. and head for the countryside, all the while facing numerous difficulties and obstacles during their journey.",
 "A Pinch to Grow an Ed": "",
 "A Scooby Doo Christmas": "On the way to Daphne's relatives' condominium, the Mystery Inc. gang detours through the town of Winter Hollow, where the vengeful Headless Snowman has destroyed the town's Christmas spirit.",
@@ -30044,6 +30465,7 @@
 "Alvin and the Chipmunks (1983)": "Three chipmunk brothers, Alvin, Simon, and Theodore are adopted by human, Dave.",
 "Android Kikaider": "The genius robotics professor Dr. Komyoji has created Jiro, a humanoid robot. Gifted with a conscience circuit, he has the power to simulate real emotions that help to distinguish between “right and wrong”.\n\nJiro must protect Mitsuko and Masaru from the evil Dr. Gil who wants Jiro to join his army and aid in his goal of world domination.",
 "Angry Beavers": "Daggett and Norbert Beaver are two young beaver brothers who have left their home to become bachelors in the forest near Wayouttatown, Oregon.",
+"Animaniacs Christmas Special": "",
 "Animorphs": "Five kids are given the power to morph into any creature they wish to help them fight villainous Visser Three and his fellow Yeerks, a breed of parasitic aliens threatening Earth.",
 "Aqua Teen Hunger Force": "The surreal adventures of three anthropomorphic fast food items: Master Shake, Frylock and Meatwad, and their human nextdoor neighbor, Carl Brutananadilewski.",
 "Are You Afraid Of The Dark": "This spooky anthology series for kids recounts ghost stories told by the young members of the Midnight Society as they gather around a campfire. Each episode opens with members of the Midnight Society at their secret spot in the woods, where they prepare their fire and the night's storyteller announces the title of the his or her offering. However, the cameras soon leave the storyteller and switch to the tale being told.",
@@ -30528,6 +30950,7 @@
 "sealab 2021": 334,
 "serial experiments lain": 1087,
 "sgt. bilko": 11747,
+"sgt. frog": 63164,
 "shin chan": 30623,
 "silverhawks": 12504,
 "slayers": 26318,
@@ -34278,6 +34701,10 @@
 "n": "Guilty",
 "o": "Spider-Man captures a gang of thieves, and it looks like Robbie Robertson is their leader! Peter Parker and J. Jonah Jameson must team up to try to clear Robbie's name. But while Jameson returns to the skills he had as an Investigative Reporter, Peter must keep him safe from Tombstone. At the bottom of the whole plot is Richard Fisk, but can Spidey find the right clues to clear Robbie in time?"
 },
+"73750|4|2": {
+"n": "The Cat",
+"o": "Doctor Octopus is blackmailing the mother of Felicia Hardy, and she begins to realize that her family has some dark secrets. Some snooping in the Daily Bugle files by Peter, and a confession by Anastasia Hardy, reveal that Felicia's father was really the Cat Burglar, a thief who got rich from the gains of an enormous heist. The Kingpin joins forces with Doc Ock to spring Hardy from jail, as Hardy holds the secret to the 1940s \"Super Soldier\" formula that created Captain America! To make sure the Cat Burglar cooperates, Kingpin kidnaps Felicia."
+},
 "73750|5|10": {
 "n": "Secret Wars (2): The Gauntlet of the Red Skull",
 "o": "Spider-Man summons the Black Cat from earth, who despite her anger at being kidnapped, decides to help him fight the villains on the alien planet. The heroes must defeat the Red Skull, Doctor Octopus, and Allistair Smythe's robots while protecting a group of rebels, who are trying to take their planet back."
@@ -34333,6 +34760,10 @@
 "73937|1|38": {
 "n": "Dustin & Alison vs. Jason & Kema",
 "o": "-Opening Tossup: Meteoroids\r\n-Rounds: Baby Grand Canyon, El Dorado\r\n-Video Games: Air Buster, Legend of the Mystical Ninja, Vapor Trail, Cyber-Lip, Gradius 3\r\n-Consolation Plugs: GaS-Laffy Taffy & BK RatchTech (Prepare To Mutate)\r\n-Bonus Round: Ancient Tomb, Runaway Rail Car, Mongo\r\n-Notes: Reran 4/6/97."
+},
+"73937|1|39": {
+"n": "Anthony & Tina vs. John & Stephanie",
+"o": "-Opening Tossup: Brainstorm\r\n-Rounds: Haunted House, Murky Swamp\r\n-Video Games: Shadow of the Beast, Super Ghouls & Ghosts, Marvel Land, King of the Monsters, ActRaiser\r\n-Consolation Plugs: 1997-Nestle Quik & Eat My Dust, GaS-Nestle Quik & Laffy Taffy\r\n-Bonus Round: Ancient Tomb, Mind Maze, Merlock\r\n-Notes: Phil does the intro wearing a Geordi LaForge visor! This episode (and almost certainly the three following it) taped on Dec. 1, 1991. Airdate confirmed through an article about this episode. Reran 2/2/97."
 },
 "75208|2|22": {
 "n": "Good Burger Special",
@@ -102048,6 +102479,7 @@
 "2 stupid dogs": "76297",
 "5 centimeters per second": null,
 "a charlie brown thanksgiving": null,
+"a flintstone family christmas": null,
 "a home of our own": null,
 "a pinch to grow an ed": null,
 "a scooby doo christmas": null,
@@ -102060,6 +102492,7 @@
 "android kikaider": "74304",
 "angry beavers": "76386",
 "animaniacs": "72879",
+"animaniacs christmas special": null,
 "animorphs": "75495",
 "aqua teen hunger force": "77120",
 "are you afraid of the dark?": null,
@@ -102573,6 +103006,14 @@
 "n": "Victory's Edge",
 "o": "Bruised and on the brink of destruction, Goku finds himself at the mercy of Tien, as the final match in the World Martial Arts Tournament continues.  Who will win the ultimate battle?"
 },
+"2102|3|42": {
+"n": "Tien's Insurrection",
+"o": "A dramatic turn of events infuriates Tien and brings him to renewed focus and determination. There is only one outcome that satisfies the proud Tien, as he unveils a sinister new attack!"
+},
+"2102|3|43": {
+"n": "The Spirit Cannon",
+"o": "Tien prepares to unleash the destructive power of the Spirit Cannon!"
+},
 "2102|5|27": {
 "n": "Dress in Flames",
 "o": "Goku and Chi-Chi return to her father's kingdom. But the Ox-King's castle goes up in flames!"
@@ -102721,6 +103162,10 @@
 "n": "",
 "o": ""
 },
+"43830|4|12": {
+"n": "",
+"o": ""
+},
 "4458|2|1": {
 "n": "",
 "o": ""
@@ -102810,6 +103255,10 @@
 "o": ""
 },
 "4458|4|1": {
+"n": "",
+"o": ""
+},
+"4458|4|2": {
 "n": "",
 "o": ""
 },
@@ -103003,6 +103452,10 @@
 },
 "65929|1|38": {
 "n": "Dustin & Alison vs. Jason & Kema",
+"o": ""
+},
+"65929|1|39": {
+"n": "Anthony & Tina vs. John & Stephanie",
 "o": ""
 },
 "6838|1|14": {
@@ -111301,6 +111754,2004 @@
 "whatever goes up": [
 5,
 13
+]
+},
+"13389": {
+"20 000 leaps under the sea": [
+1,
+20
+],
+"556 central tokyo is a man s battlefield": [
+3,
+36
+],
+"556 cup ramen recipe": [
+4,
+13
+],
+"556 cup ramen recipe keroro capture crossword": [
+4,
+13
+],
+"6 model battle": [
+2,
+31
+],
+"623 mutsumi want to be on my radio": [
+2,
+31
+],
+"623 mutsumi want to be on my radio keroro vs natsumi 1 6 model battle": [
+2,
+31
+],
+"a farewell to arms legs and other froggy parts": [
+1,
+51
+],
+"a frog in winter": [
+1,
+36
+],
+"a justified war": [
+1,
+25
+],
+"a low down dirty game": [
+1,
+41
+],
+"actor schmactor": [
+1,
+29
+],
+"aki a little over than editor": [
+5,
+28
+],
+"aki children s day": [
+5,
+5
+],
+"aki war at the onsen": [
+3,
+33
+],
+"aki war at the onsen keroro go keroropan": [
+3,
+33
+],
+"alisa alien versus monster": [
+3,
+46
+],
+"alisa and fuyuki uma versus dangal": [
+4,
+18
+],
+"amphibian on the verge of a nervous breakdown": [
+1,
+3
+],
+"animal army attack": [
+1,
+32
+],
+"apocalypse later": [
+1,
+7
+],
+"arisa has come": [
+3,
+38
+],
+"arisa hunter of darkness halloween in chaos": [
+3,
+30
+],
+"arisa vs the ghost aggression is the lack of progress": [
+4,
+32
+],
+"armagarden": [
+2,
+4
+],
+"bag of secrets": [
+1,
+2
+],
+"baio conquer the sports festival": [
+3,
+28
+],
+"base the final frontier": [
+1,
+8
+],
+"beetlemania": [
+2,
+21
+],
+"blood violence death kill": [
+1,
+4
+],
+"cherry blossoms of terror": [
+2,
+2
+],
+"chibi kero goodbye summer vacation": [
+4,
+22
+],
+"chibi kero little little big adventure": [
+4,
+44
+],
+"chibi kero little little big adventure natsumi and momoka obligation chocolate excluded": [
+4,
+44
+],
+"chibi kero that time joriri": [
+4,
+8
+],
+"chibi kero the forbidden game": [
+5,
+12
+],
+"chibi kero the forbidden game keroro frightening invaders": [
+5,
+12
+],
+"chibi kero when your ear is stolen": [
+5,
+13
+],
+"chibi kero when your ear is stolen keroro caries war 2": [
+5,
+13
+],
+"chiruyo checking up on white day": [
+3,
+48
+],
+"chiruyo checking up on white day fuyuki i know how to use the application": [
+3,
+48
+],
+"das snow boot": [
+1,
+28
+],
+"dason maso pekopon received": [
+2,
+37
+],
+"desperately seeking brains": [
+1,
+9
+],
+"dial m for maybe i can solve this murder": [
+2,
+3
+],
+"dokuku gas keronian number one": [
+4,
+23
+],
+"dokuku gas keronian number one keroro pekopon s number one gunpla boy": [
+4,
+23
+],
+"domo arigato aki roboto": [
+1,
+44
+],
+"dororo big change": [
+5,
+33
+],
+"dororo koyuki an encounter to remember": [
+2,
+47
+],
+"dororo mysterious mountain": [
+4,
+20
+],
+"dororo silently running wild on the galaxy express": [
+3,
+6
+],
+"dororo the assassin from the past": [
+4,
+35
+],
+"dororo the chance is important": [
+3,
+29
+],
+"dororo the chance is important natsumi my bluebird": [
+3,
+29
+],
+"dororo the lady ninja karara makes her appearance": [
+3,
+18
+],
+"episode 1": [
+5,
+1
+],
+"episode 5": [
+4,
+5
+],
+"et the extra special terrestrial": [
+2,
+14
+],
+"extreme makeover momoka edition": [
+1,
+30
+],
+"fake it till you make it": [
+1,
+11
+],
+"fight koyuki to protect your loved ones": [
+2,
+30
+],
+"flux capacitor i hardly flux ca know it her": [
+2,
+22
+],
+"friday night frights": [
+2,
+16
+],
+"froggy paddle": [
+1,
+17
+],
+"frogs and dolls": [
+1,
+47
+],
+"frogs of the bermuda triangle": [
+2,
+27
+],
+"fuyuki a break in the parking area": [
+5,
+23
+],
+"fuyuki and keroro inaccurate seven wonders": [
+4,
+16
+],
+"fuyuki and keroro inaccurate seven wonders pururu and chiruyo secret friends": [
+4,
+16
+],
+"fuyuki and natsumi a new day is here": [
+4,
+21
+],
+"fuyuki and natsumi keroro invasion": [
+5,
+51
+],
+"fuyuki and natsumi keroro invasion keroro that s a lie": [
+5,
+51
+],
+"fuyuki and the plesiosaur": [
+5,
+30
+],
+"fuyuki burning occult article ambition": [
+4,
+30
+],
+"fuyuki burning occult article ambition natsumi romeo and juliet": [
+4,
+30
+],
+"fuyuki chiruyo kgs returns": [
+3,
+35
+],
+"fuyuki do not give up for the sports meet": [
+2,
+28
+],
+"fuyuki do not give up for the sports meet giroro i know what a cat is": [
+2,
+28
+],
+"fuyuki from a distant ocean came a turtle": [
+5,
+21
+],
+"fuyuki i know how to use the application": [
+3,
+48
+],
+"fuyuki kururu go to akihabara": [
+3,
+31
+],
+"fuyuki legendary things in the hinata house": [
+5,
+11
+],
+"fuyuki momoka the island of doctor kururu": [
+3,
+5
+],
+"fuyuki natsumi convenient invaders": [
+3,
+3
+],
+"fuyuki natsumi convenient invaders giroro a time for hobbies": [
+3,
+3
+],
+"fuyuki natsumi the grand sibling war": [
+3,
+4
+],
+"fuyuki serve it on frog meet": [
+2,
+38
+],
+"fuyuki trunks versus briefs": [
+5,
+49
+],
+"fuyuki trunks versus briefs garuru obscured feelings": [
+5,
+49
+],
+"garuru obscured feelings": [
+5,
+49
+],
+"garuru platoon everyone fight": [
+3,
+27
+],
+"garuru repeated bother vacation": [
+4,
+29
+],
+"ghost girl let s go to school": [
+3,
+15
+],
+"ghost girl let s go to school kururu the sergeant major of curry": [
+3,
+15
+],
+"ghost in the cell": [
+1,
+46
+],
+"ghost kiss perer": [
+1,
+6
+],
+"giroro a man s backup": [
+5,
+3
+],
+"giroro a man s backup keroro mobile profit big plan": [
+5,
+3
+],
+"giroro a secret day off": [
+3,
+28
+],
+"giroro a secret day off baio conquer the sports festival": [
+3,
+28
+],
+"giroro a time for hobbies": [
+3,
+3
+],
+"giroro an established time to journey": [
+3,
+47
+],
+"giroro beautiful girl and the liquid keronian": [
+4,
+15
+],
+"giroro decision on sunday": [
+5,
+16
+],
+"giroro exclude these memories": [
+4,
+4
+],
+"giroro how grand summer training camp": [
+3,
+16
+],
+"giroro how grand summer training camp keroro capturing a late saturday night s shine": [
+3,
+16
+],
+"giroro i know what a cat is": [
+2,
+28
+],
+"giroro let s get working on the pekopon invasion": [
+3,
+39
+],
+"giroro my way of getting revenge": [
+3,
+11
+],
+"giroro my way of getting revenge keroro dasonu maso again and again and again": [
+3,
+11
+],
+"giroro red faced days full of willpower": [
+2,
+30
+],
+"giroro red faced days full of willpower fight koyuki to protect your loved ones": [
+2,
+30
+],
+"giroro rhythm and pace": [
+3,
+44
+],
+"giroro special gargling training": [
+5,
+41
+],
+"giroro special gargling training keroro kero eraser": [
+5,
+41
+],
+"giroro target the present": [
+4,
+36
+],
+"giroro target the present keroro the big birthday party": [
+4,
+36
+],
+"giroro the man with seven colored faces": [
+2,
+38
+],
+"giroro the man with seven colored faces fuyuki serve it on frog meet": [
+2,
+38
+],
+"giroro the third of march is ear day": [
+4,
+47
+],
+"giroro the third of march is ear day keroro it s not a woman s fight": [
+4,
+47
+],
+"giroro typhoon invasion operation commences": [
+3,
+24
+],
+"green dwarf back to earth": [
+2,
+1
+],
+"hard to be a swallow": [
+2,
+5
+],
+"hinata aki probably the strongest woman in space": [
+2,
+42
+],
+"hinata house submerge": [
+3,
+40
+],
+"honey i shrunk the frogs": [
+2,
+9
+],
+"hot spring hilarity": [
+1,
+34
+],
+"house of 1000 floors es": [
+2,
+17
+],
+"how to succeed in pekopon conquering without really trying": [
+1,
+49
+],
+"i won t cry with a little help from my friends": [
+2,
+13
+],
+"it had to be ew": [
+2,
+12
+],
+"karara chiroro nagomi 753 san": [
+3,
+32
+],
+"karara chiroro nagomi 753 san keroro it s only one grain left": [
+3,
+32
+],
+"karara taruru receives pekopon": [
+2,
+43
+],
+"kerokero military operation number 100": [
+3,
+50
+],
+"keroro a bold faced fake fairytale the ear s conundrum": [
+3,
+41
+],
+"keroro a certain man s fight": [
+3,
+37
+],
+"keroro a keropper s naughtiness": [
+2,
+48
+],
+"keroro aiming for that shining flow": [
+3,
+13
+],
+"keroro aiming for that shining flow mois a diary about uncle": [
+3,
+13
+],
+"keroro all paths lead to star fruits": [
+3,
+7
+],
+"keroro an extremely sorrowful tale": [
+2,
+45
+],
+"keroro and after all even if everybody becomes": [
+3,
+42
+],
+"keroro and fuyuki another world": [
+4,
+51
+],
+"keroro and natsumi one room": [
+5,
+22
+],
+"keroro and natsumi shelter from the rain": [
+4,
+50
+],
+"keroro assault wettol human": [
+4,
+12
+],
+"keroro attack hint age difference ultra hammer": [
+5,
+33
+],
+"keroro attack hint age difference ultra hammer dororo big change": [
+5,
+33
+],
+"keroro attack the last worker": [
+4,
+48
+],
+"keroro battling our wettol king": [
+3,
+10
+],
+"keroro battling our wettol king natsumi returning home to a wettol king": [
+3,
+10
+],
+"keroro best wishes happy birthday": [
+2,
+36
+],
+"keroro best wishes happy birthday mois mois in wonderland": [
+2,
+36
+],
+"keroro big plan for period restriction": [
+4,
+14
+],
+"keroro big plan for period restriction momoka my limited tanabata": [
+4,
+14
+],
+"keroro black phone investigator 66": [
+5,
+48
+],
+"keroro board robbing": [
+5,
+27
+],
+"keroro board robbing keroro he ro es": [
+5,
+27
+],
+"keroro build a company": [
+5,
+2
+],
+"keroro build a company mother come with cherry blossoms": [
+5,
+2
+],
+"keroro buried treasure special": [
+4,
+28
+],
+"keroro buried treasure special tamama versus tamama": [
+4,
+28
+],
+"keroro butchered hair and the afro ondo": [
+4,
+20
+],
+"keroro butchered hair and the afro ondo dororo mysterious mountain": [
+4,
+20
+],
+"keroro capture crossword": [
+4,
+13
+],
+"keroro capturing a late saturday night s shine": [
+3,
+16
+],
+"keroro caries war 2": [
+5,
+13
+],
+"keroro ceiling walker": [
+5,
+37
+],
+"keroro ceiling walker keroro self consciousness invasion": [
+5,
+37
+],
+"keroro central tokyo s ice age": [
+3,
+38
+],
+"keroro central tokyo s ice age arisa has come": [
+3,
+38
+],
+"keroro chewing gum": [
+5,
+31
+],
+"keroro chewing gum tamama tamama tango": [
+5,
+31
+],
+"keroro cleaning eternally": [
+5,
+36
+],
+"keroro climax card battle": [
+4,
+9
+],
+"keroro climax card battle keroro the targeted platoon": [
+4,
+9
+],
+"keroro compressed invasion": [
+5,
+11
+],
+"keroro compressed invasion fuyuki legendary things in the hinata house": [
+5,
+11
+],
+"keroro countdown to ruin": [
+3,
+1
+],
+"keroro crush wettol robo": [
+4,
+12
+],
+"keroro crush wettol robo keroro assault wettol human": [
+4,
+12
+],
+"keroro dasonu maso again and again and again": [
+3,
+11
+],
+"keroro dive vinyl pool": [
+4,
+21
+],
+"keroro dive vinyl pool fuyuki and natsumi a new day is here": [
+4,
+21
+],
+"keroro doinaka coast returns": [
+3,
+17
+],
+"keroro doinaka coast returns momoka one summer experience": [
+3,
+17
+],
+"keroro don t call me mommy": [
+5,
+43
+],
+"keroro don t call me mommy masayoshi yoshiokadaira that delusion is mine": [
+5,
+43
+],
+"keroro don t look at that": [
+5,
+7
+],
+"keroro don t look at that kogoro vs space superintendant": [
+5,
+7
+],
+"keroro eight men of the wettle king": [
+5,
+10
+],
+"keroro eight men of the wettle king keroro gamma 3 s big wet idea": [
+5,
+10
+],
+"keroro farewell my dear keroro": [
+3,
+1
+],
+"keroro farewell my dear keroro keroro countdown to ruin": [
+3,
+1
+],
+"keroro farewell sergeant keroro": [
+3,
+51
+],
+"keroro fight wakiranger": [
+4,
+33
+],
+"keroro finally prays to god": [
+3,
+25
+],
+"keroro first encounter revisited": [
+6,
+1
+],
+"keroro fishing rice cookies on rainy days": [
+5,
+17
+],
+"keroro fishing rice cookies on rainy days keroro memories and fireworks": [
+5,
+17
+],
+"keroro frequent appearance planet andou s heaven": [
+3,
+49
+],
+"keroro frightening darkness plan": [
+5,
+50
+],
+"keroro frightening darkness plan keroro frightening whiteness plan keroro frightening time stop plan": [
+5,
+50
+],
+"keroro frightening invaders": [
+5,
+12
+],
+"keroro frightening red shoes mission": [
+5,
+18
+],
+"keroro frightening time stop plan": [
+5,
+50
+],
+"keroro frightening whiteness plan": [
+5,
+50
+],
+"keroro fuyuki just us two": [
+2,
+46
+],
+"keroro gamma 3 s big wet idea": [
+5,
+10
+],
+"keroro get out keron bar field": [
+5,
+42
+],
+"keroro give me back my new year": [
+3,
+39
+],
+"keroro give me back my new year giroro let s get working on the pekopon invasion": [
+3,
+39
+],
+"keroro go keroropan": [
+3,
+33
+],
+"keroro graffiti dweller": [
+5,
+39
+],
+"keroro graffiti dweller keroro great tumult through another year": [
+5,
+39
+],
+"keroro great tumult through another year": [
+5,
+39
+],
+"keroro grilled meat without dignity": [
+6,
+2
+],
+"keroro hatsum de without humility": [
+4,
+39
+],
+"keroro hatsum de without humility keroro sechira versus zonira": [
+4,
+39
+],
+"keroro he and lullaby legend": [
+4,
+37
+],
+"keroro he and lullaby legend keroro plastic model king very big charge": [
+4,
+37
+],
+"keroro he ro es": [
+5,
+27
+],
+"keroro i cannot say merry christmas": [
+2,
+39
+],
+"keroro i want to dig holes": [
+4,
+43
+],
+"keroro if you catch a cold it ll be fixed in post production": [
+3,
+31
+],
+"keroro if you catch a cold it ll be fixed in post production fuyuki kururu go to akihabara": [
+3,
+31
+],
+"keroro invade by how to book": [
+5,
+29
+],
+"keroro invasion cherry blossom frontline extreme": [
+4,
+2
+],
+"keroro it s a field trip until you say i m home": [
+3,
+34
+],
+"keroro it s a field trip until you say i m home keroro sukiyaki of love and sorrow": [
+3,
+34
+],
+"keroro it s not a woman s fight": [
+4,
+47
+],
+"keroro it s only one grain left": [
+3,
+32
+],
+"keroro kero eraser": [
+5,
+41
+],
+"keroro keroro show": [
+3,
+35
+],
+"keroro keroro show fuyuki chiruyo kgs returns": [
+3,
+35
+],
+"keroro killed the radio star": [
+1,
+19
+],
+"keroro killer fist of words": [
+5,
+24
+],
+"keroro killer fist of words saburo and kululu silent fight": [
+5,
+24
+],
+"keroro let s go to the movies": [
+5,
+47
+],
+"keroro lord mama s grand rejuvenation": [
+3,
+6
+],
+"keroro lord mama s grand rejuvenation dororo silently running wild on the galaxy express": [
+3,
+6
+],
+"keroro memories and fireworks": [
+5,
+17
+],
+"keroro miracle keroro s father": [
+3,
+40
+],
+"keroro miracle keroro s father hinata house submerge": [
+3,
+40
+],
+"keroro mixed hot springs murder incident": [
+2,
+32
+],
+"keroro mixed hot springs murder incident kururu the most dislikeable guy": [
+2,
+32
+],
+"keroro mobile profit big plan": [
+5,
+3
+],
+"keroro morally spinning sushi": [
+3,
+22
+],
+"keroro morally spinning sushi keroro the dreaded mosquito": [
+3,
+22
+],
+"keroro morning of legends": [
+5,
+35
+],
+"keroro natsumi which way to heroes": [
+3,
+23
+],
+"keroro negative thinking of terror": [
+6,
+2
+],
+"keroro negative thinking of terror keroro grilled meat without dignity": [
+6,
+2
+],
+"keroro new year invasion plans": [
+5,
+40
+],
+"keroro new year invasion plans kogoro scratched helmet": [
+5,
+40
+],
+"keroro nyororo extinction": [
+4,
+10
+],
+"keroro nyororo extinction lavie goings of an honorable bride": [
+4,
+10
+],
+"keroro nyororo vs mecha nyororo": [
+3,
+12
+],
+"keroro nyororo vs mecha nyororo keroro regarding the disposal of the nyobo": [
+3,
+12
+],
+"keroro oh my running away from home is so lonely": [
+2,
+29
+],
+"keroro past victories": [
+4,
+4
+],
+"keroro past victories giroro exclude these memories": [
+4,
+4
+],
+"keroro pekopon s number one gunpla boy": [
+4,
+23
+],
+"keroro plastic model king very big charge": [
+4,
+37
+],
+"keroro platoon a cake is a man s battlefield": [
+4,
+38
+],
+"keroro platoon all members reboot": [
+3,
+27
+],
+"keroro platoon all members reboot garuru platoon everyone fight": [
+3,
+27
+],
+"keroro platoon cut a good tune": [
+4,
+1
+],
+"keroro platoon cut a good tune keroro platoon large resonance": [
+4,
+1
+],
+"keroro platoon eh who am i everyone who": [
+2,
+49
+],
+"keroro platoon large resonance": [
+4,
+1
+],
+"keroro platoon love transcends the sky": [
+2,
+41
+],
+"keroro platoon love transcends the sky momoka vs mois battle clash": [
+2,
+41
+],
+"keroro platoon super battle operation tax return": [
+3,
+37
+],
+"keroro platoon super battle operation tax return keroro a certain man s fight": [
+3,
+37
+],
+"keroro prevent christmas": [
+4,
+38
+],
+"keroro prevent christmas keroro platoon a cake is a man s battlefield": [
+4,
+38
+],
+"keroro protect the mushrooms": [
+2,
+33
+],
+"keroro quite possibly the best medicine ever": [
+3,
+7
+],
+"keroro quite possibly the best medicine ever keroro all paths lead to star fruits": [
+3,
+7
+],
+"keroro regarding the disposal of the nyobo": [
+3,
+12
+],
+"keroro reseting my mind": [
+4,
+45
+],
+"keroro revival the extraordinarily talented dopamine": [
+3,
+14
+],
+"keroro running an election": [
+4,
+25
+],
+"keroro running an election natsumi and giroro the two who can t return": [
+4,
+25
+],
+"keroro sechira versus zonira": [
+4,
+39
+],
+"keroro secret monday vacation": [
+3,
+24
+],
+"keroro secret monday vacation giroro typhoon invasion operation commences": [
+3,
+24
+],
+"keroro self consciousness invasion": [
+5,
+37
+],
+"keroro shurara final brawl": [
+4,
+49
+],
+"keroro special returned gero gero 30 minutes 13 stories": [
+4,
+42
+],
+"keroro substitution of shirts": [
+2,
+34
+],
+"keroro substitution of shirts natsumi turns into a magical girl": [
+2,
+34
+],
+"keroro sukiyaki of love and sorrow": [
+3,
+34
+],
+"keroro thanksgiving s working ways": [
+4,
+33
+],
+"keroro thanksgiving s working ways keroro fight wakiranger": [
+4,
+33
+],
+"keroro that s a lie": [
+5,
+51
+],
+"keroro that s right celebrity resort": [
+5,
+19
+],
+"keroro that treasured summer": [
+3,
+21
+],
+"keroro the battlefield is a merry christmas": [
+5,
+38
+],
+"keroro the best pekoponian suit": [
+5,
+20
+],
+"keroro the big birthday party": [
+4,
+36
+],
+"keroro the dreaded mosquito": [
+3,
+22
+],
+"keroro the incredible keroro": [
+5,
+48
+],
+"keroro the incredible keroro keroro black phone investigator 66": [
+5,
+48
+],
+"keroro the monumental depths of a smile sale": [
+3,
+2
+],
+"keroro the monumental depths of a smile sale momoka the grand cherry blossom viewing love love strategy": [
+3,
+2
+],
+"keroro the mysterious mouse of the fantasy wonderland": [
+3,
+45
+],
+"keroro the new year birth of new keroro": [
+2,
+40
+],
+"keroro the new year birth of new keroro koyuki granny is coming": [
+2,
+40
+],
+"keroro the targeted platoon": [
+4,
+9
+],
+"keroro turns into super hero": [
+2,
+35
+],
+"keroro tv projector big plan": [
+5,
+29
+],
+"keroro tv projector big plan keroro invade by how to book": [
+5,
+29
+],
+"keroro unite keroro robo": [
+4,
+2
+],
+"keroro unite keroro robo keroro invasion cherry blossom frontline extreme": [
+4,
+2
+],
+"keroro uru has come": [
+4,
+46
+],
+"keroro vs natsumi 1": [
+2,
+31
+],
+"keroro war is a huge hustle": [
+4,
+26
+],
+"keroro what is global warming": [
+5,
+15
+],
+"keroro what is global warming sababa devil king of the desert": [
+5,
+15
+],
+"keroro wishes on tanabata": [
+3,
+14
+],
+"keroro wishes on tanabata keroro revival the extraordinarily talented dopamine": [
+3,
+14
+],
+"keroro yamato and kappa": [
+4,
+19
+],
+"kiruru the messenger of destruction": [
+3,
+26
+],
+"kogoro and kobayashi": [
+5,
+46
+],
+"kogoro now i can t tell you": [
+5,
+36
+],
+"kogoro now i can t tell you keroro cleaning eternally": [
+5,
+36
+],
+"kogoro scratched helmet": [
+5,
+40
+],
+"kogoro vs space superintendant": [
+5,
+7
+],
+"koyuki a shinobi pajama party": [
+3,
+8
+],
+"koyuki a shinobi pajama party natsumi the shocking teacher s visit": [
+3,
+8
+],
+"koyuki cherry blossom trouble": [
+6,
+3
+],
+"koyuki granny is coming": [
+2,
+40
+],
+"koyuki historical theme wonderland": [
+3,
+45
+],
+"koyuki historical theme wonderland keroro the mysterious mouse of the fantasy wonderland": [
+3,
+45
+],
+"koyuki i ll stop being a shinobi": [
+5,
+4
+],
+"koyuki training as usual": [
+4,
+11
+],
+"kululu and a puppy": [
+4,
+40
+],
+"kululu excellent sergeant major": [
+5,
+35
+],
+"kululu excellent sergeant major keroro morning of legends": [
+5,
+35
+],
+"kululu i quit": [
+5,
+9
+],
+"kululu i quit pururu nurse in love": [
+5,
+9
+],
+"kululu kululun idol legend": [
+4,
+45
+],
+"kululu kululun idol legend keroro reseting my mind": [
+4,
+45
+],
+"kululu temporary leader": [
+4,
+11
+],
+"kululu temporary leader koyuki training as usual": [
+4,
+11
+],
+"kululu when was he a house sitter": [
+4,
+17
+],
+"kururu saburo the artist s decisive encounter": [
+3,
+9
+],
+"kururu the dvd of curses": [
+3,
+19
+],
+"kururu the dvd of curses natsumi by all means what is this prohibition": [
+3,
+19
+],
+"kururu the most dislikeable guy": [
+2,
+32
+],
+"kururu the sergeant major of curry": [
+3,
+15
+],
+"lavie goings of an honorable bride": [
+4,
+10
+],
+"lazy days and mondays always get me down": [
+1,
+48
+],
+"let the games impend": [
+1,
+26
+],
+"lose the boss": [
+1,
+22
+],
+"lost action hero": [
+1,
+24
+],
+"lost in transportation": [
+1,
+31
+],
+"love in the time of color tv": [
+2,
+15
+],
+"masayoshi yoshiokadaira that delusion is mine": [
+5,
+43
+],
+"me myself and i m mean": [
+2,
+24
+],
+"meet the sergeant": [
+1,
+1
+],
+"meruru postal ser vice": [
+5,
+23
+],
+"meruru postal ser vice fuyuki a break in the parking area": [
+5,
+23
+],
+"mois a diary about uncle": [
+3,
+13
+],
+"mois lipstick slapstick": [
+5,
+42
+],
+"mois lipstick slapstick keroro get out keron bar field": [
+5,
+42
+],
+"mois mois in wonderland": [
+2,
+36
+],
+"momoka an ultimate enemy is a difficult one to read": [
+2,
+46
+],
+"momoka an ultimate enemy is a difficult one to read keroro fuyuki just us two": [
+2,
+46
+],
+"momoka and the ghost the hinata family s phantom": [
+4,
+24
+],
+"momoka big operation love savings": [
+5,
+25
+],
+"momoka big operation love savings zeroro i finally found kikaka": [
+5,
+25
+],
+"momoka decision on sunday": [
+5,
+16
+],
+"momoka decision on sunday giroro decision on sunday": [
+5,
+16
+],
+"momoka my limited tanabata": [
+4,
+14
+],
+"momoka one summer experience": [
+3,
+17
+],
+"momoka reclaim tomorrow": [
+5,
+8
+],
+"momoka the grand cherry blossom viewing love love strategy": [
+3,
+2
+],
+"momoka the grand running away from home strategy": [
+2,
+47
+],
+"momoka the grand running away from home strategy dororo koyuki an encounter to remember": [
+2,
+47
+],
+"momoka the greatest mother s day": [
+4,
+6
+],
+"momoka three legged race": [
+4,
+27
+],
+"momoka unformed girl of an isolated island": [
+5,
+18
+],
+"momoka unformed girl of an isolated island keroro frightening red shoes mission": [
+5,
+18
+],
+"momoka vs mois battle clash": [
+2,
+41
+],
+"momoka want to eat lunch in space": [
+2,
+33
+],
+"momoka want to eat lunch in space keroro protect the mushrooms": [
+2,
+33
+],
+"more peach summer snow the decisive valentine struggle": [
+2,
+45
+],
+"more peach summer snow the decisive valentine struggle keroro an extremely sorrowful tale": [
+2,
+45
+],
+"mother come with cherry blossoms": [
+5,
+2
+],
+"musha kero volume 1 legendary hero": [
+5,
+6
+],
+"musha kero volume 3 big explosion close call for princess momo": [
+5,
+26
+],
+"musha kero volume 4 go west musha kero platoon": [
+5,
+32
+],
+"musha kero volume 5 keronian of the hidden fortress": [
+5,
+44
+],
+"musha kero volume 6 the revived hero": [
+5,
+45
+],
+"musha kero volume two outburst of laughter crushing comedian war": [
+5,
+14
+],
+"mushishi search for the insects": [
+4,
+27
+],
+"mushishi search for the insects momoka three legged race": [
+4,
+27
+],
+"my goodness my guinness record": [
+2,
+23
+],
+"my snowballs give me redbulls": [
+2,
+7
+],
+"nastumi nacchi the good dog": [
+2,
+48
+],
+"nastumi nacchi the good dog keroro a keropper s naughtiness": [
+2,
+48
+],
+"natsumi and giroro the two who can t return": [
+4,
+25
+],
+"natsumi and momoka obligation chocolate excluded": [
+4,
+44
+],
+"natsumi by all means what is this prohibition": [
+3,
+19
+],
+"natsumi delves into the secret basement": [
+2,
+42
+],
+"natsumi delves into the secret basement hinata aki probably the strongest woman in space": [
+2,
+42
+],
+"natsumi disturbance after school": [
+5,
+5
+],
+"natsumi disturbance after school aki children s day": [
+5,
+5
+],
+"natsumi fuyuki stay with the devilish hinata family": [
+2,
+35
+],
+"natsumi fuyuki stay with the devilish hinata family keroro turns into super hero": [
+2,
+35
+],
+"natsumi giroro separates rescue mission till death": [
+2,
+44
+],
+"natsumi i said": [
+4,
+41
+],
+"natsumi is it a love triangle": [
+5,
+34
+],
+"natsumi is it a love triangle pururu big marriage meeting plan": [
+5,
+34
+],
+"natsumi my bluebird": [
+3,
+29
+],
+"natsumi returning home to a wettol king": [
+3,
+10
+],
+"natsumi romeo and juliet": [
+4,
+30
+],
+"natsumi the dreaded health inspection": [
+3,
+4
+],
+"natsumi the dreaded health inspection fuyuki natsumi the grand sibling war": [
+3,
+4
+],
+"natsumi the shocking teacher s visit": [
+3,
+8
+],
+"natsumi today s fortune telling": [
+4,
+3
+],
+"natsumi turns into a magical girl": [
+2,
+34
+],
+"no more mr nice frogs": [
+1,
+50
+],
+"nuii don t ever leave me": [
+4,
+34
+],
+"one potato two potato sweet potato amore": [
+1,
+38
+],
+"paul a deacon s one minute": [
+3,
+44
+],
+"paul a deacon s one minute giroro rhythm and pace": [
+3,
+44
+],
+"pop tartled": [
+1,
+12
+],
+"pururu a chief medic s safeguard": [
+4,
+3
+],
+"pururu a chief medic s safeguard natsumi today s fortune telling": [
+4,
+3
+],
+"pururu and chiruyo secret friends": [
+4,
+16
+],
+"pururu big marriage meeting plan": [
+5,
+34
+],
+"pururu nurse in love": [
+5,
+9
+],
+"putata and mekeke overzealous killers": [
+4,
+7
+],
+"remembered darkness": [
+3,
+43
+],
+"return to the wet hot beaches": [
+2,
+18
+],
+"robo kogoro": [
+4,
+50
+],
+"robo kogoro keroro and natsumi shelter from the rain": [
+4,
+50
+],
+"robobo big mechanized operation": [
+4,
+31
+],
+"robobo big mechanized operation tamama it s a notebook": [
+4,
+31
+],
+"sababa devil king of the desert": [
+5,
+15
+],
+"saburo and kululu silent fight": [
+5,
+24
+],
+"sergeant frog versus the cavitians of cavity 9": [
+1,
+10
+],
+"should i spa or should i go now": [
+1,
+27
+],
+"some like it scorching and miserable": [
+1,
+21
+],
+"springtime for hitters": [
+1,
+43
+],
+"storefront shinobi": [
+1,
+37
+],
+"take another little piece of my art now baby": [
+2,
+11
+],
+"tamama and the turtle": [
+3,
+20
+],
+"tamama beautiful dive": [
+5,
+20
+],
+"tamama beautiful dive keroro the best pekoponian suit": [
+5,
+20
+],
+"tamama it s a notebook": [
+4,
+31
+],
+"tamama monopoly a time for adults": [
+3,
+5
+],
+"tamama monopoly a time for adults fuyuki momoka the island of doctor kururu": [
+3,
+5
+],
+"tamama tamama tango": [
+5,
+31
+],
+"tamama to rebel is regrettable": [
+4,
+17
+],
+"tamama to rebel is regrettable kululu when was he a house sitter": [
+4,
+17
+],
+"tamama versus tamama": [
+4,
+28
+],
+"the backup planet": [
+2,
+20
+],
+"the birthday the earth stood still": [
+1,
+35
+],
+"the clone wars the unsucky version": [
+1,
+23
+],
+"the dark momoka saga": [
+1,
+15
+],
+"the day the gundam cried": [
+1,
+5
+],
+"the epsiode we wanted to call tiny toons or animaniacs but those were already taken": [
+1,
+33
+],
+"the house that trash built": [
+2,
+8
+],
+"the keroro platoon pekopon impending destruction of a loved planet": [
+2,
+51
+],
+"the keroro platoon the day pekopon stood still": [
+2,
+50
+],
+"the keroro platoon the sincerity that you showed me": [
+2,
+52
+],
+"the red string theory": [
+2,
+26
+],
+"the silence of the plans": [
+1,
+14
+],
+"the space frog who stole christmas": [
+1,
+39
+],
+"to the moon palace": [
+2,
+25
+],
+"toilet now we strike": [
+4,
+40
+],
+"toilet now we strike kululu and a puppy": [
+4,
+40
+],
+"twin at all costs": [
+1,
+16
+],
+"urere king of the trains": [
+4,
+15
+],
+"urere king of the trains giroro beautiful girl and the liquid keronian": [
+4,
+15
+],
+"urere the salesman invader": [
+3,
+42
+],
+"urere the salesman invader keroro and after all even if everybody becomes": [
+3,
+42
+],
+"v for valentinedetta": [
+1,
+45
+],
+"very superstitious writings on the rock stone thing": [
+2,
+10
+],
+"viper i hardly knew her": [
+1,
+13
+],
+"viper rash": [
+2,
+6
+],
+"visiting grandma hinata s house": [
+3,
+20
+],
+"visiting grandma hinata s house tamama and the turtle": [
+3,
+20
+],
+"war and pc": [
+2,
+19
+],
+"war of the world s cup": [
+1,
+42
+],
+"we don t needs no education": [
+1,
+40
+],
+"wet hot beaches": [
+1,
+18
+],
+"zeroro i finally found kikaka": [
+5,
+25
+],
+"zeroro multiplying": [
+4,
+43
+],
+"zeroro multiplying keroro i want to dig holes": [
+4,
+43
 ]
 },
 "14116": {
@@ -179721,6 +182172,7 @@
 "sealab 2021": 7366,
 "serial experiments lain": 1938,
 "sgt. bilko": null,
+"sgt. frog": 13389,
 "shin chan": 29247,
 "silverhawks": 4485,
 "slayers": 6338,
