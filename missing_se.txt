@@ -1,18 +1,18 @@
 # ============================================================
-# RUN STATUS  (2026-12-12 17:44 UTC)
+# RUN STATUS  (2026-12-13 17:01 UTC)
 #   SIMKL resolver   : ON — 0 extra S/E this run
 #   OMDb descriptions: ON
-#   descriptions     : 904 episode-specific, 12 fixed show-blurb, 90 generic, 4 none (see generic_desc.txt)
+#   descriptions     : 912 episode-specific, 12 fixed show-blurb, 86 generic, 4 none (see generic_desc.txt)
 #   TAM index        : loaded
-#   S/E by name      : 568  (manual pins: 4)
-#   S/E by absolute  : 6
-#   S/E + desc / TAM : 18  (name+S/E+synopsis taken straight from TAM)
-#   master map       : 36  (S/E from your hand-verified sheet)
-#   episode guide    : 159  (authoritative IMDb/TMDB/wiki guide, keyed by absolute #)
-#   abs-resolve Snick: 86  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
-#   repeat-fill      : 0  (re-airings backfilled from a named sibling by episodeNumber)
-#   names from TAM   : 272
-#   S/E withheld     : 53  (listed below)
+#   S/E by name      : 595  (manual pins: 2)
+#   S/E by absolute  : 8
+#   S/E + desc / TAM : 21  (name+S/E+synopsis taken straight from TAM)
+#   master map       : 39  (S/E from your hand-verified sheet)
+#   episode guide    : 146  (authoritative IMDb/TMDB/wiki guide, keyed by absolute #)
+#   abs-resolve Snick: 87  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
+#   repeat-fill      : 2  (re-airings backfilled from a named sibling by episodeNumber)
+#   names from TAM   : 271
+#   S/E withheld     : 54  (listed below)
 # ============================================================
 # NEEDS S/E: we have the correct episode NAME (from the feed or
 # TAM) + description, but couldn't confidently resolve a season/
@@ -22,23 +22,23 @@
 # The trailing  epNum=  is the feed episodeNumber (blank = the API
 # gave none, so a guide can't key on it).
 # ============================================================
-    ("Captain America", "Doorway to Doom, When the Commissar Commands, Duel Or Die"): (, ),   # epNum=10
+    ("2 Stupid Dogs", "Doctor O."): (, ),   # epNum=5
     ("Dragon Ball", "Final Match: Goku vs. Tien"): (, ),   # epNum=97
     ("Fantastic Four", "Rama-Tut"): (, ),   # epNum=18
     ("GaoGaiGar", "Cain's Legacy"): (, ),   # epNum=13
+    ("Harvey Birdman", "X, the Eliminator"): (, ),   # epNum=9
     ("Home Movies", "Director's Cut (Franz Kafka)"): (, ),   # epNum=6
     ("Home Movies", "Yoko (aka We'll Always Have Tuesday)"): (, ),   # epNum=5
     ("Initial D: First Stage", "Full Throttle! Downhill Battle"): (, ),   # epNum=43
     ("Initial D: First Stage", "The Strongest Man of the Todo School"): (, ),   # epNum=44
-    ("Lupin the Third: Part II", "Alter-Ego Maniac"): (, ),   # epNum=57
     ("Lupin the Third: Part II", "Gettin' Jigen with It"): (, ),   # epNum=58
+    ("Lupin the Third: Part II", "Holy Cow"): (, ),   # epNum=60
     ("Lupin the Third: Part II", "Madame Prefers Them Hand-Dipped"): (, ),   # epNum=59
-    ("Ranma ½", "Two, Too Violent Girls: Ling-Ling & Lung-Lung"): (, ),   # epNum=58
     ("Sailor Moon", "An Artful Attack"): (, ),   # epNum=24
     ("Sailor Moon", "Grandpa's Follies"): (, ),   # epNum=26
-    ("Sailor Moon", "Mercury's Mental Match"): (, ),   # epNum=23
-    ("Sailor Moon", "The Power of Friendship"): (, ),   # epNum=22
+    ("Sailor Moon", "Kitty Chaos"): (, ),   # epNum=27
     ("Sailor Moon", "Too Many Girlfriends"): (, ),   # epNum=25
+    ("Sailor Moon", "Tuxedo Melvin"): (, ),   # epNum=28
     ("Slayers", "MONEY! Crush Those Bounty Hunters!"): (, ),   # epNum=13
+    ("Voltron", "It'll Be a Cold Day"): (, ),   # epNum=21
     ("Voltron", "Pidge's Home Planet"): (, ),   # epNum=20
-    ("Voltron", "The Buried Castle"): (, ),   # epNum=19

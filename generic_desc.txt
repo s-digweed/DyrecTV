@@ -1,8 +1,8 @@
 # ============================================================
-# DESCRIPTION REPORT  (2026-12-12 17:44 UTC)
-#   episode-specific: 904
+# DESCRIPTION REPORT  (2026-12-13 17:01 UTC)
+#   episode-specific: 912
 #   fixed show-blurb: 12  (hand-supplied, intentional)
-#   generic (blurb) : 90
+#   generic (blurb) : 86
 #   none            : 4
 # These programmes do NOT have an episode-specific description.
 # Reason is given after each line, with the feed episodeNumber
@@ -10,11 +10,12 @@
 # DESC_OVERRIDE (titles / sub-titles / S-E stay untouched):
 #   ("<show>", "<episode>"): "the real episode description",
 # ============================================================
+    ("2 Stupid Dogs", "Doctor O."): "",   # epNum=5  no S/E resolved -> show-level blurb
     ("A Flintstone Family Christmas", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Allegra's Window", "Small Is Beautiful"): "",   # epNum=4  S/E set but no DB/OMDb/TAM episode overview
+    ("Allegra's Window", "The Imaginary Zoo"): "",   # epNum=5  S/E set but no DB/OMDb/TAM episode overview
     ("Animaniacs Christmas Special", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("Beavis And Butthead Do America", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
-    ("Captain America", "Doorway to Doom, When the Commissar Commands, Duel Or Die"): "",   # epNum=10  no S/E resolved -> show-level blurb
     ("Dragon Ball", "Final Match: Goku vs. Tien"): "",   # epNum=97  no S/E resolved -> show-level blurb
     ("Family Double Dare", "Episode 23"): "",   # epNum=75  S/E set but no DB/OMDb/TAM episode overview
     ("Fantastic Four", "Rama-Tut"): "",   # epNum=18  no S/E resolved -> show-level blurb
@@ -24,6 +25,7 @@
     ("Ghost in the Shell", "C: Left-Behind Trace - ERASER"): "",   # epNum=21  no S/E resolved -> show-level blurb
     ("Ghost in the Shell", "C: Vanished Medication - RE-VIEW"): "",   # epNum=20  no S/E resolved -> show-level blurb
     ("Ghost in the Shell", "SA: Embraced by a Disguised Net - CAPTIVATED"): "",   # epNum=19  no S/E resolved -> show-level blurb
+    ("Harvey Birdman", "X, the Eliminator"): "",   # epNum=9  no S/E resolved -> show-level blurb
     ("Home Movies", "Director's Cut (Franz Kafka)"): "",   # epNum=6  no S/E resolved -> show-level blurb
     ("Home Movies", "Yoko (aka We'll Always Have Tuesday)"): "",   # epNum=5  no S/E resolved -> show-level blurb
     ("Initial D: First Stage", "Full Throttle! Downhill Battle"): "",   # epNum=43  no S/E resolved -> show-level blurb
@@ -31,18 +33,15 @@
     ("Interstella 5555: The 5tory of the 5ecret 5tar 5ystem (2003)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Jingle All the Way (1996)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Johnny Bravo", "Third Dork From the Sun"): "",   # epNum=149  S/E set but no DB/OMDb/TAM episode overview
-    ("Lupin the Third: Part II", "Alter-Ego Maniac"): "",   # epNum=57  no S/E resolved -> show-level blurb
     ("Lupin the Third: Part II", "Gettin' Jigen with It"): "",   # epNum=58  no S/E resolved -> show-level blurb
+    ("Lupin the Third: Part II", "Holy Cow"): "",   # epNum=60  no S/E resolved -> show-level blurb
     ("Lupin the Third: Part II", "Madame Prefers Them Hand-Dipped"): "",   # epNum=59  no S/E resolved -> show-level blurb
     ("Pokemon The First Movie", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
-    ("Ranma ½", "Two, Too Violent Girls: Ling-Ling & Lung-Lung"): "",   # epNum=58  no S/E resolved -> show-level blurb
-    ("Sailor Moon", "An Artful Attack"): "",   # epNum=24  no S/E resolved -> show-level blurb
     ("Sailor Moon", "Grandpa's Follies"): "",   # epNum=26  no S/E resolved -> show-level blurb
-    ("Sailor Moon", "Mercury's Mental Match"): "",   # epNum=23  no S/E resolved -> show-level blurb
-    ("Sailor Moon", "The Power of Friendship"): "",   # epNum=22  no S/E resolved -> show-level blurb
+    ("Sailor Moon", "Kitty Chaos"): "",   # epNum=27  no S/E resolved -> show-level blurb
     ("Sailor Moon", "Too Many Girlfriends"): "",   # epNum=25  no S/E resolved -> show-level blurb
+    ("Sailor Moon", "Tuxedo Melvin"): "",   # epNum=28  no S/E resolved -> show-level blurb
     ("Slayers", "MONEY! Crush Those Bounty Hunters!"): "",   # epNum=13  no S/E resolved -> show-level blurb
+    ("Voltron", "It'll Be a Cold Day"): "",   # epNum=21  no S/E resolved -> show-level blurb
     ("Voltron", "Pidge's Home Planet"): "",   # epNum=20  no S/E resolved -> show-level blurb
-    ("Voltron", "The Buried Castle"): "",   # epNum=19  no S/E resolved -> show-level blurb
     ("What Would You Do? (1991)", "Driving a Monster Truck"): "",   # epNum=17  S/E set but no DB/OMDb/TAM episode overview
-    ("What Would You Do? (1991)", "Marc Goes Down the Pie Slide"): "",   # epNum=16  S/E set but no DB/OMDb/TAM episode overview
