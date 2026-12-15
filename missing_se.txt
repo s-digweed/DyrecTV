@@ -1,5 +1,5 @@
 # ============================================================
-# RUN STATUS  (2026-12-15 22:33 UTC)
+# RUN STATUS  (2026-12-15 22:38 UTC)
 #   SIMKL resolver   : ON — 0 extra S/E this run
 #   OMDb descriptions: ON
 #   descriptions     : 1010 episode-specific, 7 fixed show-blurb, 90 generic, 22 none (see generic_desc.txt)
