@@ -1,18 +1,18 @@
 # ============================================================
-# RUN STATUS  (2026-12-14 18:31 UTC)
+# RUN STATUS  (2026-12-15 22:33 UTC)
 #   SIMKL resolver   : ON — 0 extra S/E this run
 #   OMDb descriptions: ON
-#   descriptions     : 901 episode-specific, 10 fixed show-blurb, 92 generic, 20 none (see generic_desc.txt)
+#   descriptions     : 1010 episode-specific, 7 fixed show-blurb, 90 generic, 22 none (see generic_desc.txt)
 #   TAM index        : loaded
-#   S/E by name      : 601  (manual pins: 2)
-#   S/E by absolute  : 10
-#   S/E + desc / TAM : 27  (name+S/E+synopsis taken straight from TAM)
-#   master map       : 40  (S/E from your hand-verified sheet)
-#   episode guide    : 136  (authoritative IMDb/TMDB/wiki guide, keyed by absolute #)
+#   S/E by name      : 646  (manual pins: 0)
+#   S/E by absolute  : 14
+#   S/E + desc / TAM : 29  (name+S/E+synopsis taken straight from TAM)
+#   master map       : 48  (S/E from your hand-verified sheet)
+#   episode guide    : 164  (authoritative IMDb/TMDB/wiki guide, keyed by absolute #)
 #   abs-resolve Snick: 88  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
-#   repeat-fill      : 2  (re-airings backfilled from a named sibling by episodeNumber)
-#   names from TAM   : 280
-#   S/E withheld     : 57  (listed below)
+#   repeat-fill      : 0  (re-airings backfilled from a named sibling by episodeNumber)
+#   names from TAM   : 317
+#   S/E withheld     : 59  (listed below)
 # ============================================================
 # NEEDS S/E: we have the correct episode NAME (from the feed or
 # TAM) + description, but couldn't confidently resolve a season/
@@ -23,20 +23,21 @@
 # gave none, so a guide can't key on it).
 # ============================================================
     ("2 Stupid Dogs", "Doctor O."): (, ),   # epNum=5
+    ("Beast Machines", "Endgame, Part. III: Seeds of the Future (Finale)"): (, ),   # epNum=26
     ("Blue Submarine No. 6", "Minasoko (Finale)"): (, ),   # epNum=4
     ("Dragon Ball", "Final Match: Goku vs. Tien"): (, ),   # epNum=97
-    ("GaoGaiGar", "Cain's Legacy"): (, ),   # epNum=13
+    ("GaoGaiGar", "The Mist-Summoning Valley"): (, ),   # epNum=14
     ("Harvey Birdman", "X, the Eliminator"): (, ),   # epNum=9
     ("Home Movies", "Director's Cut (Franz Kafka)"): (, ),   # epNum=6
-    ("Home Movies", "Yoko (aka We'll Always Have Tuesday)"): (, ),   # epNum=5
-    ("Initial D: First Stage", "The Strongest Man of the Todo School"): (, ),   # epNum=44
+    ("Iron Man", "My Life For Yours, The Black Knight's Gambit, Menace of the Monster"): (, ),   # epNum=11
+    ("Lupin the Third: Part II", "Church of the Poison Mind"): (, ),   # epNum=62
     ("Lupin the Third: Part II", "Gettin' Jigen with It"): (, ),   # epNum=58
     ("Lupin the Third: Part II", "Holy Cow"): (, ),   # epNum=60
     ("Lupin the Third: Part II", "Madame Prefers Them Hand-Dipped"): (, ),   # epNum=59
     ("Lupin the Third: Part II", "The Yam Is Mightier Than the Sword"): (, ),   # epNum=61
+    ("Ranma ½", "Ukyo's Skirt! The Great Girly-Girl Gambit"): (, ),   # epNum=63
     ("Sailor Moon", "A Crystal Clear Destiny"): (, ),   # epNum=30
-    ("Sailor Moon", "Grandpa's Follies"): (, ),   # epNum=26
-    ("Sailor Moon", "Kitty Chaos"): (, ),   # epNum=27
+    ("Sailor Moon", "A Reluctant Princess"): (, ),   # epNum=31
     ("Sailor Moon", "Sailor V Makes the Scene"): (, ),   # epNum=29
     ("Sailor Moon", "Tuxedo Melvin"): (, ),   # epNum=28
     ("Slayers", "MONEY! Crush Those Bounty Hunters!"): (, ),   # epNum=13
