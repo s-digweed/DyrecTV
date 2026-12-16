@@ -842,11 +842,162 @@
     <title lang="en">We're currently OFFLINE right now.</title>
     <desc lang="en">Yub Network is the place where pretty much everything comes together, from animated favorites to family game shows, alongside a few other classics! There's always something for everyone in the family.</desc>
   </programme>
-  <programme start="20261219120000 +0000" stop="20261220000000 +0000" channel="YubNetwork">
+  <programme start="20261219120000 +0000" stop="20261219193000 +0000" channel="YubNetwork">
     <title lang="en">We're currently OFFLINE right now.</title>
     <desc lang="en">Yub Network is the place where pretty much everything comes together, from animated favorites to family game shows, alongside a few other classics! There's always something for everyone in the family.</desc>
   </programme>
-  <programme start="20261220000000 +0000" stop="20261220120000 +0000" channel="YubNetwork">
+  <programme start="20261219193000 +0000" stop="20261219203000 +0000" channel="YubNetwork">
+    <title lang="en">Atomic Betty</title>
+    <sub-title lang="en">The No-L Nine</sub-title>
+    <desc lang="en">Seemingly ordinary Betty Barrett lives a double life as she fights crime with the help of a loud-mouthed alien and a know-it-all robot, protecting the galaxy from the evil clutches of Maximus IQ.</desc>
+    <episode-num system="onscreen">S02 E08</episode-num>
+    <episode-num system="xmltv_ns">1.7.</episode-num>
+    <rating>
+      <value>TV-Y7</value>
+    </rating>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Action &amp; Adventure</category>
+    <category lang="en">Sci-Fi &amp; Fantasy</category>
+    <category lang="en">Kids</category>
+    <icon src="https://image.tmdb.org/t/p/original/gIuSbqPn0WRZauuYS1ij6kObZCk.jpg" />
+  </programme>
+  <programme start="20261219203000 +0000" stop="20261219210000 +0000" channel="YubNetwork">
+    <title lang="en">My Little Pony: Friendship Is Magic</title>
+    <sub-title lang="en">Winter Wrap Up</sub-title>
+    <desc lang="en">As winter comes to its scheduled end, Ponyville prepares for the annual cleanup to make way for spring. Twilight Sparkle wants to help, even without her magic (to respect Ponyville's traditions), but she may find it difficult to find her place.</desc>
+    <episode-num system="onscreen">S01 E11</episode-num>
+    <episode-num system="xmltv_ns">0.10.</episode-num>
+    <rating>
+      <value>TV-Y</value>
+    </rating>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Sci-Fi &amp; Fantasy</category>
+    <category lang="en">Kids</category>
+    <icon src="https://image.tmdb.org/t/p/original/uvCchgn7uUUE2MJfhzg39M4RaZW.jpg" />
+  </programme>
+  <programme start="20261219210000 +0000" stop="20261219213000 +0000" channel="YubNetwork">
+    <title lang="en">What's with Andy?</title>
+    <sub-title lang="en">Merry Chaos</sub-title>
+    <desc lang="en">When Andy's design for a Christmas float is stolen by Lik and Leech, he decides to disrupt the parade.</desc>
+    <episode-num system="onscreen">S01 E18</episode-num>
+    <episode-num system="xmltv_ns">0.17.</episode-num>
+    <rating>
+      <value>TV-Y7</value>
+    </rating>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Kids</category>
+    <icon src="https://static.wikia.nocookie.net/international-entertainment-project/images/d/d3/What%27s_with_Andy%3F_-_poster.jpg/revision/latest?cb=20221210163848" />
+  </programme>
+  <programme start="20261219213000 +0000" stop="20261219220000 +0000" channel="YubNetwork">
+    <title lang="en">Dan Vs.</title>
+    <sub-title lang="en">The Mall Santa</sub-title>
+    <desc lang="en">When Dan and Chris land jobs at the mall's Christmas display, Dan vows revenge on a curmudgeonly Mall Santa who despises Christmas. Meanwhile, Elise is assigned by the secret agency to take down the assassin under the codename of "The Snowman".</desc>
+    <episode-num system="onscreen">S02 E02</episode-num>
+    <episode-num system="xmltv_ns">1.1.</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Family</category>
+    <icon src="https://image.tmdb.org/t/p/original/wdoklBmmKaP8LtlBWvtDeihlLlD.jpg" />
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261219223000 +0000" channel="YubNetwork">
+    <title lang="en">Batman: The Animated Series</title>
+    <sub-title lang="en">Christmas with the Joker</sub-title>
+    <desc lang="en">The Joker kidnaps three prominent citizens during Christmas and challenges Batman to find him before midnight.</desc>
+    <episode-num system="onscreen">S01 E38</episode-num>
+    <episode-num system="xmltv_ns">0.37.</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <category lang="en">Series</category>
+    <category lang="en">Action &amp; Adventure</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery</category>
+    <icon src="https://image.tmdb.org/t/p/original/lBomQFW1vlm1yUYMNSbFZ45R4Ox.jpg" />
+  </programme>
+  <programme start="20261219223000 +0000" stop="20261219230000 +0000" channel="YubNetwork">
+    <title lang="en">Frosty the Snowman (1969)</title>
+    <desc lang="en">A discarded silk top-hat becomes the focus of a struggle between a washed-up stage magician and a group of schoolchildren, after it magically brings a snowman to life. Realizing that newly-living Frosty will melt in spring unless he takes refuge in a colder climate, the magic snowman and Karen, a young girl whom he befriends, stow away on a freight train headed for the North Pole. Little do they know that the magician is following them, and he wants his hat back!</desc>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <category lang="en">Animation</category>
+    <category lang="en">Family</category>
+    <icon src="https://image.tmdb.org/t/p/original/zxYvNEtyCdKRKINXZV1sMry30V5.jpg" />
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261220000000 +0000" channel="YubNetwork">
+    <title lang="en">Olive, the Other Reindeer (1999)</title>
+    <desc lang="en">After mis-hearing a radio broadcast about Santa canceling his Christmas trip due to an injured reindeer, Olive the dog decides to travel to the North Pole and volunteer to be a replacement. Unfortunately, Olive must deal with an evil postman who's tired of handling all the extra Christmas mail. Will Martini the penguin be able to help Olive realize her dream?</desc>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <category lang="en">Animation</category>
+    <category lang="en">Family</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://image.tmdb.org/t/p/original/utTSbxaQImY5HhcqB1FdQsXoR5u.jpg" />
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220010000 +0000" channel="YubNetwork">
+    <title lang="en">Family Game Night</title>
+    <sub-title lang="en">Christmas Special</sub-title>
+    <desc lang="en">Family Game Night is a television series based on Hasbro's family of board games and EA's video game franchise of the same name. The show is hosted by Todd Newton. Burton Richardson announced for the first two seasons, until he was replaced by Stacey J. Aswad for the third season, and then Andrew Kishino beginning in the fourth season. The 60-minute program debuted on October 10, 2010 on the new channel, The Hub, formerly Discovery Kids; it was previewed on October 9, 2010 on its sister channel, TLC. Each season will contain 30 episodes. Season two premiered on Friday, September 2, 2011, and new games were added. The games added to the second season included Cranium Brain Breaks, Green Scream, Ratuki Go-Round, Simon Flash, Operation Sam Dunk, Trouble Pop Quiz, and Spelling Bee. / On June 19, 2012 Family Game Night was renewed for a third season by The Hub, which premiered on September 23, 2012.</desc>
+    <episode-num system="onscreen">S02 E28</episode-num>
+    <episode-num system="xmltv_ns">1.27.</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <category lang="en">Series</category>
+    <category lang="en">Game Show</category>
+    <category lang="en">Family</category>
+    <icon src="https://m.media-amazon.com/images/M/MV5BYWY2OTdmNTgtMDFhYS00OTFjLWE1YTItYTk0YTkwODM2NzczXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" />
+  </programme>
+  <programme start="20261220010000 +0000" stop="20261220030000 +0000" channel="YubNetwork">
+    <title lang="en">Home Alone (1990)</title>
+    <desc lang="en">Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.</desc>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <category lang="en">Comedy</category>
+    <category lang="en">Family</category>
+    <icon src="https://image.tmdb.org/t/p/original/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg" />
+  </programme>
+  <programme start="20261220030000 +0000" stop="20261220033000 +0000" channel="YubNetwork">
+    <title lang="en">Step by Step</title>
+    <sub-title lang="en">Christmas Story</sub-title>
+    <desc lang="en">After Carol presents an idea of exchanging fewer gifts, Frank announces he gets a 20% discount at Hartman's Toy Store because of his remodeling work there. Both believe one has picked up Brendan's train set and therefore, neither does. When they realize this on Christmas eve, they use Frank's key to get into the toy store and are leaving money in the register when Deputy Barney Feif notices them. They are taken to jail where they are detained. After the kids open all their presents without knowing where their parents were, Cody points out that Christmas should be about joy and loved ones. The kids realize their mistake, get concerned, and find out their parents are in jail. They bring food and caroling to the jail. Deputy Feif lets them out and they all go back home to celebrate Christmas, even Barney.</desc>
+    <episode-num system="onscreen">S03 E11</episode-num>
+    <episode-num system="xmltv_ns">2.10.</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Family</category>
+    <icon src="https://image.tmdb.org/t/p/original/4XMxYOxNvxEkfxUKhs8AoGBQiVD.jpg" />
+  </programme>
+  <programme start="20261220033000 +0000" stop="20261220040000 +0000" channel="YubNetwork">
+    <title lang="en">Happy Days</title>
+    <sub-title lang="en">Guess Who's Coming to Christmas</sub-title>
+    <desc lang="en">Howard wants Christmas Eve to only include the family, but Richie discovers that Fonzie will be all alone.</desc>
+    <episode-num system="onscreen">S02 E11</episode-num>
+    <episode-num system="xmltv_ns">1.10.</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://image.tmdb.org/t/p/original/sepIwNPCEhkKvFOQSjXK6tekkjR.jpg" />
+    <new />
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220120000 +0000" channel="YubNetwork">
     <title lang="en">We're currently OFFLINE right now.</title>
     <desc lang="en">Yub Network is the place where pretty much everything comes together, from animated favorites to family game shows, alongside a few other classics! There's always something for everyone in the family.</desc>
   </programme>
