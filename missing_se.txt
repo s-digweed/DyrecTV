@@ -1,17 +1,17 @@
 # ============================================================
-# RUN STATUS  (2026-12-16 13:58 UTC)
+# RUN STATUS  (2026-12-17 09:16 UTC)
 #   SIMKL resolver   : ON — 0 extra S/E this run
 #   OMDb descriptions: ON
-#   descriptions     : 1016 episode-specific, 12 fixed show-blurb, 77 generic, 22 none (see generic_desc.txt)
+#   descriptions     : 912 episode-specific, 16 fixed show-blurb, 81 generic, 20 none (see generic_desc.txt)
 #   TAM index        : loaded
-#   S/E by name      : 643  (manual pins: 0)
-#   S/E by absolute  : 15
-#   S/E + desc / TAM : 29  (name+S/E+synopsis taken straight from TAM)
-#   master map       : 44  (S/E from your hand-verified sheet)
-#   episode guide    : 171  (authoritative IMDb/TMDB/wiki guide, keyed by absolute #)
-#   abs-resolve Snick: 82  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
-#   repeat-fill      : 0  (re-airings backfilled from a named sibling by episodeNumber)
-#   names from TAM   : 320
+#   S/E by name      : 532  (manual pins: 0)
+#   S/E by absolute  : 12
+#   S/E + desc / TAM : 27  (name+S/E+synopsis taken straight from TAM)
+#   master map       : 34  (S/E from your hand-verified sheet)
+#   episode guide    : 158  (authoritative IMDb/TMDB/wiki guide, keyed by absolute #)
+#   abs-resolve Snick: 111  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
+#   repeat-fill      : 6  (re-airings backfilled from a named sibling by episodeNumber)
+#   names from TAM   : 234
 #   S/E withheld     : 37  (listed below)
 # ============================================================
 # NEEDS S/E: we have the correct episode NAME (from the feed or
@@ -27,15 +27,14 @@
     ("Blue Submarine No. 6", "Minasoko (Finale)"): (, ),   # epNum=4
     ("GaoGaiGar", "The Mist-Summoning Valley"): (, ),   # epNum=14
     ("Harvey Birdman", "X, the Eliminator"): (, ),   # epNum=9
+    ("Initial D: First Stage", "FD Battle of Fate"): (, ),   # epNum=49
     ("Initial D: First Stage", "Stormy Eight-Five Turbo"): (, ),   # epNum=48
     ("Iron Man", "My Life For Yours, The Black Knight's Gambit, Menace of the Monster"): (, ),   # epNum=11
     ("Lupin the Third: Part II", "Church of the Poison Mind"): (, ),   # epNum=62
     ("Lupin the Third: Part II", "Holy Cow"): (, ),   # epNum=60
-    ("Lupin the Third: Part II", "Madame Prefers Them Hand-Dipped"): (, ),   # epNum=59
     ("Lupin the Third: Part II", "The Yam Is Mightier Than the Sword"): (, ),   # epNum=61
     ("Ranma ½", "Ukyo's Skirt! The Great Girly-Girl Gambit"): (, ),   # epNum=63
     ("Sailor Moon", "A Crystal Clear Destiny"): (, ),   # epNum=30
     ("Sailor Moon", "A Reluctant Princess"): (, ),   # epNum=31
     ("Teen Titans", "Titans East (Part 1)"): (, ),   # epNum=38
     ("Trigun", "B.D.N. (Brilliant Dynamite Neon)"): (, ),   # epNum=7
-    ("Voltron", "The Deadly Flowers"): (, ),   # epNum=22

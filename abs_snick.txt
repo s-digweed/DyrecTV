@@ -1,6 +1,6 @@
 # ============================================================
-# ABSOLUTE-RESOLVE REVIEW  (2026-12-16 13:58 UTC)
-#   auto-filled nameless slots: 37
+# ABSOLUTE-RESOLVE REVIEW  (2026-12-17 09:16 UTC)
+#   auto-filled nameless slots: 43
 # The feed gave only an episodeNumber (no name) for these, so the
 # S/E, episode name and synopsis below were resolved straight from
 # that absolute index via the DBs -- NOT corroborated against a feed
@@ -15,12 +15,12 @@
     Captain Scarlet and the Mysterons  #26  ->  S01E26  "The Launching"
     Cousin Skeeter  #4  ->  S01E04  "My Dinner Without Andre"
     F Troop  #33  ->  S01E33  "The Day the Indians Won"
+    F Troop  #34  ->  S01E34  "Will the Real Captain Try to Stand Up?"
     Fireball XL5  #20  ->  S01E20  "The Forbidden Planet"
     Flipper (1964)  #21  ->  S01E21  "Flipper's Treasure"
     Flipper (1964)  #22  ->  S01E22  "The White Dolphin"
     Flipper (1995)  #53  ->  S03E09  "Big Fish, Little Fish"
     Flipper (1995)  #54  ->  S03E10  "Thanksgiving"
-    Gumby Adventures  #10  ->  S01E10  "Melon Felons / Merry-Go-Pumpkin / Time Kapp-Sule"
     Gumby Adventures  #11  ->  S01E11  "The Search / Educational TV / Band Contest"
     Gumby Adventures  #12  ->  S01E12  "The Big Squirt / Little Lost Girl / Command Performance"
     Gumby Adventures  #13  ->  S01E13  "Witch Way / Children for Sale / Sleepytime Robbers"
@@ -28,7 +28,6 @@
     Inspector Gadget  #9  ->  S01E09  "The Ruby"
     Inspector Gadget  #10  ->  S01E10  "A Star is Lost"
     Joe 90  #20  ->  S01E20  "Talkdown"
-    Lassie (1954)  #53  ->  S02E27  "Lassie's Double"
     Lassie (1954)  #54  ->  S02E28  "The Child"
     Lassie (1954)  #55  ->  S02E29  "The Leash"
     Lassie (1954)  #56  ->  S02E30  "Sunday School"
@@ -38,9 +37,16 @@
     Muppet Babies (1984)  #8  ->  S01E08  "What Do You Want To Be When You Grow Up?"
     My Brother and Me  #1  ->  S01E01  "Dorms & Ghoulsmashing"
     Nick Arcade  #39  ->  S01E39  "Anthony & Tina vs. John & Stephanie"
+    Rhoda  #50  ->  S03E01  "The Separation"
     Rocket Power  #64  ->  S02E20  "Netherworld Night"
     Space: 1999  #26  ->  S02E02  "The Exiles"
     Stingray (1964)  #20  ->  S01E20  "Star of the East"
+    Taxi  #68  ->  S04E02  "Vienna Waits"
     The Adventures of Pete & Pete  #21  ->  S02E08  "X=Why?"
+    The Bob Newhart Show  #126  ->  S06E06  "A Day in the Life"
+    The Brady Bunch  #1  ->  S01E01  "The Honeymoon"
+    The Brady Bunch  #117  ->  S05E22  "The Hair-Brained Scheme"
+    The Munsters  #50  ->  S02E12  "Will Success Spoil Herman Munster?"
+    The Phil Silvers Show  #124  ->  S04E17  "Bilko's Grand Hotel"
     The Wild Thornberrys  #46  ->  S02E26  "A Tiger by the Tail"
     UFO  #20  ->  S01E20  "Court Martial"

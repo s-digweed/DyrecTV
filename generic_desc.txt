@@ -1,9 +1,9 @@
 # ============================================================
-# DESCRIPTION REPORT  (2026-12-16 13:58 UTC)
-#   episode-specific: 1016
-#   fixed show-blurb: 12  (hand-supplied, intentional)
-#   generic (blurb) : 77
-#   none            : 22
+# DESCRIPTION REPORT  (2026-12-17 09:16 UTC)
+#   episode-specific: 912
+#   fixed show-blurb: 16  (hand-supplied, intentional)
+#   generic (blurb) : 81
+#   none            : 20
 # These programmes do NOT have an episode-specific description.
 # Reason is given after each line, with the feed episodeNumber
 # (epNum=, blank = the API gave none). To set a real one, paste into
@@ -11,9 +11,7 @@
 #   ("<show>", "<episode>"): "the real episode description",
 # ============================================================
     ("2 Stupid Dogs", "Doctor O."): "",   # epNum=5  no S/E resolved -> show-level blurb
-    ("A Flintstone Family Christmas", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Allegra's Window", "Lots of Turkey Pox"): "",   # epNum=8  S/E set but no DB/OMDb/TAM episode overview
-    ("Animaniacs Christmas Special", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("Beast Machines", "Endgame, Part. III: Seeds of the Future (Finale)"): "",   # epNum=26  no S/E resolved -> show-level blurb
     ("Blue Submarine No. 6", "Minasoko (Finale)"): "",   # epNum=4  no S/E resolved -> show-level blurb
     ("Christmas Comes To PacLand", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
@@ -23,13 +21,17 @@
     ("GaoGaiGar", "GGG Targeted!"): "",   # epNum=15  S/E set but no DB/OMDb/TAM episode overview
     ("GaoGaiGar", "The Mist-Summoning Valley"): "",   # epNum=14  no S/E resolved -> show-level blurb
     ("George and Juniors Christmas Spectacular", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
+    ("Ghost in the Shell", "C: Public Security Section 9, Once Again - STAND ALONE COMPLEX"): "",   # epNum=26  no S/E resolved -> show-level blurb
+    ("Ghost in the Shell", "C: Smoke of Gunpowder, Hail of Bullets - BARRAGE"): "",   # epNum=25  no S/E resolved -> show-level blurb
     ("Ghost in the Shell", "C: Sunset in the Lonely City - ANNIHILATION"): "",   # epNum=24  no S/E resolved -> show-level blurb
     ("Ghost in the Shell", "C: The Other Side of Good and Evil - EQUINOX"): "",   # epNum=23  no S/E resolved -> show-level blurb
-    ("Gullah Gullah Island", "(no episode name)"): "",   # epNum=53  no S/E resolved -> show-level blurb
     ("Gullah Gullah Island", "(no episode name)"): "",   # epNum=54  no S/E resolved -> show-level blurb
+    ("Gullah Gullah Island", "(no episode name)"): "",   # epNum=53  no S/E resolved -> show-level blurb
     ("Harvey Birdman", "X, the Eliminator"): "",   # epNum=9  no S/E resolved -> show-level blurb
+    ("Home Alone 2", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("I Am Weasel Happy Baboon Holidays", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("I Am Weasel I Rs first Bike", "(no episode name)"): "",   # epNum=  no description found anywhere
+    ("Initial D: First Stage", "FD Battle of Fate"): "",   # epNum=49  no S/E resolved -> show-level blurb
     ("Initial D: First Stage", "Stormy Eight-Five Turbo"): "",   # epNum=48  no S/E resolved -> show-level blurb
     ("Interstella 5555: The 5tory of the 5ecret 5tar 5ystem (2003)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Iron Man", "My Life For Yours, The Black Knight's Gambit, Menace of the Monster"): "",   # epNum=11  no S/E resolved -> show-level blurb
@@ -37,16 +39,11 @@
     ("Johnny Bravo Twas the Night", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("Lupin the Third: Part II", "Church of the Poison Mind"): "",   # epNum=62  no S/E resolved -> show-level blurb
     ("Lupin the Third: Part II", "Holy Cow"): "",   # epNum=60  no S/E resolved -> show-level blurb
-    ("Lupin the Third: Part II", "Madame Prefers Them Hand-Dipped"): "",   # epNum=59  no S/E resolved -> show-level blurb
     ("Lupin the Third: Part II", "The Yam Is Mightier Than the Sword"): "",   # epNum=61  no S/E resolved -> show-level blurb
+    ("Pokemon The Movie 2000", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Ranma ½", "Ukyo's Skirt! The Great Girly-Girl Gambit"): "",   # epNum=63  no S/E resolved -> show-level blurb
-    ("Sailor Moon", "A Crystal Clear Destiny"): "",   # epNum=30  no S/E resolved -> show-level blurb
-    ("Sailor Moon", "A Reluctant Princess"): "",   # epNum=31  no S/E resolved -> show-level blurb
     ("Spider-Man (1967)", "Electro, the Human Lightning Bolt"): "",   # epNum=4  pinned cartoon: no synopsis supplied for this segment
-    ("Teen Titans", "Titans East (Part 1)"): "",   # epNum=38  no S/E resolved -> show-level blurb
     ("The Smurfs Christmas Special", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Trigun", "B.D.N. (Brilliant Dynamite Neon)"): "",   # epNum=7  no S/E resolved -> show-level blurb
-    ("Voltron", "The Deadly Flowers"): "",   # epNum=22  no S/E resolved -> show-level blurb
     ("What Would You Do? (1991)", "Being a Stunt Performer"): "",   # epNum=18  S/E set but no DB/OMDb/TAM episode overview
-    ("What Would You Do? (1991)", "Driving a Monster Truck"): "",   # epNum=17  S/E set but no DB/OMDb/TAM episode overview
     ("Wrath of the Dragon", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
