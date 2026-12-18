@@ -1,17 +1,17 @@
 # ============================================================
-# DESCRIPTION REPORT  (2026-12-17 09:16 UTC)
-#   episode-specific: 912
-#   fixed show-blurb: 16  (hand-supplied, intentional)
-#   generic (blurb) : 81
-#   none            : 20
+# DESCRIPTION REPORT  (2026-12-18 09:09 UTC)
+#   episode-specific: 853
+#   fixed show-blurb: 12  (hand-supplied, intentional)
+#   generic (blurb) : 104
+#   none            : 36
 # These programmes do NOT have an episode-specific description.
 # Reason is given after each line, with the feed episodeNumber
 # (epNum=, blank = the API gave none). To set a real one, paste into
 # DESC_OVERRIDE (titles / sub-titles / S-E stay untouched):
 #   ("<show>", "<episode>"): "the real episode description",
 # ============================================================
-    ("2 Stupid Dogs", "Doctor O."): "",   # epNum=5  no S/E resolved -> show-level blurb
     ("Allegra's Window", "Lots of Turkey Pox"): "",   # epNum=8  S/E set but no DB/OMDb/TAM episode overview
+    ("Batman Mask of The Phantasm (1993)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Beast Machines", "Endgame, Part. III: Seeds of the Future (Finale)"): "",   # epNum=26  no S/E resolved -> show-level blurb
     ("Blue Submarine No. 6", "Minasoko (Finale)"): "",   # epNum=4  no S/E resolved -> show-level blurb
     ("Christmas Comes To PacLand", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
@@ -26,9 +26,9 @@
     ("Ghost in the Shell", "C: Sunset in the Lonely City - ANNIHILATION"): "",   # epNum=24  no S/E resolved -> show-level blurb
     ("Ghost in the Shell", "C: The Other Side of Good and Evil - EQUINOX"): "",   # epNum=23  no S/E resolved -> show-level blurb
     ("Gullah Gullah Island", "(no episode name)"): "",   # epNum=54  no S/E resolved -> show-level blurb
-    ("Gullah Gullah Island", "(no episode name)"): "",   # epNum=53  no S/E resolved -> show-level blurb
-    ("Harvey Birdman", "X, the Eliminator"): "",   # epNum=9  no S/E resolved -> show-level blurb
+    ("Gullah Gullah Island", "(no episode name)"): "",   # epNum=56  no S/E resolved -> show-level blurb
     ("Home Alone 2", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
+    ("Home Movies", "Mortgages and Marbles"): "",   # epNum=11  no S/E resolved -> show-level blurb
     ("I Am Weasel Happy Baboon Holidays", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("I Am Weasel I Rs first Bike", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("Initial D: First Stage", "FD Battle of Fate"): "",   # epNum=49  no S/E resolved -> show-level blurb
@@ -37,13 +37,21 @@
     ("Iron Man", "My Life For Yours, The Black Knight's Gambit, Menace of the Monster"): "",   # epNum=11  no S/E resolved -> show-level blurb
     ("Johnny Bravo Christmas", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Johnny Bravo Twas the Night", "(no episode name)"): "",   # epNum=  no description found anywhere
+    ("Lupin the Third: Part II", "Charity Begins at Home"): "",   # epNum=63  no S/E resolved -> show-level blurb
     ("Lupin the Third: Part II", "Church of the Poison Mind"): "",   # epNum=62  no S/E resolved -> show-level blurb
-    ("Lupin the Third: Part II", "Holy Cow"): "",   # epNum=60  no S/E resolved -> show-level blurb
     ("Lupin the Third: Part II", "The Yam Is Mightier Than the Sword"): "",   # epNum=61  no S/E resolved -> show-level blurb
     ("Pokemon The Movie 2000", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
+    ("Ranma ½", "Ranma Goes Back to Jusenkyo at Last"): "",   # epNum=64  no S/E resolved -> show-level blurb
     ("Ranma ½", "Ukyo's Skirt! The Great Girly-Girl Gambit"): "",   # epNum=63  no S/E resolved -> show-level blurb
+    ("Rurouni Kenshin", "Strive for the Grand Championship: Toramaru's Sumo Battle Log!"): "",   # epNum=13  no S/E resolved -> show-level blurb
+    ("Sailor Moon", "Bad Hair Day"): "",   # epNum=32  no S/E resolved -> show-level blurb
+    ("Sailor Moon", "Little Miss Manners"): "",   # epNum=33  no S/E resolved -> show-level blurb
+    ("Sailor Moon", "Ski Bunny Blues"): "",   # epNum=34  no S/E resolved -> show-level blurb
     ("Spider-Man (1967)", "Electro, the Human Lightning Bolt"): "",   # epNum=4  pinned cartoon: no synopsis supplied for this segment
+    ("Teen Titans", "Titans East (Part 2)"): "",   # epNum=39  no S/E resolved -> show-level blurb
     ("The Smurfs Christmas Special", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Trigun", "B.D.N. (Brilliant Dynamite Neon)"): "",   # epNum=7  no S/E resolved -> show-level blurb
+    ("Voltron", "Raid of the Alien Mice"): "",   # epNum=24  no S/E resolved -> show-level blurb
     ("What Would You Do? (1991)", "Being a Stunt Performer"): "",   # epNum=18  S/E set but no DB/OMDb/TAM episode overview
     ("Wrath of the Dragon", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
+    ("X-Men: The Animated Series", "Out of the Past (Part 1)"): "",   # epNum=27  no S/E resolved -> show-level blurb
