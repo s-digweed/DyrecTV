@@ -1,18 +1,18 @@
 # ============================================================
-# RUN STATUS  (2026-12-18 09:09 UTC)
+# RUN STATUS  (2026-12-19 09:04 UTC)
 #   SIMKL resolver   : ON — 0 extra S/E this run
 #   OMDb descriptions: ON
-#   descriptions     : 853 episode-specific, 12 fixed show-blurb, 104 generic, 36 none (see generic_desc.txt)
+#   descriptions     : 0 episode-specific, 0 fixed show-blurb, 0 generic, 0 none (see generic_desc.txt)
 #   TAM index        : loaded
-#   S/E by name      : 477  (manual pins: 0)
-#   S/E by absolute  : 6
-#   S/E + desc / TAM : 21  (name+S/E+synopsis taken straight from TAM)
-#   master map       : 26  (S/E from your hand-verified sheet)
-#   episode guide    : 166  (authoritative IMDb/TMDB/wiki guide, keyed by absolute #)
-#   abs-resolve Snick: 118  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
-#   repeat-fill      : 6  (re-airings backfilled from a named sibling by episodeNumber)
-#   names from TAM   : 225
-#   S/E withheld     : 52  (listed below)
+#   S/E by name      : 0  (manual pins: 0)
+#   S/E by absolute  : 0
+#   S/E + desc / TAM : 0  (name+S/E+synopsis taken straight from TAM)
+#   master map       : 0  (S/E from your hand-verified sheet)
+#   episode guide    : 0  (authoritative IMDb/TMDB/wiki guide, keyed by absolute #)
+#   abs-resolve Snick: 0  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
+#   repeat-fill      : 0  (re-airings backfilled from a named sibling by episodeNumber)
+#   names from TAM   : 0
+#   S/E withheld     : 0  (listed below)
 # ============================================================
 # NEEDS S/E: we have the correct episode NAME (from the feed or
 # TAM) + description, but couldn't confidently resolve a season/
@@ -22,26 +22,3 @@
 # The trailing  epNum=  is the feed episodeNumber (blank = the API
 # gave none, so a guide can't key on it).
 # ============================================================
-    ("Beast Machines", "Endgame, Part. III: Seeds of the Future (Finale)"): (, ),   # epNum=26
-    ("Blue Submarine No. 6", "Minasoko (Finale)"): (, ),   # epNum=4
-    ("GaoGaiGar", "The Mist-Summoning Valley"): (, ),   # epNum=14
-    ("Home Movies", "Mortgages and Marbles"): (, ),   # epNum=11
-    ("Initial D: First Stage", "FD Battle of Fate"): (, ),   # epNum=49
-    ("Initial D: First Stage", "Stormy Eight-Five Turbo"): (, ),   # epNum=48
-    ("Iron Man", "My Life For Yours, The Black Knight's Gambit, Menace of the Monster"): (, ),   # epNum=11
-    ("Lupin the Third: Part II", "Charity Begins at Home"): (, ),   # epNum=63
-    ("Lupin the Third: Part II", "Church of the Poison Mind"): (, ),   # epNum=62
-    ("Lupin the Third: Part II", "The Yam Is Mightier Than the Sword"): (, ),   # epNum=61
-    ("Ranma ½", "Ranma Goes Back to Jusenkyo at Last"): (, ),   # epNum=64
-    ("Ranma ½", "Ukyo's Skirt! The Great Girly-Girl Gambit"): (, ),   # epNum=63
-    ("Rurouni Kenshin", "Strive for the Grand Championship: Toramaru's Sumo Battle Log!"): (, ),   # epNum=13
-    ("Sailor Moon", "A Crystal Clear Destiny"): (, ),   # epNum=30
-    ("Sailor Moon", "A Reluctant Princess"): (, ),   # epNum=31
-    ("Sailor Moon", "Bad Hair Day"): (, ),   # epNum=32
-    ("Sailor Moon", "Little Miss Manners"): (, ),   # epNum=33
-    ("Sailor Moon", "Ski Bunny Blues"): (, ),   # epNum=34
-    ("Teen Titans", "Titans East (Part 1)"): (, ),   # epNum=38
-    ("Teen Titans", "Titans East (Part 2)"): (, ),   # epNum=39
-    ("Trigun", "B.D.N. (Brilliant Dynamite Neon)"): (, ),   # epNum=7
-    ("Voltron", "Raid of the Alien Mice"): (, ),   # epNum=24
-    ("X-Men: The Animated Series", "Out of the Past (Part 1)"): (, ),   # epNum=27

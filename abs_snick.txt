@@ -1,55 +1,9 @@
 # ============================================================
-# ABSOLUTE-RESOLVE REVIEW  (2026-12-18 09:09 UTC)
-#   auto-filled nameless slots: 46
+# ABSOLUTE-RESOLVE REVIEW  (2026-12-19 09:04 UTC)
+#   auto-filled nameless slots: 0
 # The feed gave only an episodeNumber (no name) for these, so the
 # S/E, episode name and synopsis below were resolved straight from
 # that absolute index via the DBs -- NOT corroborated against a feed
 # name. Verify, then lock good ones into the master map (keyed
 # show|episodeNumber); the master map overrides this tier.
 # ============================================================
-    Adventures of Superman  #87  ->  S05E09  "The Phony Alibi"
-    Allegra's Window  #8  ->  S01E08  "Lots of Turkey Pox"
-    Allegra's Window  #10  ->  S01E10  "The Big Concert"
-    Beetlejuice  #86  ->  S04E42  "Ghoul Of My Dreams"
-    Bewitched  #59  ->  S02E23  "Double Tate"
-    Blue's Clues  #17  ->  S01E17  "What Does Blue Want to Make?"
-    Blue's Clues  #19  ->  S01E19  "What Is Blue Afraid Of?"
-    Cousin Skeeter  #4  ->  S01E04  "My Dinner Without Andre"
-    David the Gnome  #22  ->  S01E22  "Big Bad Tom"
-    F Troop  #34  ->  S01E34  "Will the Real Captain Try to Stand Up?"
-    Fifteen (Hillside)  #6  ->  S01E06  "Waiting In The Wings"
-    Flipper (1964)  #22  ->  S01E22  "The White Dolphin"
-    Flipper (1964)  #24  ->  S01E24  "Flipper and the Elephant (1)"
-    Flipper (1995)  #54  ->  S03E10  "Thanksgiving"
-    Flipper (1995)  #56  ->  S03E12  "Storm Island"
-    Green Acres  #35  ->  S02E03  "I Didn't Raise My Pig to Be a Soldier"
-    Gumby Adventures  #12  ->  S01E12  "The Big Squirt / Little Lost Girl / Command Performance"
-    Gumby Adventures  #13  ->  S01E13  "Witch Way / Children for Sale / Sleepytime Robbers"
-    Gumby Adventures  #14  ->  S01E14  "Strange Circus Animals / A Gumby Day / A Cottage for Granny"
-    Gumby Adventures  #16  ->  S01E16  "The Plant / Naughty Boy / Young Granny"
-    Hey Dude  #41  ->  S04E02  "Ride, She Said"
-    Inspector Gadget  #10  ->  S01E10  "A Star is Lost"
-    Inspector Gadget  #12  ->  S01E12  "Movie Set"
-    Lassie (1954)  #55  ->  S02E29  "The Leash"
-    Lassie (1954)  #56  ->  S02E30  "Sunday School"
-    Lassie (1954)  #57  ->  S02E31  "The Deer Hunter"
-    Lassie (1954)  #59  ->  S02E33  "The Marauder"
-    Mister Ed  #41  ->  S02E15  "Zsa Zsa"
-    Muppet Babies (1984)  #8  ->  S01E08  "What Do You Want To Be When You Grow Up?"
-    Muppet Babies (1984)  #10  ->  S01E10  "Gonzo's Video Show"
-    My Brother and Me  #1  ->  S01E01  "Dorms & Ghoulsmashing"
-    My Three Sons  #29  ->  S01E29  "The Wiley Method"
-    Rhoda  #50  ->  S03E01  "The Separation"
-    Rocket Power  #64  ->  S02E20  "Netherworld Night"
-    Taxi  #68  ->  S04E02  "Vienna Waits"
-    The Adventures of Pete & Pete  #22  ->  S02E09  "On Golden Pete"
-    The Bob Newhart Show  #126  ->  S06E06  "A Day in the Life"
-    The Brady Bunch  #1  ->  S01E01  "The Honeymoon"
-    The Brady Bunch  #117  ->  S05E22  "The Hair-Brained Scheme"
-    The Lucy Show  #139  ->  S06E07  "Little Old Lucy"
-    The Many Loves of Dobie Gillis  #55  ->  S02E16  "The Bitter Feud of Dobie and Maynard"
-    The Munsters  #50  ->  S02E12  "Will Success Spoil Herman Munster?"
-    The Patty Duke Show  #87  ->  S03E15  "The History Paper Caper"
-    The Phil Silvers Show  #124  ->  S04E17  "Bilko's Grand Hotel"
-    The Secret World of Alex Mack  #24  ->  S02E11  "Ray Goes to Washington"
-    The Wild Thornberrys  #46  ->  S02E26  "A Tiger by the Tail"
