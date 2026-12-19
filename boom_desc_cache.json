@@ -329,7 +329,7 @@
  },
  "cn|.hack//SIGN (and friends)": {
   "desc": "",
-  "t": 1797660797.8468895
+  "t": 1797715721.424989
  },
  "cn|2 Stupid Dogs/Super Secret Secret Squirrel": {
   "desc": "“Two Stupid Dogs” follows the lives of two dogs: the overly excited Little Dog (the dachshund) and easy-paced Big Dog (the sheepdog). These crazy canines don't know how to fit in the world, and they definitely don't have any know-how. They often find themselves in commonplace situations (going to the drive-in, walking through the mall, working on the farm), some not so common situations (stuck on a space shuttle, a contestant on a game show, getting mistaken for the prime minister) and even in some familiar situations (little red riding hood, Noah's ark, and Hanzel and Gretel). But no matter the situation, their stupidity usually leads them to calamitous results.",
@@ -685,7 +685,7 @@
  },
  "cn|Dragon Ball Z: Ocean Dub": {
   "desc": "",
-  "t": 1797660771.4486878
+  "t": 1797715695.5732532
  },
  "cn|Dragonball": {
   "desc": "Dragonball Gohanverse is a web-animated series based on the Dragon Ball franchise, created by Daitomodachi. It revolves around Emo Gohan, a depressed, foul-mouthed and hard-drinking version of Gohan from Universe 7DT.",
@@ -1353,7 +1353,7 @@
  },
  "cn|Scary Godmother": {
   "desc": "",
-  "t": 1797660785.381894
+  "t": 1797715709.3024004
  },
  "cn|Scooby-Doo and Scrappy-Doo": {
   "desc": "The adventures of the mystery solving dog and his nephew.",
@@ -1585,7 +1585,7 @@
  },
  "cn|The Grim & Evil Show": {
   "desc": "",
-  "t": 1797660797.1469374
+  "t": 1797715720.7501707
  },
  "cn|The Grim Adventures of Billy and Mandy": {
   "desc": "The exploits of the Grim Reaper, who has been forced into being the best friend of two children. A spin-off of the show Grim & Evil.",
@@ -1874,6 +1874,11 @@
   "show": "Charlie and the Chocolate Factory (2005)",
   "t": 1794326999.5574415
  },
+ "movie|Clifford's Really Big Movie": {
+  "desc": "Worried that he costs too much to feed, Clifford runs away to join a carnival act and help win a lifetime supply of Tummy Yummies.",
+  "show": "Clifford's Really Big Movie (2004)",
+  "t": 1797715641.0679393
+ },
  "movie|Cloudy with a Chance of Meatballs": {
   "desc": "An eccentric inventor is regarded as a failure within his isolated community until he creates a machine that can make it rain food.",
   "show": "Cloudy with a Chance of Meatballs (2009)",
@@ -1979,6 +1984,11 @@
   "show": "Popeye's Voyage: The Quest for Pappy (2004)",
   "t": 1796933776.0867472
  },
+ "movie|Rover Dangerfield": {
+  "desc": "A Vegas show dog gets ditched in the sticks and ends up working on a farm.",
+  "show": "Rover Dangerfield (1991)",
+  "t": 1797715640.9783225
+ },
  "movie|Scooby-Doo": {
   "desc": "After an acrimonious break up, the Mystery Inc. gang are individually brought to an island resort to investigate strange goings on.",
   "show": "Scooby-Doo (2002)",
@@ -2018,6 +2028,11 @@
   "desc": "The show was made up of four different cartoon segments, these being: Space Ghost, The Herculoids, Teen Force, and Astro and the Space Mutts.",
   "show": "Space Stars",
   "t": 1793711100.0198646
+ },
+ "movie|Spirit Riding Free: Spirit of Christmas": {
+  "desc": "Lucky and her friends embark on a Christmas Eve adventure into the city to find the perfect gift, but their return to Miradero for the holiday festivities are ruined when an avalanche derails their plans",
+  "show": "Spirit Riding Free: Spirit of Christmas (2019)",
+  "t": 1797715641.148218
  },
  "movie|The Book of Life": {
   "desc": "Manolo, a young man who is torn between fulfilling the expectations of his family and following his heart, embarks on an adventure that spans three fantastic worlds where he must face his greatest fears.",
