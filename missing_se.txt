@@ -1,18 +1,18 @@
 # ============================================================
-# RUN STATUS  (2026-12-19 09:04 UTC)
+# RUN STATUS  (2026-12-20 09:01 UTC)
 #   SIMKL resolver   : ON — 0 extra S/E this run
 #   OMDb descriptions: ON
-#   descriptions     : 0 episode-specific, 0 fixed show-blurb, 0 generic, 0 none (see generic_desc.txt)
+#   descriptions     : 796 episode-specific, 12 fixed show-blurb, 140 generic, 47 none (see generic_desc.txt)
 #   TAM index        : loaded
-#   S/E by name      : 0  (manual pins: 0)
-#   S/E by absolute  : 0
-#   S/E + desc / TAM : 0  (name+S/E+synopsis taken straight from TAM)
-#   master map       : 0  (S/E from your hand-verified sheet)
-#   episode guide    : 0  (authoritative IMDb/TMDB/wiki guide, keyed by absolute #)
-#   abs-resolve Snick: 0  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
+#   S/E by name      : 409  (manual pins: 0)
+#   S/E by absolute  : 2
+#   S/E + desc / TAM : 16  (name+S/E+synopsis taken straight from TAM)
+#   master map       : 10  (S/E from your hand-verified sheet)
+#   episode guide    : 173  (authoritative IMDb/TMDB/wiki guide, keyed by absolute #)
+#   abs-resolve Snick: 172  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
 #   repeat-fill      : 0  (re-airings backfilled from a named sibling by episodeNumber)
-#   names from TAM   : 0
-#   S/E withheld     : 0  (listed below)
+#   names from TAM   : 128
+#   S/E withheld     : 69  (listed below)
 # ============================================================
 # NEEDS S/E: we have the correct episode NAME (from the feed or
 # TAM) + description, but couldn't confidently resolve a season/
@@ -22,3 +22,31 @@
 # The trailing  epNum=  is the feed episodeNumber (blank = the API
 # gave none, so a guide can't key on it).
 # ============================================================
+    ("Dragon Ball Z", "The Arrival of Radditz"): (, ),   # epNum=1
+    ("Dragon Ball Z", "The Worlds Strongest Team"): (, ),   # epNum=2
+    ("GaoGaiGar", "The Mist-Summoning Valley"): (, ),   # epNum=14
+    ("Home Movies", "Mortgages and Marbles"): (, ),   # epNum=11
+    ("Initial D: First Stage", "FD Battle of Fate"): (, ),   # epNum=49
+    ("Initial D: First Stage", "Stormy Eight-Five Turbo"): (, ),   # epNum=48
+    ("Lupin the Third: Part II", "Charity Begins at Home"): (, ),   # epNum=63
+    ("Lupin the Third: Part II", "Christmas at Tiffany's"): (, ),   # epNum=64
+    ("Lupin the Third: Part II", "Return of the X Factor"): (, ),   # epNum=65
+    ("Ranma ½", "Enter Kuno, the Night-Prowling Knight"): (, ),   # epNum=66
+    ("Ranma ½", "Ranma Goes Back to Jusenkyo at Last"): (, ),   # epNum=64
+    ("Ranma ½", "The Return of the Hawaiian Headmaster from Hell"): (, ),   # epNum=65
+    ("Rurouni Kenshin", "Strive for the Grand Championship: Toramaru's Sumo Battle Log!"): (, ),   # epNum=13
+    ("Rurouni Kenshin", "To Save a Small Life! Lady Doctor Megumi to the Rescue"): (, ),   # epNum=14
+    ("Rurouni Kenshin", "Two Legendary Manslayers, Two Legendary Slashers"): (, ),   # epNum=15
+    ("Sailor Moon", "Bad Hair Day"): (, ),   # epNum=32
+    ("Sailor Moon", "Fractious Friends"): (, ),   # epNum=38
+    ("Sailor Moon", "Ice Princess"): (, ),   # epNum=35
+    ("Sailor Moon", "Last Resort"): (, ),   # epNum=36
+    ("Sailor Moon", "Little Miss Manners"): (, ),   # epNum=33
+    ("Sailor Moon", "Ski Bunny Blues"): (, ),   # epNum=34
+    ("Sailor Moon", "Tuxedo Unmasked"): (, ),   # epNum=37
+    ("Teen Titans", "Episode 257-494"): (, ),   # epNum=40
+    ("Teen Titans", "Titans East (Part 2)"): (, ),   # epNum=39
+    ("Voltron", "Raid of the Alien Mice"): (, ),   # epNum=24
+    ("Voltron", "Short Run of the Centipede Express"): (, ),   # epNum=25
+    ("X-Men: The Animated Series", "Out of the Past (Part 1)"): (, ),   # epNum=27
+    ("X-Men: The Animated Series", "Out of the Past (Part 2)"): (, ),   # epNum=28
