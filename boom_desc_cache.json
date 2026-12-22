@@ -329,7 +329,7 @@
  },
  "cn|.hack//SIGN (and friends)": {
   "desc": "",
-  "t": 1797846212.7896917
+  "t": 1797910478.6182454
  },
  "cn|2 Stupid Dogs/Super Secret Secret Squirrel": {
   "desc": "“Two Stupid Dogs” follows the lives of two dogs: the overly excited Little Dog (the dachshund) and easy-paced Big Dog (the sheepdog). These crazy canines don't know how to fit in the world, and they definitely don't have any know-how. They often find themselves in commonplace situations (going to the drive-in, walking through the mall, working on the farm), some not so common situations (stuck on a space shuttle, a contestant on a game show, getting mistaken for the prime minister) and even in some familiar situations (little red riding hood, Noah's ark, and Hanzel and Gretel). But no matter the situation, their stupidity usually leads them to calamitous results.",
@@ -685,7 +685,7 @@
  },
  "cn|Dragon Ball Z: Ocean Dub": {
   "desc": "",
-  "t": 1797846188.574237
+  "t": 1797910453.1623318
  },
  "cn|Dragonball": {
   "desc": "Dragonball Gohanverse is a web-animated series based on the Dragon Ball franchise, created by Daitomodachi. It revolves around Emo Gohan, a depressed, foul-mouthed and hard-drinking version of Gohan from Universe 7DT.",
@@ -1353,7 +1353,7 @@
  },
  "cn|Scary Godmother": {
   "desc": "",
-  "t": 1797846201.4015126
+  "t": 1797910466.7343602
  },
  "cn|Scooby-Doo and Scrappy-Doo": {
   "desc": "The adventures of the mystery solving dog and his nephew.",
@@ -1585,7 +1585,7 @@
  },
  "cn|The Grim & Evil Show": {
   "desc": "",
-  "t": 1797846212.1562452
+  "t": 1797910477.9608896
  },
  "cn|The Grim Adventures of Billy and Mandy": {
   "desc": "The exploits of the Grim Reaper, who has been forced into being the best friend of two children. A spin-off of the show Grim & Evil.",
@@ -1969,6 +1969,11 @@
   "show": "My Little Pony: Equestria Girls – Holidays Unwrapped (2019)",
   "t": 1797018997.3741488
  },
+ "movie|My Little Pony: Equestria Girls – Rainbow Rocks": {
+  "desc": "Sirens banished from Equestria, arrive at Canterlot High after sensing magic from the battle against Sunset Shimmer, turning the musical showcase into a battle of the bands to feed on disharmony. Twilight joins her friends to fight.",
+  "show": "My Little Pony: Equestria Girls – Rainbow Rocks (2014)",
+  "t": 1797910400.3004727
+ },
  "movie|Noah's Ark": {
   "desc": "Adaptation of the Biblical stories of Noah and Lot and how God destroyed the world due to the wickedness of mankind.",
   "show": "Noah's Ark",
@@ -2199,6 +2204,11 @@
   "show": "Bakugan Battle Brawlers",
   "t": 1794067314.741767
  },
+ "series|Batman: The Animated Series": {
+  "desc": "Billionaire Bruce Wayne leads a double life as Batman, defending Gotham City from ruthless mobsters and costumed villains with help from Robin and a small circle of trusted allies.",
+  "show": "Batman: The Animated Series",
+  "t": 1797910400.4728994
+ },
  "series|Ben 10: Omniverse": {
   "desc": "The continuing adventures of Ben Tennyson (Yuri Lowenthal) and his new partner, Rook Blonko (Bumper Robinson).",
   "show": "Ben 10: Omniverse",
@@ -2394,6 +2404,11 @@
   "show": "Jabberjaw",
   "t": 1794153368.1288662
  },
+ "series|James Bond Jr.": {
+  "desc": "The nephew of MI6's greatest spy continues his uncle's legacy by battling a rogues' gallery of new and familiar villains with the help of his schoolmates.",
+  "show": "James Bond Jr.",
+  "t": 1797910400.549955
+ },
  "series|Johnny Bravo": {
   "desc": "The misadventures of a dumb blond egomaniac who severely overestimates his own manliness and his supposed \"success\" with women.",
   "show": "Johnny Bravo",
@@ -2418,6 +2433,11 @@
   "desc": "The adventures of a brave and optimistic little white lion, moral leader for good animals in a jungle surrounded by dangers.",
   "show": "Kimba, the White Lion",
   "t": 1793623421.2326863
+ },
+ "series|Krypto the Superdog": {
+  "desc": "The adventures of the Kryptonian superhero dog and his friends.",
+  "show": "Krypto the Superdog",
+  "t": 1797910400.3997333
  },
  "series|Lippy the Lion and Hardy Har Har": {
   "desc": "The cartoon adventures of a Lion (Lippy) and his Hyena friend (Hardy Har Har)",
@@ -2813,6 +2833,11 @@
   "desc": "",
   "show": "The Snorks",
   "t": 1793577624.4264627
+ },
+ "series|The Space Kidettes": {
+  "desc": "An evil space pirate schemes to steal a treasure map from a group of little kids in outer space.",
+  "show": "The Space Kidettes",
+  "t": 1797910400.63208
  },
  "series|The Super Globetrotters": {
   "desc": "The adventures of the basketball team as superheroes.",
