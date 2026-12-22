@@ -1838,17 +1838,27 @@ Check the latest in 2x2 news on our Discord server.</desc>
 Check the latest in 2x2 news on our Discord server.</desc>
   </programme>
   <programme start="20261226000000 +0000" stop="20261226003000 +0000" channel="2x2_english">
+    <title lang="en">Amphibia</title>
+    <sub-title lang="en">Froggy Little Christmas</sub-title>
+    <desc lang="en">Anne attempts to surprise her mom with a Thai Go float for the city Christmas parade while the Plantars struggle to understand the holiday. Meanwhile, King Andrias prepares a deadly surprise.</desc>
+    <episode-num system="onscreen">S03 E09</episode-num>
+    <episode-num system="xmltv_ns">2.8.</episode-num>
+  </programme>
+
+  <programme start="20261226003000 +0000" stop="20261226010000 +0000" channel="2x2_english">
     <title lang="en">Adventure Time</title>
     <sub-title lang="en">Holly Jolly Secrets</sub-title>
-    <desc lang="en">When Finn and Jake dig up a box of old video tapes that once belonged to The Ice King, they host a watch party to try and see if they can decipher a secret hidden within the tapes.</desc>
+    <desc lang="en">When Finn and Jake dig up a box of old videotapes that once belonged to the Ice King, they host a watch party to try to see if they can decipher a secret hidden within the tapes.</desc>
     <episode-num system="onscreen">S03 E19</episode-num>
     <episode-num system="xmltv_ns">2.18.</episode-num>
   </programme>
-  <programme start="20261226003000 +0000" stop="20261226011400 +0000" channel="2x2_english">
+
+  <programme start="20261226010000 +0000" stop="20261226020000 +0000" channel="2x2_english">
     <title lang="en">The Powerpuff Girls: 'Twas the Fight Before Christmas (2003)</title>
     <desc lang="en">Princess tries to steal Christmas from the children of the world, and the Powerpuff Girls come to the rescue.</desc>
   </programme>
-  <programme start="20261226011400 +0000" stop="20261226014400 +0000" channel="2x2_english">
+
+  <programme start="20261226020000 +0000" stop="20261226023000 +0000" channel="2x2_english">
     <title lang="en">SpongeBob SquarePants</title>
     <sub-title lang="en">Christmas Who?</sub-title>
     <desc lang="en">After SpongeBob learns about the traditions of Christmas, he wants to share the joys of the holiday with all the residents of Bikini Bottom.
@@ -1857,71 +1867,82 @@ Featuring commentary from Stephen Hillenburg and Tom Kenny.</desc>
     <episode-num system="onscreen">S02 E08</episode-num>
     <episode-num system="xmltv_ns">1.7.</episode-num>
   </programme>
-  <programme start="20261226014400 +0000" stop="20261226021400 +0000" channel="2x2_english">
+
+  <programme start="20261226023000 +0000" stop="20261226030000 +0000" channel="2x2_english">
     <title lang="en">A Charlie Brown Christmas (1965)</title>
     <desc lang="en">Feeling down about the commercialism of Christmas, Charlie Brown becomes the director of the gang's holiday play. Can he overcome his friends' preference for dancing over acting, find the "perfect" tree, and discover the true meaning of Christmas?</desc>
   </programme>
-  <programme start="20261226021400 +0000" stop="20261226024400 +0000" channel="2x2_english">
+
+  <programme start="20261226030000 +0000" stop="20261226033000 +0000" channel="2x2_english">
     <title lang="en">King of the Hill</title>
     <sub-title lang="en">The Unbearable Blindness of Laying</sub-title>
     <desc lang="en">Hank's mother brings home her new boyfriend, an affectionate Jewish man named Gary. After Hank sees the two of them having relations, he goes blind.</desc>
     <episode-num system="onscreen">S02 E11</episode-num>
     <episode-num system="xmltv_ns">1.10.</episode-num>
   </programme>
-  <programme start="20261226024400 +0000" stop="20261226031400 +0000" channel="2x2_english">
+
+  <programme start="20261226033000 +0000" stop="20261226040000 +0000" channel="2x2_english">
     <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Simpsons Roasting on an Open Fire</sub-title>
-    <desc lang="en">Homer is forced to become a department store Santa when his Christmas bonus is canceled and Marge spends the rainy-day funds on Bart's tattoo removal.</desc>
-    <episode-num system="onscreen">S01 E01</episode-num>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <sub-title lang="en">Marge Be Not Proud</sub-title>
+    <desc lang="en">Marge's relationship with Bart is strained when he is caught shoplifting before Christmas.</desc>
+    <episode-num system="onscreen">S07 E11</episode-num>
+    <episode-num system="xmltv_ns">6.10.</episode-num>
   </programme>
-  <programme start="20261226031400 +0000" stop="20261226033900 +0000" channel="2x2_english">
+
+  <programme start="20261226040000 +0000" stop="20261226042500 +0000" channel="2x2_english">
     <title lang="en">Futurama</title>
     <sub-title lang="en">Xmas Story</sub-title>
-    <desc lang="en">Fry learns how Christmas has changed and remained the same over the last 1000 years when a Robot Santa terrorizes New New York.</desc>
+    <desc lang="en">Fry learns how Christmas has changed and remained the same over the last 1,000 years when a Robot Santa terrorizes New New York.</desc>
     <episode-num system="onscreen">S02 E04</episode-num>
     <episode-num system="xmltv_ns">1.3.</episode-num>
   </programme>
-  <programme start="20261226033900 +0000" stop="20261226040400 +0000" channel="2x2_english">
+
+  <programme start="20261226042500 +0000" stop="20261226045000 +0000" channel="2x2_english">
     <title lang="en">The Boondocks</title>
     <sub-title lang="en">A Huey Freeman Christmas</sub-title>
     <desc lang="en">Huey's teacher gives him full creative control over the school's Christmas play.</desc>
     <episode-num system="onscreen">S01 E07</episode-num>
     <episode-num system="xmltv_ns">0.6.</episode-num>
   </programme>
-  <programme start="20261226040400 +0000" stop="20261226041500 +0000" channel="2x2_english">
+
+  <programme start="20261226045000 +0000" stop="20261226050100 +0000" channel="2x2_english">
     <title lang="en">Aqua Teen Hunger Force</title>
     <sub-title lang="en">Cybernetic Ghost of Christmas Past from the Future</sub-title>
     <desc lang="en">A robot that claims to be a ghost from the future (or possibly the past) arrives to lecture Carl and the Aqua Teen Hunger Force about how Christmas was celebrated in the past (or possibly the future).</desc>
     <episode-num system="onscreen">S01 E18</episode-num>
     <episode-num system="xmltv_ns">0.17.</episode-num>
   </programme>
-  <programme start="20261226041500 +0000" stop="20261226042900 +0000" channel="2x2_english">
+
+  <programme start="20261226050100 +0000" stop="20261226051500 +0000" channel="2x2_english">
     <title lang="en">The Venture Bros.</title>
     <sub-title lang="en">A Very Venture Christmas</sub-title>
-    <desc lang="en">It's Christmas and the Ventures are having their annual party. But the festivities are interrupted by the Dean who accidentally summons a Christmas demon, and the Monarch who plans to blow up the Venture home.</desc>
+    <desc lang="en">It's Christmas and the Ventures are having their annual party. But the festivities are interrupted by Dean, who accidentally summons a Christmas demon, and the Monarch, who plans to blow up the Venture home.</desc>
     <episode-num system="onscreen">S01 E14</episode-num>
     <episode-num system="xmltv_ns">0.13.</episode-num>
   </programme>
-  <programme start="20261226042900 +0000" stop="20261226045400 +0000" channel="2x2_english">
+
+  <programme start="20261226051500 +0000" stop="20261226054000 +0000" channel="2x2_english">
     <title lang="en">Fullmetal Alchemist: Brotherhood</title>
     <sub-title lang="en">Beasts of Dublith</sub-title>
     <desc lang="en">Al is abducted by chimeras led by the seemingly indestructible Homunculus known as Greed. When Ed's rescue attempt falls short, Izumi proves once more that she's got the brothers' best interests in mind.</desc>
     <episode-num system="onscreen">S01 E13</episode-num>
     <episode-num system="xmltv_ns">0.12.</episode-num>
   </programme>
-  <programme start="20261226045400 +0000" stop="20261226051900 +0000" channel="2x2_english">
+
+  <programme start="20261226054000 +0000" stop="20261226060500 +0000" channel="2x2_english">
     <title lang="en">Fullmetal Alchemist: Brotherhood</title>
     <sub-title lang="en">Those Who Lurk Underground</sub-title>
-    <desc lang="en">In a violent clash with Greed, King Bradley proves to be a brutal opponent. But the man who finally destroys the Ultimate Shield is more powerful than even the Fuhrer himself.</desc>
+    <desc lang="en">In a violent clash with Greed, King Bradley proves to be a brutal opponent. But the man who finally destroys the Ultimate Shield is more powerful than even the Führer himself.</desc>
     <episode-num system="onscreen">S01 E14</episode-num>
     <episode-num system="xmltv_ns">0.13.</episode-num>
   </programme>
-  <programme start="20261226051900 +0000" stop="20261226065100 +0000" channel="2x2_english">
+
+  <programme start="20261226060500 +0000" stop="20261226073700 +0000" channel="2x2_english">
     <title lang="en">Tokyo Godfathers (2003)</title>
     <desc lang="en">On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.</desc>
   </programme>
-  <programme start="20261226065100 +0000" stop="20261226160000 +0000" channel="2x2_english">
+
+  <programme start="20261226073700 +0000" stop="20261226160000 +0000" channel="2x2_english">
     <title lang="en">DO NOT DISTURB!</title>
     <desc lang="en">2x2's resting now.
 
