@@ -329,7 +329,7 @@
  },
  "cn|.hack//SIGN (and friends)": {
   "desc": "",
-  "t": 1797924867.1829977
+  "t": 1797973637.1639845
  },
  "cn|2 Stupid Dogs/Super Secret Secret Squirrel": {
   "desc": "“Two Stupid Dogs” follows the lives of two dogs: the overly excited Little Dog (the dachshund) and easy-paced Big Dog (the sheepdog). These crazy canines don't know how to fit in the world, and they definitely don't have any know-how. They often find themselves in commonplace situations (going to the drive-in, walking through the mall, working on the farm), some not so common situations (stuck on a space shuttle, a contestant on a game show, getting mistaken for the prime minister) and even in some familiar situations (little red riding hood, Noah's ark, and Hanzel and Gretel). But no matter the situation, their stupidity usually leads them to calamitous results.",
@@ -685,7 +685,7 @@
  },
  "cn|Dragon Ball Z: Ocean Dub": {
   "desc": "",
-  "t": 1797924838.1861947
+  "t": 1797973608.2998374
  },
  "cn|Dragonball": {
   "desc": "Dragonball Gohanverse is a web-animated series based on the Dragon Ball franchise, created by Daitomodachi. It revolves around Emo Gohan, a depressed, foul-mouthed and hard-drinking version of Gohan from Universe 7DT.",
@@ -1353,7 +1353,7 @@
  },
  "cn|Scary Godmother": {
   "desc": "",
-  "t": 1797924853.387197
+  "t": 1797973623.0682616
  },
  "cn|Scooby-Doo and Scrappy-Doo": {
   "desc": "The adventures of the mystery solving dog and his nephew.",
@@ -1585,7 +1585,7 @@
  },
  "cn|The Grim & Evil Show": {
   "desc": "",
-  "t": 1797924866.4400487
+  "t": 1797973636.3643076
  },
  "cn|The Grim Adventures of Billy and Mandy": {
   "desc": "The exploits of the Grim Reaper, who has been forced into being the best friend of two children. A spin-off of the show Grim & Evil.",
@@ -2044,6 +2044,11 @@
   "show": "Spirit Riding Free: Spirit of Christmas (2019)",
   "t": 1797715641.148218
  },
+ "movie|Teen Titans Go! vs. Teen Titans": {
+  "desc": "The comedic modern-day quintet takes on their 2003 counterparts when villains from each of their worlds join forces to pit the two Titan teams against each other. They'll need to set aside their differences and work together to combat Trigon, Hexagon, Santa Claus (that's right, Santa!) and time itself in order to save the multiverse.",
+  "show": "Teen Titans Go! vs. Teen Titans",
+  "t": 1797973549.254967
+ },
  "movie|The Book of Life": {
   "desc": "Manolo, a young man who is torn between fulfilling the expectations of his family and following his heart, embarks on an adventure that spans three fantastic worlds where he must face his greatest fears.",
   "show": "The Book of Life (2014)",
@@ -2209,6 +2214,11 @@
   "show": "Batman: The Animated Series",
   "t": 1797910400.4728994
  },
+ "series|Ben 10": {
+  "desc": "The story of Ben Tennyson, a typical kid who becomes very atypical after he discovers the Omnitrix, a mysterious alien device with the power to transform the wearer into ten different alien species.",
+  "show": "Ben 10",
+  "t": 1797973549.4058976
+ },
  "series|Ben 10: Omniverse": {
   "desc": "The continuing adventures of Ben Tennyson (Yuri Lowenthal) and his new partner, Rook Blonko (Bumper Robinson).",
   "show": "Ben 10: Omniverse",
@@ -2333,6 +2343,11 @@
   "desc": "A revival of Wacky Races in the 1990s, in which the racers drove monster trucks made for racing. Using Hanna-Barbera's character library, each vehicle had a different theme, specific to its drivers.",
   "show": "Fender Bender 500",
   "t": 1795795017.9215395
+ },
+ "series|Filmation’s Ghostbusters": {
+  "desc": "Jake Kong Jr. and Eddie Spencer Jr. are sons of the original Ghost Busters, and they work alongside Tracy the Gorilla (who also worked with their fathers). Together, they are dedicated to ridding the world of the evil ghost wizard Prime Evil and his cast of henchmen.",
+  "show": "Filmation’s Ghostbusters",
+  "t": 1797973549.9116154
  },
  "series|Flintstone Frolics": {
   "desc": "The misadventures of two modern-day Stone Age families, the Flintstones and the Rubbles.",
