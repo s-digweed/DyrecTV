@@ -184,6 +184,10 @@
 "n": "Will the Real Captain Try to Stand Up?",
 "o": "The town drunk poses as Captain to impress his visiting daughter."
 },
+"1062|2|1": {
+"n": "The Singing Mountie",
+"o": "A mountie is after the burglar of Banff, whom he believes is Agarn's look-a-like French Canadian cousin, Lucky Pierre Agarniere."
+},
 "1063|1|1": {
 "n": "Tempestuous Temperaments",
 "o": "Fuu is a part-time teahouse worker whose life changes forever when two vagabond warriors, Mugen and Jin, stumble into her place of business and end up in hot water with the local magistrate."
@@ -375,6 +379,10 @@
 "10821|2|3": {
 "n": "Blue's ABCs",
 "o": "This episode is all about books, words and letters. Steve himself has A Really Great Book, although we never do get to find out the contents of it. To fit with the theme, various objects are labeled such as the Thinking Chair and even Steve himself. By reading off a grocery list, we help Mr. Salt and Mr. Pepper to due their grocery shopping in order to feed a hungry Paprika. Later, we skiddoo into a storybook and determine the correct order of words to make complete sentences through visual and contextual clue"
+},
+"10821|2|4": {
+"n": "Math!",
+"o": "This episode looks at math, mostly counting, but also basic addition and subtraction. We count the steps that it takes to get to various locations. We also help some of our friends with figuring out who has more or less of something. Then, after figuring that out, we help them to total it. We also skiddoo into a present (gift) store, where Steve takes care of buying a new crayon that he needs and even picks up a special extra something."
 },
 "10821|3|19": {
 "n": "Blue's Big Musical",
@@ -2868,6 +2876,10 @@
 "n": "The Exiles",
 "o": "With Maya now a crew member the Alphans discover a young couple called Cantor and Zova who have been in suspended animation for some while. They claim that they are exiles from the planet Golos, following an invasion, and ask for the help of Alphan crew members to restore the planet to them. Helena and Tony accompany them to the planet Golos, where it is apparent that they are not the young innocents they appeared to be."
 },
+"134|2|3": {
+"n": "Journey to Where",
+"o": "A transmission from Dr. Logan in Texas City leads the Alphans to believe that they can finally land back on Earth, though they have travelled through time and, when they touch down in Texas City, they will be in the twenty-second century. However, due to a hitch, they find themselves in a barren and hostile environment. It is Scotland in the fourteenth century where the Scots are at war with the English invaders."
+},
 "13655|1|10": {
 "n": "The Hand That Feeds You",
 "o": "Sachi goes missing in Hong Kong while the Street Fighters are investigating a local drug operation."
@@ -3204,6 +3216,10 @@
 "n": "Kidnapped",
 "o": "Static's dad is kidnapped by Omnara, a scientist who once worked for Alva and who now wants to raid Alva's labs in an effort to control world technology."
 },
+"1487|4|13": {
+"n": "Power Outage",
+"o": "all the Bang Babies--Static and Gear included--begin to lose their powers, thanks to Dr. Donald Todd."
+},
 "1487|4|2": {
 "n": "She-Back!",
 "o": "She-Bang returns, to Static and Gear's annoyance. More threatening to Static is Madelyn Spaulding, who breaks some meta-humans out of jail and sends them after him."
@@ -3243,6 +3259,10 @@
 "15130|1|10": {
 "n": "The Ruins' Secret",
 "o": "Genki and friends arrive in Heaven Canyon via the iron bird. In the canyon are humans mining “mystery disks” under the oppression of Moo. Are Genki and his friends strong enough to defeat them and free the imprisoned humans?"
+},
+"15130|1|11": {
+"n": "Pixie's Defeat",
+"o": "After scaling a cliff, Genki and Mocchi must free their captured comrades and find a way to defeat Clay, Pixie, and Big Blue!"
 },
 "15130|1|13": {
 "n": "Moo Revealed",
@@ -3339,6 +3359,10 @@
 "1517|1|1": {
 "n": "We Gotta Get Out of This Place",
 "o": "After learning their field test is suspended because they aren't ready, the Space Cases try to prove themselves by making contact with the Christa, an alien ship outside Star Academy. While Commander Goddard and Miss Davenport look for them on the ship, the Christa is pulled through a spatial rip sending them all on a journey they learn will take over seven years to return home."
+},
+"1517|1|2": {
+"n": "Who Goes Where",
+"o": "After rescuing a teddy bear from Space for Rosie, Radu discovers a plot onboard the ship.  But is it true or is he just imagining it?"
 },
 "1530|1|10": {
 "n": "Lonesome George",
@@ -4152,6 +4176,10 @@
 "n": "",
 "o": ""
 },
+"18241|2|6": {
+"n": "",
+"o": ""
+},
 "1835|2|13": {
 "n": "Bye-Bye Kenan (2)",
 "o": "When the Rockmores finally get to Pumus, Montana, their new home, they find it is hillbilly country. The house is a little cabin and the bed has holes in it. The worst thing is they run into a bear lead there by none other than Kel!"
@@ -4372,6 +4400,10 @@
 "n": "The Face of Truth",
 "o": "The capture of the \"skinny\" Colonel T'Phai reveals that the entire race are being mentally controlled by the bugs and that they are using the planet for fuel and plan to blow it up after they are done. Can the Roughnecks stop the bugs in time?"
 },
+"1890|1|26": {
+"n": "Betrayal",
+"o": "Arriving on the planet of Tophet, the Roughnecks are surprised to meet an advanced indigenous species. They claim the bugs came, but couldn't adapt to their climate and died... But where are all the corpses then?"
+},
 "1890|1|3": {
 "n": "Handle with Care",
 "o": "The squad is assigned to assist intelligence officer Earle Walker in capturing a live Plasma Bug and bringing it back through enemy territory."
@@ -4547,6 +4579,10 @@
 "1952|8|20": {
 "n": "Space Mutiny",
 "o": "In the theater, the crew watches as a beefcake space pilot attempts to stop a mutiny on a ship with a giant boiler room in \"Space Mutiny\" (1988).\n\nMeanwhile, on the SOL, Crow is pretty sure he is a Bellerian."
+},
+"1952|8|21": {
+"n": "Time Chasers",
+"o": "In the theater, the crew watches as a physics teacher turns his light plane into a time machine and travels to the future to stop his future self from destroying the world in \"Time Chasers\" (1994).\n\nMeanwhile, on the SOL, Crow messes with the timeline when he goes into the past."
 },
 "1952|8|4": {
 "n": "The Deadly Mantis",
@@ -5239,6 +5275,10 @@
 "2098|1|42": {
 "n": "Joker's Wild",
 "o": "When a billionaire builds a casino called the Joker's Wild, the Joker breaks out of Arkham Asylum to destroy it."
+},
+"2098|1|43": {
+"n": "His Silicon Soul",
+"o": "A confused robot that believes he is Batman causes problems for the real Dark Knight."
 },
 "2098|1|44": {
 "n": "Off Balance",
@@ -6976,6 +7016,10 @@
 "n": "A Tiger by the Tail",
 "o": "Eliza reunites with a Siberian Tiger, and is stunned when the tiger turns on her. Eliza's visiting Grandma Sophie helps her overcome her fears just as she is overcoming her own."
 },
+"2408|2|27": {
+"n": "Forget Me Not",
+"o": "When the Thornberrys visit Nigel's friend Jomo, they search for an elephant named Rebecca that Nigel saved 20 years earlier. As the family attends to an elephant stuck in a mudhole, Eliza bonds with Rebecca, only to learn that she is old and ready to die."
+},
 "2416|1|23": {
 "n": "Town Hall Terrors",
 "o": "Realizing that the castle needs major repairs, Duckula goes to the town council to get a grant to repair it. When he gets the grant, he gives the money to some tricksters who build a railroad right through the castle."
@@ -7503,6 +7547,10 @@
 "2560|1|20": {
 "n": "Court Martial",
 "o": "Foster is suspected of being a security leak, but during the trial, Straker and his colleagues discover that Foster's apartment was bugged and shut down the disreputable business that is selling the spy gear."
+},
+"2560|1|21": {
+"n": "Computer Affair",
+"o": "A SHADO investigation reveals that romance may be complicating Moonbase operations."
 },
 "2560|1|9": {
 "n": "Destruction",
@@ -8171,6 +8219,10 @@
 "2886|1|28": {
 "n": "Sailor Bud",
 "o": "Bud trying to help an injured man and his wife marooned on a sailboat, has to call desperately for help from Flipper when the boat becomes caught in treacherous coral reefs."
+},
+"2886|1|29": {
+"n": "The Call of the Dolphin",
+"o": "Flipper, being a pack animal by instinct, is attracted by the sound of a school of dolphins and nothing Porter, Sandy or Bud can do will bring him back."
 },
 "2886|1|3": {
 "n": "SOS Dolphin",
@@ -9448,6 +9500,14 @@
 "n": "My Funny Valentine",
 "o": "When Jet brings in a fugitive from Faye’s past, the rebellious beauty must decide whether to turn him in – or give an old flame one last chance."
 },
+"30991|1|12": {
+"n": "Speak Like a Child",
+"o": "When a mysterious package arrives, Faye disappears on a gambling binge, and Spike and Jet embark on a frustrating search for ancient technology!"
+},
+"30991|1|13": {
+"n": "Asteroid Blues",
+"o": "Spike and Jet head to Tijuana to track down an outlaw smuggling a dangerous drug known as blood-eye. Jet wants the bounty, but Spike has eyes for a far prettier prize."
+},
 "30991|1|18": {
 "n": "Mushroom Samba",
 "o": "After the Bebop crash lands, Ed and Ein’s search for food turns up some very expensive mushrooms with psychedelic side effects!"
@@ -10060,6 +10120,10 @@
 "n": "Old Reliable",
 "o": "Davis, Kari, and T.K. find that their Digimon can't Digivolve. Cody is attacked by Thundermon, leading to Armadillomon's unexpected digivolution into Ankylomon."
 },
+"31654|2|6": {
+"n": "Family Picnic",
+"o": "Mimi and the new DigiDestined have a picnic in the Digital World. But Mimi falls into a hole and, along with Yolei, is separated from the rest of the DigiDestined."
+},
 "31713|1|1": {
 "n": "The Beginning of a Journey",
 "o": "Ryu receives an unexpected letter from his best friend Ken Masters, inviting him to America. Ryu decides to accept and meets in San Francisco with his old friend. After catching up, they go to a pub, where they find and easily beat up some military thugs. Afterward, the leader of the thugs, Sergeant Guile, enters the bar."
@@ -10400,6 +10464,10 @@
 "n": "Star of the East",
 "o": "An Eastern dictator named El Hudat arrives in Marineville, wishing to become a member of the World Aquanaut Security Patrol. However, just before his enrolment, he is deposed by a revolution back in his home country."
 },
+"3454|1|21": {
+"n": "Invisible Enemy",
+"o": "Troy and Phones rescue a comatose man and take him back to Marineville for treatment. Unknown to them, the man is actually in a controlled hypnotic trance as part of a plan to render everyone in Marineville unconscious and open to attack."
+},
 "3477|1|10": {
 "n": "Big Fish",
 "o": "Joe tries to salvage a missing submarine."
@@ -10444,6 +10512,10 @@
 "n": "Talkdown",
 "o": "Joe takes on the patterns of another pilot and uses it to fly a plane, but problems soon arise and Joe life is put in danger. Can Joe Save the day and his life."
 },
+"3477|1|21": {
+"n": "Breakout",
+"o": "Two escaped convicts kidnap the Canadian Prime Minister and demand a $1m ransom. Joe tries to save him but ends up captured as well."
+},
 "3477|1|9": {
 "n": "Splashdown",
 "o": "When two scientists mysteriously go missing during plane crashes, Joe takes on the brain pattern of a US Air Force test pilot to so that Mac will not be the next victim."
@@ -10479,6 +10551,10 @@
 "34782|1|16": {
 "n": "Karma",
 "o": "The flashback to the Heian period continues. Tsuna Watanabe leads his clan and his Kugai into battle against the Imperial forces as the two young kais realize they are the tools of those around them. The evil regent Einyo manipulates Tsuna into unleashing the full power of the Kugai. The willpower of Yushiro and Miharu bring an end to the impending terror, which leads to the defeat Einyo and the death of Tsuna. The new leaders of the Watanabe clan agree to bury the secrets of the Kugai and retreat back into the mists of time. In the present, Yushiro and Miharu gain a greater understanding of their place in the continuing legacy of the kai."
+},
+"34782|1|17": {
+"n": "Chaos",
+"o": "Yushiro and Miharu hide out in the Japanese slums, where they are helped by Wan, a gang member. Wan is actually a former member of Symbol and is recruited by Symbol to capture the two. Meanwhile, Kazukiyo, Hirokawa and Nishida plan their next move with the TAs, knowing that upcoming grain export news from the U.S. is sure to cause panic among the populace."
 },
 "34782|1|2": {
 "n": "Opening Movements",
@@ -12048,6 +12124,14 @@
 "n": "Encounter of Destiny",
 "o": "Following their narrow victory against Purple Shadow, Project D's reputation is at stake after a pair of imposters parade around Saitama. Initially Takumi seems oblivious to the incident, but takes notice after he is mistakenly blamed for taking advantage of a girl. Meanwhile, the final stage of Project D's expeditions is upon them, and is to be the hardest yet."
 },
+"40424|4|10": {
+"n": "Full Stop",
+"o": "As the battle get more dangerous, several confessions come into play that create the full picture behind the feud between Ryosuke and Rin, and how Rin's actions played a huge part in Kaori's suicide. But as they approach the end of the track, Rin's tires and brakes are completely shot, turning his R32 into an unstoppable weapon."
+},
+"40424|4|11": {
+"n": "Full Stop, Continued...",
+"o": "As the out-of-control FC and R32 hurtles down the mountain, only a miracle can stop these two missiles from spectacularly crashing! Meanwhile, Project D prepares for their last battle of Kanagawa against the secretive Team Sidewinder. That is, until the SpeedStars find out that Takumi’s opponent will be an Eight-Six."
+},
 "40424|4|4": {
 "n": "Revenge Battle of Fate",
 "o": "Kanagawa's Second Line will be against RT Katagiri, where Takumi encounters Kai Kogashiwa: a former rival from Irohazaka; graduated from street racing and now a professional racer with his MR-S. However, Takumi is starting to show a \"Zone\" that had evolved from the Purple Shadow races, a zone that even Ryosuke cannot explain. The winner of this race is up in the air."
@@ -12524,6 +12608,14 @@
 "n": "Barf-michi's Big Fight",
 "o": "At sunset, While Ippo's mother prepares the material for fishing, it can hardly his training, sorry for being late to help his mother. The next day at Kamogawa club, while everybody is training, the coach delivers some news: Aoki and Kimura are registered in Class A tournament - a competition of the highest level. Ippo learns with astonishment that it is also registered for this tournament. But always with astonishment, Geromichi learns that he was included in Pro test."
 },
+"42705|1|42": {
+"n": "Sharing a Dream",
+"o": "Ippo thinks of quitting boxing."
+},
+"42705|1|43": {
+"n": "The Speed Star",
+"o": "Ippo gets ready for his match against Saeki the Speed Star."
+},
 "42705|1|5": {
 "n": "3 Months to Counter",
 "o": "Ippo trains for a rematch."
@@ -12748,6 +12840,10 @@
 "n": "Don't Beetlejuice and Drive",
 "o": "BJ and Doomie are caught distributing phony driver's licenses and sent to traffic school. But BJ's got a plan to escape, and winds up as...a hero?"
 },
+"4288|4|58": {
+"n": "Robbin Juice of Sherweird Forest",
+"o": "Yes, Beetlejuice moves to Sherweird Forest and attempts to steal from the rich and...what was that other part again? Oh well. But then the Sheriff of RottingHam kidnaps Lydia and he must rescue her from Prince John DonJuan, the Sherweird Florist, before she crumbles under his bad puns."
+},
 "4289|1|1": {
 "n": "The Accident",
 "o": "On her way home from school Alex Mack is practically hit by a truck. The truck is carrying a top-secret chemical and spills it on Alex. Alex learns later that she has magical powers and shares this secret with her sister, Annie, and best friend, Raymond."
@@ -12951,6 +13047,10 @@
 "4303|1|1": {
 "n": "The Last Son of Krypton (1)",
 "o": "Jor-El, a Kryptonian scientist and Council Member, rescues his son Kal-El from the dying planet by launching the baby to Earth."
+},
+"4303|1|11": {
+"n": "My Girl",
+"o": "Clark's childhood sweetheart Lana Lang comes to Metropolis, and puts her own life in danger by trying to spy on Lex Luthor for Superman."
 },
 "4303|1|4": {
 "n": "Fun and Games",
@@ -13191,6 +13291,10 @@
 "4378|1|20": {
 "n": "The Forbidden Planet",
 "o": "At Space Observatory 1, Matt and Dr. Stamp work on a new Ultrascope space probe. However, the people of the planet the probe is sent to observe don't take too kindly to being watched and kidnap the scientists."
+},
+"4378|1|21": {
+"n": "Robert to the Rescue",
+"o": "While stargazing, Prof. Matic discovers a new planet, but it doesn't read on any electronic instruments. Curious, Steve and the others set out in the XL5 to investigate, and find that the planet is more sinister than first thought..."
 },
 "4378|1|9": {
 "n": "Flying Zodiac",
@@ -13666,6 +13770,10 @@
 },
 "45116|1|16": {
 "n": "Demon of Midday",
+"o": ""
+},
+"45116|1|17": {
+"n": "That Which Controls Space",
 "o": ""
 },
 "45116|1|2": {
@@ -14800,6 +14908,10 @@
 "n": "Where's Terry?",
 "o": "After a rare night out with his friends, Terry follows a suspicious figure out in the subway. Everyone is worried when he fails to reappear the following morning, and Bruce Wayne takes it upon himself to find him. When he asks Max about Terry's last whereabouts, she insists on coming along, despite his protests. Meanwhile, Batman wakes up in an underground tunnel under the hostile glare of a young boy, a runaway who lives in the tunnels. The boy wants Batman off of his turf as soon as possible, and tries to help him leave. It turns out that the suspicious figure is none other than Shriek's assistant, who is helping the twisted sound genius with his new plan. Shriek causes a cave-in to trap Batman and the boy, who starts to express his long-standing hostility toward Batman. As Max and Bruce work toward finding Terry, and Batman and the boy try to escape, each learns to appreciate the others' skills -- until Shriek reveals himself from the shadows."
 },
+"513|2|26": {
+"n": "Ace in the Hole",
+"o": "While Terry is out walking Ace, Bruce Wayne's dog, Ace savagely attacks a suspicious-looking man on the street and then runs away. When Bruce traces the serial number on the man's gun, he discovers the man is none other than Ronny Boxer, a longtime purveyor of illegal sports, including dog sports. Boxer is also Ace's former owner; Bruce took him in when Boxer's dog-fighting ring was busted by the police. While Terry goes undercover to get close to Boxer, Bruce looks for Ace, all the while wondering exactly what Boxer did to Ace in the past."
+},
 "513|2|3": {
 "n": "Joyride",
 "o": "An experimental military warcraft makes an emergency landing in the middle of nowhere, where it's seized by a bunch of Jokerz out initiating a new member. Batman and its designer, Dr. Price, race to stop the Jokerz before they lay waste to the city -- and before the nuclear core goes critical."
@@ -15019,6 +15131,10 @@
 "5368|2|36": {
 "n": "War Dog",
 "o": "Jeff persuades a neighbor to buy a rehabilitated war dog, only to have the dog exhibit aggressive behavior. Joe Brown: James Griffith."
+},
+"5368|2|37": {
+"n": "The Haircut",
+"o": "Ellen battles with Jeff to go get a haircut--until the unexpected happens."
 },
 "5368|2|5": {
 "n": "The School",
@@ -16664,6 +16780,10 @@
 "n": "My Dinner Without Andre",
 "o": "Once again Skeeter tries to help Bobby by telling Nina that Bobby is a gourmet chef. Once again there's a problem, Bobby can't cook! Never fear Skeeter's got a plan!"
 },
+"6510|1|5": {
+"n": "Tyrannosaurus Wrecked",
+"o": "On a school trip to the Natural History museum Bobby slips on a sandwich and knocks down a nineteen foot tall T-Rex skeleton. So who do you reckon sneaked the sandwich in the museum and who has a plan to fix it? Surprise, surprise it's Skeeter!"
+},
 "6510|1|7": {
 "n": "Mo' Skeeter Blues",
 "o": "Skeeter accidentally destroys the tape of a single Andre is supposed to play for his executives. Skeeter manages to get the artist to record another song and gets some friends to help make it a potential hit. Andre returns with the executives to find Skeeter, Bobby and the crew in the studio mixing up some tasty sounds."
@@ -17444,6 +17564,10 @@
 "n": "Smell Ya Later",
 "o": "Slappy faces off against her smelly old rival Stinkbomb D. Bassett in order to get her nuts."
 },
+"82|1|157": {
+"n": "Woodstock Slappy",
+"o": "In 1969, Slappy and Skippy head for their summer cottage in Woodstock, New York, but find themselves in the middle of the Woodstock Music Festival."
+},
 "82|1|87": {
 "n": "Very Special Opening",
 "o": "The Warners announce that this will be a very special episode due to characters being mixed up."
@@ -17635,6 +17759,10 @@
 "932|1|2": {
 "n": "Master of the House",
 "o": "Seeking out allies, Blackarachnia and Cheetor discover that the entire Transformer population of Cybertron has mysteriously vanished. Rescuing them from a Vehicon attack, Optimus discovers the truth about Cybertron."
+},
+"932|1|3": {
+"n": "Fires of the Past",
+"o": "While searching for clues to their missing memories, Blackarachnia and Rattrap encounter Jetstorm, Thrust, and Tankor -- three deadly new Vehicon generals created by Megatron."
 },
 "932|1|4": {
 "n": "Mercenary Pursuits",
@@ -17923,6 +18051,10 @@
 "962|1|25": {
 "n": "Monster in the Monastery",
 "o": "During a trip to Nepal, a band of terrorists disguised as yetis attempt to overthrow the local spiritual/government leader (a Dalai Lama-style figure) who is an old friend of Dr. Quest's."
+},
+"962|1|26": {
+"n": "The Sea Haunt",
+"o": "Responding to a maritime distress signal in the Java Sea (east of Indonesia), the Quest group is stranded aboard an abandoned freighter ship with an (amphibious) sea monster."
 },
 "962|1|3": {
 "n": "The Curse of Anubis",
@@ -18541,6 +18673,10 @@
 "nm": "",
 "ov": ""
 },
+"animaniacs|1|157": {
+"nm": "",
+"ov": ""
+},
 "animaniacs|1|94": {
 "nm": "",
 "ov": ""
@@ -18801,6 +18937,10 @@
 "nm": "Where's Terry?",
 "ov": "When Terry goes missing, Wayne and Max go searching for him."
 },
+"batman beyond|2|26": {
+"nm": "Ace in the Hole",
+"ov": "When Ace spots the man who abused him into becoming a sport fighting dog, he chases him and gets lost from his guardians."
+},
 "batman beyond|2|4": {
 "nm": "Lost Soul",
 "ov": "When a digitized consciousness of a deceased computer genius is revived, it starts causing havoc throughout the city before it decides to take over the systems of Terry's batsuit next."
@@ -18913,6 +19053,10 @@
 "nm": "Joker's Wild",
 "ov": "When a billionaire builds a casino called the Joker's Wild, the Joker breaks out of Arkham Asylum to destroy it."
 },
+"batman the animated series|1|43": {
+"nm": "His Silicon Soul",
+"ov": "A confused robot that believes it is Batman causes problems for the real Dark Knight."
+},
 "batman the animated series|1|44": {
 "nm": "Off Balance",
 "ov": "Batman investigates a notorious global crime cartel, the Society of Shadows, which has begun to operate in Gotham City."
@@ -19004,6 +19148,10 @@
 "beast machines|1|2": {
 "nm": "Master of the House",
 "ov": "The Maximuls begin to understand and master their new bodies, only to find that Cybertron is now under the control of a old enemy."
+},
+"beast machines|1|3": {
+"nm": "",
+"ov": ""
 },
 "beast machines|1|6": {
 "nm": "The Weak Component",
@@ -19253,6 +19401,10 @@
 "nm": "",
 "ov": ""
 },
+"beetlejuice|4|58": {
+"nm": "Robbin Juice of Sherweird Forest",
+"ov": "When a Neitherworld forest containing the most delicious beetles is threatened by Prince Don John and the Sheriff of Rotting-Ham, Lydia convinces Beetlejuice to become \"Robbin'\" Hood - but \"outlaw\" isn't so selfless."
+},
 "berserk|1|1": {
 "nm": "Kuroi kenshi",
 "ov": "The Black Swordsman is coming."
@@ -19473,6 +19625,10 @@
 "nm": "The Greatest Villain",
 "ov": "Beck once again busts out of jail and captures Roger as part of a scheme. Copying Roger's face and voice, he commands the Big O to go on a rampage."
 },
+"big o|2|6": {
+"nm": "Eyewitness",
+"ov": "A serial killer is going around killing androids, prompting the government to put a new inspector on board. Roger begins his own investigation and runs into Angel."
+},
 "blue s clues|1|1": {
 "nm": "",
 "ov": ""
@@ -19558,6 +19714,10 @@
 "ov": ""
 },
 "blue s clues|2|3": {
+"nm": "",
+"ov": ""
+},
+"blue s clues|2|4": {
 "nm": "",
 "ov": ""
 },
@@ -19742,6 +19902,10 @@
 "ov": "While Tetsu drifts aimlessly across the open ocean, he sees his life in flashbacks before finally slipping unconscious. When he wakes up, he's surprised (and unnerved) to find himself at the mercy of his own enemy."
 },
 "captain america|1|11": {
+"nm": "",
+"ov": ""
+},
+"captain america|1|12": {
 "nm": "",
 "ov": ""
 },
@@ -20201,6 +20365,10 @@
 "nm": "",
 "ov": ""
 },
+"cousin skeeter|1|5": {
+"nm": "",
+"ov": ""
+},
 "cousin skeeter|1|8": {
 "nm": "",
 "ov": ""
@@ -20312,6 +20480,14 @@
 "cowboy bebop|1|11": {
 "nm": "Toys in the Attic",
 "ov": "A mysterious something is sneaking around the Bebop and biting the crew, leaving nasty purple welts. Eventually, Spike is the only one left, and must prepare himself to save the ship."
+},
+"cowboy bebop|1|12": {
+"nm": "Jupiter Jazz: Part 1",
+"ov": "Faye disappears with all the money on Bebop. Ed tries to find her and discovers a \"Code Name Julia\" on Jupiter's moon, Callisto, which makes Spike believe that it's his Julia."
+},
+"cowboy bebop|1|13": {
+"nm": "Jupiter Jazz: Part 2",
+"ov": "Faye is attacked and later helped by Gren, who holds a grudge against Vicious. After explaining his story to Faye, he chases after Vicious, and when he and Spike end up reaching him, a three-way battle takes place."
 },
 "cowboy bebop|1|2": {
 "nm": "Stray Dog Strut",
@@ -22677,6 +22853,10 @@
 "nm": "Will the Real Captain Try to Stand Up",
 "ov": "Captain Parmenter is temporarily replaced by the town drunk to impress his visiting daughter."
 },
+"f troop|2|1": {
+"nm": "The Singing Mountie",
+"ov": "Shades of Nelson Eddy as a singing Mountie shows up looking for Agarn's French Canadian cousin."
+},
 "family double dare|3|18": {
 "nm": "",
 "ov": ""
@@ -22857,6 +23037,10 @@
 "nm": "Barf-michi's Big Fight",
 "ov": "Aoki, Kimura, and Ippo all try going A-class. Yamada has his first fight. All the guys want to go to training camp."
 },
+"fighting spirit|1|43": {
+"nm": "The Speed Star",
+"ov": "Ippo Prepares for his match against Saeki, the speed star, by trying to improve his movements and become faster."
+},
 "fighting spirit|1|5": {
 "nm": "Three months for the counter",
 "ov": "Ippo begins training with coach Kamogawa for about in order to prepare for a rematch with Miyata. During that time, he begins working on more techniques. Also, he learns more about Miyata's father, who was a former professional bo..."
@@ -22928,6 +23112,10 @@
 "fireball xl5|1|20": {
 "nm": "",
 "ov": ""
+},
+"fireball xl5|1|21": {
+"nm": "Robert to the Rescue",
+"ov": "Professor Matic founds a planet on his new telescope, though it is not caught on the World Patrol space scanner. Steve, Venus and the Professor take XL5 to the so-called planet, which is a metal star inhabited by evil aliens, who ..."
 },
 "flcl|1|1": {
 "nm": "Furikuri",
@@ -23024,6 +23212,10 @@
 "flipper 1964|1|28": {
 "nm": "",
 "ov": ""
+},
+"flipper 1964|1|29": {
+"nm": "The Call of the Dolphin",
+"ov": "The boys fear they are losing their best friend when Flipper chooses dolphin noises over them, even putting Bud's life in danger."
 },
 "flipper 1964|1|3": {
 "nm": "",
@@ -23533,6 +23725,10 @@
 "nm": "",
 "ov": ""
 },
+"freakazoid|1|28": {
+"nm": "",
+"ov": ""
+},
 "freakazoid|1|30": {
 "nm": "",
 "ov": ""
@@ -23864,6 +24060,10 @@
 "gasaraki|1|16": {
 "nm": "Shukugô",
 "ov": "The history of the Kugutsu continues to play out as Yushiro and Miharu's spiritual ancestors move in on the capitol. When fully confronted by the horrors that the Kugai can bring, the \"terror\" is unleased."
+},
+"gasaraki|1|17": {
+"nm": "Kondô",
+"ov": "Yushiro and Miharu take refuge from the Gowa family in the city's Asian district. Meanwhile, Kazukiyo, Nishida, and Hirokawa move forward with their plans."
 },
 "gasaraki|1|2": {
 "nm": "Jo no mai",
@@ -25373,6 +25573,14 @@
 "nm": "",
 "ov": ""
 },
+"initial d first stage|4|10": {
+"nm": "",
+"ov": ""
+},
+"initial d first stage|4|11": {
+"nm": "",
+"ov": ""
+},
 "initial d first stage|4|4": {
 "nm": "",
 "ov": ""
@@ -25669,6 +25877,10 @@
 "nm": "Talkdown",
 "ov": "After the crash of an F116 prototype aircraft, Joe flies a second prototype to determine the cause of the crash, using the brain patterns of top test pilot Jim Grant."
 },
+"joe 90|1|21": {
+"nm": "Breakout",
+"ov": "A couple of escaped convicts threaten the life of Canadian Prime Minister MacCormack, shelling a rail bridge as the Minister's train is crossing."
+},
 "johnny bravo|3|27": {
 "nm": "",
 "ov": ""
@@ -25820,6 +26032,10 @@
 "jonny quest|1|25": {
 "nm": "",
 "ov": ""
+},
+"jonny quest|1|26": {
+"nm": "The Sea Haunt",
+"ov": "The Quests land themselves smack dab in the heart of a seafarer's fantastic and nightmarish yarn, complete with a ghost ship, a prowling sea monster, a hold full of coffins, and hidden treasure."
 },
 "jonny quest|1|3": {
 "nm": "The Curse of Anubis",
@@ -26196,6 +26412,10 @@
 "lassie 1954|2|36": {
 "nm": "War Dog",
 "ov": "Jeff must prove that a former military dog who has unexplainably attacked the man who Jeff arranged to have the dog is not vicious but responding to some stimulus from army canine training."
+},
+"lassie 1954|2|37": {
+"nm": "The Haircut",
+"ov": "When Jeff and Gramps are finessed by Ellen into going to Gramp's cousin's daughter's wedding, they hatch multiple plots to avoid the haircuts that Ellen wants them to have for the wedding."
 },
 "lassie 1954|2|5": {
 "nm": "The School",
@@ -27097,6 +27317,10 @@
 "nm": "The Ruins' Secret",
 "ov": "Continuing their journey in the \"Iron Bird\", Genki and the others arrive on the other side of \"Heaven's Canyon\" only to soon after encounter baddie Pixie and her minions."
 },
+"monster rancher|1|11": {
+"nm": "",
+"ov": ""
+},
 "monster rancher|1|13": {
 "nm": "Moo Revealed",
 "ov": "Before the gang can start a search for another Mystery Disk, Suezo sees Moo's castle off in the distance. Shortly after, they have their first confrontation with Moo which results in Holly's abduction."
@@ -27438,6 +27662,10 @@
 "ov": ""
 },
 "mystery science theater 3000|8|20": {
+"nm": "",
+"ov": ""
+},
+"mystery science theater 3000|8|21": {
 "nm": "",
 "ov": ""
 },
@@ -28039,6 +28267,14 @@
 },
 "powerpuff girls z|1|12": {
 "nm": "Hatsukoi no shabon dama sono ichi/Hatsukoi no shabon dama sono ni",
+"ov": ""
+},
+"powerpuff girls z|1|13": {
+"nm": "",
+"ov": ""
+},
+"powerpuff girls z|1|14": {
+"nm": "Gyangu rên Gyangu! Sono ichi/Gyangu rên Gyangu! Sono ni",
 "ov": ""
 },
 "powerpuff girls z|1|17": {
@@ -29733,8 +29969,16 @@
 "nm": "The Exiles",
 "ov": "With Maya now a crew member, the Alphans discover a young couple called Cantor and Zova who have been in suspended animation for some while. They claim that they are exiles from the planet Golos following an invasion, and ask for ..."
 },
+"space 1999|2|3": {
+"nm": "Journey to Where",
+"ov": "A transmission from Dr. Logan in Texas City leads the Alphans to believe that they can finally land back on Earth through a revolutionary teleportation process. The downside is that it is now 2120 on Earth and the surface has beco..."
+},
 "space cases|1|1": {
 "nm": "",
+"ov": ""
+},
+"space cases|1|2": {
+"nm": "Who Goes Where",
 "ov": ""
 },
 "space ghost coast to coast|1|1": {
@@ -30081,6 +30325,10 @@
 "nm": "",
 "ov": ""
 },
+"starship troopers|1|26": {
+"nm": "",
+"ov": ""
+},
 "starship troopers|1|3": {
 "nm": "Maria",
 "ov": ""
@@ -30169,6 +30417,10 @@
 "nm": "",
 "ov": ""
 },
+"static shock|4|13": {
+"nm": "",
+"ov": ""
+},
 "static shock|4|2": {
 "nm": "She-Back!",
 "ov": "She-Bang comes back to town and teams up with Static and Gear."
@@ -30244,6 +30496,10 @@
 "stingray 1964|1|20": {
 "nm": "Star of the East",
 "ov": "An Eastern dictator named El Hudat arrives in Marineville, wishing to become a member of the World Aquanaut Security Patrol."
+},
+"stingray 1964|1|21": {
+"nm": "",
+"ov": ""
 },
 "street fighter ii v|1|1": {
 "nm": "The Beginning of a Journey",
@@ -30416,6 +30672,10 @@
 "superman the animated series|1|1": {
 "nm": "The Last Son of Krypton: Part I",
 "ov": "Jor-El, unable to convince the Kryptonian government of the pending destruction of the planet, plans to save his son while Brainiac makes him a fugitive."
+},
+"superman the animated series|1|11": {
+"nm": "My Girl",
+"ov": "Clark reunites with his old girlfriend, Lana Lang, who volunteers to spy for him on her new lover, Lex Luthor."
 },
 "superman the animated series|1|4": {
 "nm": "Fun and Games",
@@ -32437,6 +32697,10 @@
 "nm": "",
 "ov": ""
 },
+"the wild thornberrys|2|27": {
+"nm": "Forget Me Not",
+"ov": "When the Thornberrys visit Nigel's friend Jomo, they search for an elephant, Rebecca, that Nigel saved twenty years ago. As the family attends to an elephant stuck in a mudhole, Eliza bonds with Rebecca, only to learn that she is ..."
+},
 "the world of david the gnome|1|1": {
 "nm": "",
 "ov": ""
@@ -32700,6 +32964,10 @@
 "ufo|1|20": {
 "nm": "Court Martial",
 "ov": "When Straker complains to Henderson that his phone has been tapped he is told that it is to trap a spy within SHADO, who has recently leaked information to the press. When a second leak occurs, evidence points to Foster, who is co..."
+},
+"ufo|1|21": {
+"nm": "Computer Affair",
+"ov": "Three Interceptors are sent to frustrate a UFO attack but one collides with the UFO, killing the pilot, Ken Matthews. Lieutenant Gay Ellis was giving the pilots their instructions and Straker suspects she sacrificed Matthews to spare another pilot, Mark Bradley, her apparent lover. Psychological tests on Gay and Mark, as processed by a computer, confirm that they are in love but both deny it. When an alien lands on Earth, Gay sends Mark to capture it, to prove that she is impartial and prepared to risk his life. He comes through and goes on a date with her. Straker tells them that if Gay had followed official SHADO protocol all three pilots would have been killed."
 },
 "weinerville|1|7": {
 "nm": "Giant Spider",
@@ -107938,6 +108206,10 @@
 },
 "9050|2|5": {
 "n": "The Greatest Villain",
+"o": ""
+},
+"9050|2|6": {
+"n": "Eyewitness",
 "o": ""
 },
 "93316|1|96": {

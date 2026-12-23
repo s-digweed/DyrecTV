@@ -1,9 +1,9 @@
 # ============================================================
-# DESCRIPTION REPORT  (2026-12-22 09:51 UTC)
-#   episode-specific: 824
-#   fixed show-blurb: 8  (hand-supplied, intentional)
-#   generic (blurb) : 145
-#   none            : 113
+# DESCRIPTION REPORT  (2026-12-23 09:34 UTC)
+#   episode-specific: 832
+#   fixed show-blurb: 14  (hand-supplied, intentional)
+#   generic (blurb) : 134
+#   none            : 98
 # These programmes do NOT have an episode-specific description.
 # Reason is given after each line, with the feed episodeNumber
 # (epNum=, blank = the API gave none). To set a real one, paste into
@@ -18,7 +18,6 @@
     ("Batman Christmas with the Joker", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Batman Holiday Knights", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("Batman Invasion Of The Secret Santas", "(no episode name)"): "",   # epNum=  no description found anywhere
-    ("Batman Mask of The Phantasm (1993)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Cavemen's Christmas", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("Daughters of Darkness (1971)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Dbz Abridged Christmas Tree Of Might 1", "(no episode name)"): "",   # epNum=  no description found anywhere
@@ -37,35 +36,35 @@
     ("Ed Edd Eddy Jingle Jingle Jangle", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Family Double Dare", "Episode 24"): "",   # epNum=76  S/E set but no DB/OMDb/TAM episode overview
     ("Fantastic Four", "The Deadly Director"): "",   # epNum=19  no S/E resolved -> show-level blurb
+    ("Figure it Out Family Style", "(no episode name)"): "",   # epNum=8  no description found anywhere
     ("Freakazoid In Arms Way", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("GaoGaiGar", "Demon of Midday"): "",   # epNum=16  S/E set but no DB/OMDb/TAM episode overview
+    ("GaoGaiGar", "That Which Controls Space"): "",   # epNum=17  S/E set but no DB/OMDb/TAM episode overview
     ("Garfield Christmas", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("George and Juniors Christmas Spectacular", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
+    ("Ghost in the Shell", "DI: Reactivation - REEMBODY"): "",   # epNum=27  no S/E resolved -> show-level blurb
+    ("Ghost in the Shell", "DI: Well-Fed Me - NIGHT CRUISE"): "",   # epNum=28  no S/E resolved -> show-level blurb
     ("Gundam Wing Endless Waltz", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Hamtaro Merry Christmas", "(no episode name)"): "",   # epNum=  no description found anywhere
-    ("Home Movies", "Mortgages and Marbles"): "",   # epNum=11  no S/E resolved -> show-level blurb
     ("I Am Weasel Happy Baboon Holidays", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("I Am Weasel I Rs first Bike", "(no episode name)"): "",   # epNum=  no description found anywhere
+    ("Interstella 5555: The 5tory of the 5ecret 5tar 5ystem (2003)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Iron Man", "The Dream Master, If A Man Be Mad, Duel In Space"): "",   # epNum=12  no S/E resolved -> show-level blurb
     ("Johnny Bravo Christmas", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Johnny Bravo Twas the Night", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("Justice League Comfort and Joy", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("Lupin the Third: Part II", "Beauty and the Deceased"): "",   # epNum=66  no S/E resolved -> show-level blurb
-    ("Lupin the Third: Part II", "Charity Begins at Home"): "",   # epNum=63  no S/E resolved -> show-level blurb
     ("Lupin the Third: Part II", "Christmas at Tiffany's"): "",   # epNum=64  no S/E resolved -> show-level blurb
     ("Lupin the Third: Part II", "Return of the X Factor"): "",   # epNum=65  no S/E resolved -> show-level blurb
     ("Pokemon Holiday Hi-Jinx", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("Polar Express", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Ranma ½", "Enter Kuno, the Night-Prowling Knight"): "",   # epNum=66  no S/E resolved -> show-level blurb
     ("Ranma ½", "Ranma Gets Weak!"): "",   # epNum=67  no S/E resolved -> show-level blurb
-    ("Ranma ½", "Ranma Goes Back to Jusenkyo at Last"): "",   # epNum=64  no S/E resolved -> show-level blurb
     ("Ranma ½", "The Return of the Hawaiian Headmaster from Hell"): "",   # epNum=65  no S/E resolved -> show-level blurb
     ("Rurouni Kenshin", "A Promise From the Heart, The Secret Sword Technique of Shiden"): "",   # epNum=16  no S/E resolved -> show-level blurb
-    ("Rurouni Kenshin", "Strive for the Grand Championship: Toramaru's Sumo Battle Log!"): "",   # epNum=13  no S/E resolved -> show-level blurb
     ("Rurouni Kenshin", "To Save a Small Life! Lady Doctor Megumi to the Rescue"): "",   # epNum=14  no S/E resolved -> show-level blurb
     ("Rurouni Kenshin", "Two Legendary Manslayers, Two Legendary Slashers"): "",   # epNum=15  no S/E resolved -> show-level blurb
     ("Sailor Moon", "Day of Destiny"): "",   # epNum=40  no S/E resolved -> show-level blurb
-    ("Sailor Moon", "Fractious Friends"): "",   # epNum=38  no S/E resolved -> show-level blurb
     ("Sailor Moon", "The Past Returns"): "",   # epNum=39  no S/E resolved -> show-level blurb
     ("Sailor Moon S Movie", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Space Ghost Christmas", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
@@ -75,5 +74,6 @@
     ("The Light Ray Robot", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("The Space Frog Who Stole Christmas!", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("Tis The Season To Be Smurfy", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
+    ("What Would You Do? (1991)", "Eating Celebrities Leftovers"): "",   # epNum=20  S/E set but no DB/OMDb/TAM episode overview
     ("What Would You Do? (1991)", "Mrs. Mom"): "",   # epNum=19  S/E set but no DB/OMDb/TAM episode overview
     ("Yogi Bears All-Star Comedy Christmas Caper", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb

@@ -1,18 +1,18 @@
 # ============================================================
-# RUN STATUS  (2026-12-22 09:51 UTC)
+# RUN STATUS  (2026-12-23 09:34 UTC)
 #   SIMKL resolver   : ON — 0 extra S/E this run
 #   OMDb descriptions: ON
-#   descriptions     : 824 episode-specific, 8 fixed show-blurb, 145 generic, 113 none (see generic_desc.txt)
+#   descriptions     : 832 episode-specific, 14 fixed show-blurb, 134 generic, 98 none (see generic_desc.txt)
 #   TAM index        : loaded
-#   S/E by name      : 434  (manual pins: 0)
-#   S/E by absolute  : 5
-#   S/E + desc / TAM : 38  (name+S/E+synopsis taken straight from TAM)
-#   master map       : 10  (S/E from your hand-verified sheet)
+#   S/E by name      : 434  (manual pins: 4)
+#   S/E by absolute  : 11
+#   S/E + desc / TAM : 31  (name+S/E+synopsis taken straight from TAM)
+#   master map       : 19  (S/E from your hand-verified sheet)
 #   episode guide    : 192  (authoritative IMDb/TMDB/wiki guide, keyed by absolute #)
-#   abs-resolve Snick: 145  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
-#   repeat-fill      : 2  (re-airings backfilled from a named sibling by episodeNumber)
-#   names from TAM   : 233
-#   S/E withheld     : 62  (listed below)
+#   abs-resolve Snick: 129  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
+#   repeat-fill      : 0  (re-airings backfilled from a named sibling by episodeNumber)
+#   names from TAM   : 225
+#   S/E withheld     : 48  (listed below)
 # ============================================================
 # NEEDS S/E: we have the correct episode NAME (from the feed or
 # TAM) + description, but couldn't confidently resolve a season/
@@ -29,22 +29,16 @@
     ("Dragon Ball Z", "The Arrival of Radditz"): (, ),   # epNum=1
     ("Dragon Ball Z", "The Worlds Strongest Team"): (, ),   # epNum=2
     ("Fantastic Four", "The Deadly Director"): (, ),   # epNum=19
-    ("Home Movies", "Mortgages and Marbles"): (, ),   # epNum=11
     ("Iron Man", "The Dream Master, If A Man Be Mad, Duel In Space"): (, ),   # epNum=12
     ("Lupin the Third: Part II", "Beauty and the Deceased"): (, ),   # epNum=66
-    ("Lupin the Third: Part II", "Charity Begins at Home"): (, ),   # epNum=63
     ("Lupin the Third: Part II", "Christmas at Tiffany's"): (, ),   # epNum=64
     ("Lupin the Third: Part II", "Return of the X Factor"): (, ),   # epNum=65
     ("Ranma ½", "Enter Kuno, the Night-Prowling Knight"): (, ),   # epNum=66
     ("Ranma ½", "Ranma Gets Weak!"): (, ),   # epNum=67
-    ("Ranma ½", "Ranma Goes Back to Jusenkyo at Last"): (, ),   # epNum=64
     ("Ranma ½", "The Return of the Hawaiian Headmaster from Hell"): (, ),   # epNum=65
     ("Rurouni Kenshin", "A Promise From the Heart, The Secret Sword Technique of Shiden"): (, ),   # epNum=16
-    ("Rurouni Kenshin", "Strive for the Grand Championship: Toramaru's Sumo Battle Log!"): (, ),   # epNum=13
     ("Rurouni Kenshin", "To Save a Small Life! Lady Doctor Megumi to the Rescue"): (, ),   # epNum=14
     ("Rurouni Kenshin", "Two Legendary Manslayers, Two Legendary Slashers"): (, ),   # epNum=15
     ("Sailor Moon", "Day of Destiny"): (, ),   # epNum=40
-    ("Sailor Moon", "Fractious Friends"): (, ),   # epNum=38
     ("Sailor Moon", "The Past Returns"): (, ),   # epNum=39
-    ("Sailor Moon", "Tuxedo Unmasked"): (, ),   # epNum=37
     ("Teen Titans", "Episode 257-494"): (, ),   # epNum=40
