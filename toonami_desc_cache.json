@@ -188,6 +188,10 @@
 "n": "The Singing Mountie",
 "o": "A mountie is after the burglar of Banff, whom he believes is Agarn's look-a-like French Canadian cousin, Lucky Pierre Agarniere."
 },
+"1062|2|2": {
+"n": "How to be F Troop Without Really Trying",
+"o": "Everyone except Agarn is transferred, and he must train G Troop whose recruits turn out to be worse than F Troop."
+},
 "1063|1|1": {
 "n": "Tempestuous Temperaments",
 "o": "Fuu is a part-time teahouse worker whose life changes forever when two vagabond warriors, Mugen and Jin, stumble into her place of business and end up in hot water with the local magistrate."
@@ -939,6 +943,10 @@
 "11747|4|17": {
 "n": "Bilko's Grand Hotel",
 "o": "Bilko opens a pizza stand,But it burns down with Paparelli and Zimmerman in charge. So he tries again with a cheap hotel but the same thing happens again."
+},
+"11747|4|18": {
+"n": "Bilko's Credit Card",
+"o": "Bilko signs up the camp to his credit card scheme, the men like the idea, but when it comes time to settle their bills, the camp leave on manoeuvres."
 },
 "11747|4|6": {
 "n": "Bilko Joins the Navy",
@@ -3980,6 +3988,10 @@
 "n": "Underground Munster",
 "o": "The Munsters’ pet Spot runs away from home and is mistaken for a dangerous monster when he is sighted in the sewer.  When Herman goes down the manhole to search for Spot, he too is mistaken for a dangerous monster. The Mayor vows to rid the city of these menaces by using TNT."
 },
+"1712|2|14": {
+"n": "The Treasure of Mockingbird Heights",
+"o": "While searching for a fuse box in the dungeon, Herman and Grandpa discover a secret chamber and a clue to the pirate treasure hidden on the Munsters’ property."
+},
 "1712|2|2": {
 "n": "Herman, the Master Spy",
 "o": "In this Cold War episode, a Russian fishing trawler picks up a scuba-diving Herman in its haul of fish and mistakes him for the missing link. The crew members report their find to Moscow, claiming it puts the Soviets ahead in the “missing link race”. The response from the Commissar is that Herman is an American spy."
@@ -4584,6 +4596,10 @@
 "n": "Time Chasers",
 "o": "In the theater, the crew watches as a physics teacher turns his light plane into a time machine and travels to the future to stop his future self from destroying the world in \"Time Chasers\" (1994).\n\nMeanwhile, on the SOL, Crow messes with the timeline when he goes into the past."
 },
+"1952|8|22": {
+"n": "Overdrawn at the Memory Bank",
+"o": "In the theater, the crew watches as a man living in a dystopian future unwittingly starts a revolution in \"Overdrawn at the Memory Bank\" (1983).\n\nMeanwhile, the Mads are hosting a pledge drive for Pearl.\n\nThis episode features the song \"Loving Lovers Love.\""
+},
 "1952|8|4": {
 "n": "The Deadly Mantis",
 "o": "In the theater, the crew watches as a praying mantis is exposed to atomic radiation and attacks the North Pole in \"The Deadly Mantis\" (1957).\n\nMeanwhile, on Earth, Pearl, Bobo, and Dr. Peanut accidentally (with help from Mike) detonate a bomb that destroys the planet. The crew holds a memorial service for Pearl only for her to call them and vow to hunt them down across space."
@@ -4659,6 +4675,10 @@
 "1974|6|6": {
 "n": "A Day in the Life",
 "o": "Bob's impulsive decision to leave town for a week is received with disastrous emotions by his patients, who seemingly can't make it without him."
+},
+"1974|6|7": {
+"n": "My Son the Comedian",
+"o": "It's no laughing matter for Howard when his 12-year-old son Howie announces he's leaving home to become a comedian."
 },
 "1988|1|10": {
 "n": "Mandora: the Evil Chaser",
@@ -5527,6 +5547,14 @@
 "2126|1|1": {
 "n": "The Honeymoon",
 "o": "In the series opener, Mike Brady, a widower with three boys, marries Carol Martin, a widow with three girls.  Just as the minister says \"I do\" the boy's dog, Tiger gets loose and chases the girl's cat through the wedding party.  Chaos breaks loose which prompts Carol and Mike to yell at their kids to control their pets.  Guilt over yelling at their kids comes into play later during Mike and Carol's honeymoon."
+},
+"2126|1|2": {
+"n": "Dear Libby",
+"o": "An article in an advice column, Dear Libby, draws Marcia's attention.  In the article, an anonymous person is in the same situation as Mike and Carol is in and this particular person is unhappy.  This leads Marcia to draw the conclusion that Mike or Carol wrote the letter.  She later shows the article to the other kids and they devise a plot to keep their newly formed family together."
+},
+"2126|1|3": {
+"n": "Eenie, Meenie, Mommy, Daddy",
+"o": "Cindy has been cast as the fairy princess in the school play.  She's excited that her mom and new dad will be able to see her in the production until she learns she can only invite one parent.  Torn between who she should choose, Cindy fakes an injury to get out of being in the play."
 },
 "2126|4|23": {
 "n": "A Room at the Top",
@@ -6559,6 +6587,10 @@
 "2251|4|2": {
 "n": "Vienna Waits",
 "o": "Alex and Elaine decide to take a vacation together through Europe. However, Alex feels it necessary to tell Elaine in no uncertain terms that they are going together as platonic friends, so there's no resentment if he meets and wants to spend time with any other ladies on vacation. Elaine agrees to this and they decide to do things mostly separately during the days, but to meet up once a day to write post cards together. During the trip, it turns out that Elaine is getting all the action, while Alex is lonely and unhappy. The last night, however, Elaine takes pity on Alex (more or less) and propositions him, suggesting that their friendship is strong enough to endure one night of \"\"love.\"\" They then go off together..."
+},
+"2251|4|3": {
+"n": "Mr. Personalities",
+"o": "Latka begins exhibiting multiple personalities again: not only Vic Ferrari, but also a cowboy, and best of all, he becomes Alex! Elaine refers Latka to her psychiatrist, but meanwhile Latka is becoming even more \"\"Alex\"\"-like than Alex himself: he is a better cab driver and gives better advice to the gang. Alex decides he'd better sit in on a psychiatric session with Latka and Latka/Alex is about to reveal the answer to all of Alex's problems (somehow he has figured out the secret to Alex in the midst of subconsciously becoming him), when he becomes Latka again. This leaves Alex extremely frustrated and after Latka leaves, Alex sticks around to talk to the psychiatrist further."
 },
 "2274|1|1": {
 "n": "Get Away From My Mom",
@@ -9508,6 +9540,14 @@
 "n": "Asteroid Blues",
 "o": "Spike and Jet head to Tijuana to track down an outlaw smuggling a dangerous drug known as blood-eye. Jet wants the bounty, but Spike has eyes for a far prettier prize."
 },
+"30991|1|14": {
+"n": "Gateway Shuffle",
+"o": "Faye teams up with Spike and Jet to track down a gang of space activists that plans on turning the human population into monkeys!"
+},
+"30991|1|15": {
+"n": "Ballad of Fallen Angels",
+"o": "Spike aims to collect the bounty on a member of the Red Dragon Syndicate, but his mission leads him into a deadly showdown with a face from his past!"
+},
 "30991|1|18": {
 "n": "Mushroom Samba",
 "o": "After the Bebop crash lands, Ed and Ein’s search for food turns up some very expensive mushrooms with psychedelic side effects!"
@@ -12132,6 +12172,10 @@
 "n": "Full Stop, Continued...",
 "o": "As the out-of-control FC and R32 hurtles down the mountain, only a miracle can stop these two missiles from spectacularly crashing! Meanwhile, Project D prepares for their last battle of Kanagawa against the secretive Team Sidewinder. That is, until the SpeedStars find out that Takumi’s opponent will be an Eight-Six."
 },
+"40424|4|12": {
+"n": "Brothers",
+"o": "The final battles for Project D are here, and it all starts with the uphill battle between Keisuke's FD and Go Hojo's NSX. But as Rin understands, there is a fundamental difference between his younger brother and Keisuke, one that might determine this race."
+},
 "40424|4|4": {
 "n": "Revenge Battle of Fate",
 "o": "Kanagawa's Second Line will be against RT Katagiri, where Takumi encounters Kai Kogashiwa: a former rival from Irohazaka; graduated from street racing and now a professional racer with his MR-S. However, Takumi is starting to show a \"Zone\" that had evolved from the Purple Shadow races, a zone that even Ryosuke cannot explain. The winner of this race is up in the air."
@@ -12615,6 +12659,14 @@
 "42705|1|43": {
 "n": "The Speed Star",
 "o": "Ippo gets ready for his match against Saeki the Speed Star."
+},
+"42705|1|44": {
+"n": "Blind Spot in the Ring",
+"o": "Ippo fights Saeki."
+},
+"42705|1|45": {
+"n": "The White Fangs of the Wolf",
+"o": "Gero-michi leaves and has to move away."
 },
 "42705|1|5": {
 "n": "3 Months to Counter",
@@ -16692,6 +16744,10 @@
 "n": "The Separation",
 "o": "Rhoda and Joe decide to separate."
 },
+"645|3|2": {
+"n": "Together Again for the First Time",
+"o": "Rhoda goes out with Joe for the first date since their separation and labels it as a weird experience."
+},
 "6460|1|19": {
 "n": "The Snowstorm",
 "o": "A big snowstorm causes havoc in Busytown."
@@ -18178,6 +18234,7 @@
 "pokemon the first movie|": "",
 "pokemon the movie 2000|": "",
 "polar express|": "",
+"tekkonkinkreet|": "2006",
 "the addams family|": "1991",
 "the hobbit|": "1977",
 "the land before time|": "1988",
@@ -20488,6 +20545,14 @@
 "cowboy bebop|1|13": {
 "nm": "Jupiter Jazz: Part 2",
 "ov": "Faye is attacked and later helped by Gren, who holds a grudge against Vicious. After explaining his story to Faye, he chases after Vicious, and when he and Spike end up reaching him, a three-way battle takes place."
+},
+"cowboy bebop|1|14": {
+"nm": "Bohemian Rhapsody",
+"ov": "The Bebop crew investigates a bizarre series of Hyperspace Gate Tollbooth robberies, each executed by a different party, and the mastermind that orchestrated the entire thing: Hex."
+},
+"cowboy bebop|1|15": {
+"nm": "My Funny Valentine",
+"ov": "Faye recounts her awakening from cryogenic freezing and a man, Whitney Hagas Matsumoto, who helped her before dying. Jet, however, arrives on the ship having caught him for a bounty. Faye now needs to know what was real."
 },
 "cowboy bebop|1|2": {
 "nm": "Stray Dog Strut",
@@ -22856,6 +22921,10 @@
 "f troop|2|1": {
 "nm": "The Singing Mountie",
 "ov": "Shades of Nelson Eddy as a singing Mountie shows up looking for Agarn's French Canadian cousin."
+},
+"f troop|2|2": {
+"nm": "",
+"ov": ""
 },
 "family double dare|3|18": {
 "nm": "",
@@ -25581,6 +25650,10 @@
 "nm": "",
 "ov": ""
 },
+"initial d first stage|4|12": {
+"nm": "",
+"ov": ""
+},
 "initial d first stage|4|4": {
 "nm": "",
 "ov": ""
@@ -27669,6 +27742,10 @@
 "nm": "",
 "ov": ""
 },
+"mystery science theater 3000|8|22": {
+"nm": "",
+"ov": ""
+},
 "mystery science theater 3000|8|4": {
 "nm": "The Incredible Melting Man",
 "ov": "In an intriguing coincidence, Crow finally gets to direct his first film, \"Earth vs. Soup,\" in between viewing \"The Incredible Melting Man (1977)\", a film about a incredibly '70s physician trying to stop an astronaut from graduall..."
@@ -28277,6 +28354,14 @@
 "nm": "Gyangu rên Gyangu! Sono ichi/Gyangu rên Gyangu! Sono ni",
 "ov": ""
 },
+"powerpuff girls z|1|15": {
+"nm": "",
+"ov": ""
+},
+"powerpuff girls z|1|16": {
+"nm": "Aware! Purinsesu no himitsu sono ichi/Aware! Purinsesu no himitsu sono ni",
+"ov": ""
+},
 "powerpuff girls z|1|17": {
 "nm": "Shattâ chansu wo nogasuna!/Kyôdai ai! Denpa monsutâ",
 "ov": ""
@@ -28564,6 +28649,10 @@
 "rhoda|3|1": {
 "nm": "The Separation",
 "ov": "Rhoda and Joe are house hunting. They find the house that Rhoda loves, and after their offer is accepted, Joe pulls out. The couple separate until they can work out the problem."
+},
+"rhoda|3|2": {
+"nm": "Together Again for the First Time",
+"ov": "Joe and Rhoda are still separated. When Rhoda gets lonely, she visits Joe in his apartment. They talk, but do not find a solution to their problems."
 },
 "robotech|2|18": {
 "nm": "",
@@ -30785,6 +30874,10 @@
 "nm": "Vienna Waits",
 "ov": "Elaine and Alex travel to Europe together (as friends only)... but it's Elaine and not Alex who ends up having the funnest times and experiences there."
 },
+"taxi|4|3": {
+"nm": "Mr. Personalities",
+"ov": "When Latka begins to exhibit multiple personality disorder again, Elaine refers him to a therapist. As a result of the first session, he takes on a new personality: Alex Rieger."
+},
 "teen titans|1|13": {
 "nm": "Car Trouble",
 "ov": "Cyborg is in a chase around the city when various villains get their hands on his newly-built \"T-Car.\""
@@ -31201,9 +31294,21 @@
 "nm": "A Day in the Life",
 "ov": "To the dismay of Bob's patients, the Hartleys are going on a last minute vacation to New Orleans."
 },
+"the bob newhart show|6|7": {
+"nm": "My Son the Comedian",
+"ov": "Howard's son wants to become a comedian and shows off his talent at Bob's office."
+},
 "the brady bunch|1|1": {
 "nm": "The Honeymoon",
 "ov": "When two previously married people rewed, both of their families and their houskeeper become one."
+},
+"the brady bunch|1|2": {
+"nm": "Dear Libby",
+"ov": "After reading a letter in the \"Dear Libby\" newspaper column, the kids are worried that one of their parents is unhappy with the new kids and is considering leaving the marriage."
+},
+"the brady bunch|1|3": {
+"nm": "Eenie, Meenie, Mommy, Daddy",
+"ov": "Cindy lands the lead role in her school play, but her joy turns to sadness when she discovers that because of a seating shortage she can only invite one parent to the play."
 },
 "the brady bunch|5|10": {
 "nm": "Try, Try Again",
@@ -31973,6 +32078,10 @@
 "nm": "Underground Munster",
 "ov": "Munster pet Spot runs away from home after Herman scolds it for leaving mud prints all over the kitchen. When Spot is sighted in the sewer system Herman goes down to fetch him, but gets lost himself. Soon local newspaper men have branded Spot a giant lizard monster, and Herman its 'mate'. The mayor, who is facing reelection, decides to bomb the sewers in order to get rid of the creatures once and for all."
 },
+"the munsters|2|14": {
+"nm": "The Treasure of Mockingbird Heights",
+"ov": "Herman and Grandpa stumble upon a secret compartment through the dungeon and find a clue that leads them to Henry Morgan's pirate treasure. Lily and Marilyn are touched to see the two men working together, but as soon as the treasure is found, their companionship turns to suspicion and rivalry."
+},
 "the munsters|2|2": {
 "nm": "Herman, the Master Spy",
 "ov": "The Munsters are off for a picnic at Paradise Cove. While out scuba diving, Herman is caught in the net of Russian Trawler #47. The Russians very excitedly think they've caught a missing link between man and fish. Moscow, however, is convinced Herman is a new kind of American spy."
@@ -32192,6 +32301,10 @@
 "the phil silvers show|4|17": {
 "nm": "Keep in Step",
 "ov": "Bilko learns that a movie is to be made about him - but just who will play him?"
+},
+"the phil silvers show|4|18": {
+"nm": "",
+"ov": ""
 },
 "the phil silvers show|4|7": {
 "nm": "",
@@ -33945,6 +34058,7 @@
 "Superman: The Animated Series": "Superman, an incredibly powerful alien from the planet Krypton, defends Metropolis from supercriminals. Superman hides his identity behind the glasses of Clark Kent; a mild-mannered reporter for the newspaper the Daily Planet. At the Daily Planet Superman works with fellow reporter Lois Lane and photographer Jimmy Olsen.",
 "Taxi": "Louie De Palma is a cantankerous, acerbic taxi dispatcher in New York City. He tries to maintain order over a collection of varied and strange characters who drive for him. As he bullies and insults them from the safety of his “cage,” they form a special bond among themselves, becoming friends and supporting each other through the inevitable trials and tribulations of life.",
 "Teen Titans": "Robin, Starfire, Raven, Beast Boy and Cyborg return in all-new, comedic adventures. They may be super heroes who save the world every day ... but somebody still has to do the laundry!",
+"Tekkonkinkreet": "Two penniless orphans, Black and White, struggle to survive on the mean streets of Treasure Town. When a megacorporation threatens to tear down the town to build an amusement park, Black and White engage in the fight of their life.",
 "The Addams Family": "A satirical inversion of the ideal of the perfect American nuclear family, they are an eccentric wealthy family who delight in everything grotesque and macabre, and are never really aware that people find them bizarre or frightening. In fact, they themselves are often terrified by \"normal\" people.",
 "The Adventures of Pete & Pete": "Pete and Pete are two redheaded brothers living in the somewhat surreal town of Wellsville. Pete, the older of the two, narrates the stories about their adventures in everyday life.",
 "The Adventures of Rocky and Bullwinkle and Friends": "Rocky, a plucky flying squirrel and Bullwinkle, a bumbling but lovable moose, have a series of ongoing adventures.",
@@ -34389,6 +34503,7 @@
 "serial experiments lain": null,
 "shin chan": null,
 "slayers": null,
+"space cases": null,
 "spider man the animated series": null,
 "starship troopers": null,
 "static shock": null,
@@ -80767,6 +80882,112 @@
 2
 ]
 },
+"76165": {
+"a day in the life": [
+1,
+3
+],
+"a friend in need": [
+2,
+13
+],
+"a star is boring": [
+2,
+10
+],
+"all you can eaty": [
+2,
+7
+],
+"both sides now": [
+2,
+8
+],
+"break on through to the other side": [
+1,
+12
+],
+"desperately seeking suzee": [
+1,
+7
+],
+"forever young": [
+1,
+5
+],
+"homeward bound": [
+2,
+6
+],
+"it s my birthday too yeah": [
+1,
+8
+],
+"king of the hil": [
+2,
+4
+],
+"long distance calls": [
+2,
+3
+],
+"mother knows best": [
+2,
+9
+],
+"new places new faces": [
+2,
+1
+],
+"nowhere man": [
+1,
+6
+],
+"on the road to find out": [
+1,
+13
+],
+"prisoner of luff": [
+1,
+10
+],
+"runaway": [
+2,
+11
+],
+"spung at heart": [
+1,
+4
+],
+"the impossible dram": [
+1,
+11
+],
+"the sporting kind": [
+2,
+2
+],
+"tie me kangaroo down court": [
+1,
+9
+],
+"trouble with doubles": [
+2,
+12
+],
+"truth hurts": [
+2,
+5
+],
+"we gotta get out of this place": [
+1,
+1
+],
+"who goes where": [
+1,
+2
+]
+},
 "76168": {
 "a bullet for bullock": [
 4,
@@ -107328,6 +107549,7 @@
 "slayers try": "77681",
 "slug:spider-man-1967": null,
 "slug:spider-man-1994": 73750,
+"space cases": "76165",
 "space ghost": "335679",
 "space ghost christmas": null,
 "starship troopers": "78067",
@@ -107340,6 +107562,7 @@
 "superman: the animated series": "71788",
 "taxi": "262666",
 "teen titans": "71503",
+"tekkonkinkreet": null,
 "tenchi universe": "79620",
 "the adventures of pete & pete": "74670",
 "the adventures of rocky and bullwinkle and friends": "76705",
@@ -171966,6 +172189,112 @@
 22
 ]
 },
+"6324": {
+"a day in the life": [
+1,
+3
+],
+"a friend in need": [
+2,
+13
+],
+"a star is boring": [
+2,
+10
+],
+"all you can eaty": [
+2,
+7
+],
+"both sides now": [
+2,
+8
+],
+"break on through to the other side": [
+1,
+12
+],
+"desperately seeking suzee": [
+1,
+7
+],
+"forever young": [
+1,
+5
+],
+"homeward bound": [
+2,
+6
+],
+"it s my birthday too yeah": [
+1,
+8
+],
+"king of the hil": [
+2,
+4
+],
+"long distance calls": [
+2,
+3
+],
+"mother knows best": [
+2,
+9
+],
+"new places new faces": [
+2,
+1
+],
+"nowhere man": [
+1,
+6
+],
+"on the road to find out": [
+1,
+13
+],
+"prisoner of luff": [
+1,
+10
+],
+"runaway": [
+2,
+11
+],
+"spung at heart": [
+1,
+4
+],
+"the impossible dram": [
+1,
+11
+],
+"the sporting kind": [
+2,
+2
+],
+"tie me kangaroo down court": [
+1,
+9
+],
+"trouble with doubles": [
+2,
+12
+],
+"truth hurts": [
+2,
+5
+],
+"we gotta get out of this place": [
+1,
+1
+],
+"who goes where": [
+1,
+2
+]
+},
 "6326": {
 "24 hours": [
 4,
@@ -187053,6 +187382,7 @@
 "silverhawks": 4485,
 "slayers": 6338,
 "slayers try": null,
+"space cases": 6324,
 "space ghost": 53559,
 "space ghost coast to coast": 6239,
 "space: 1999": 5920,
