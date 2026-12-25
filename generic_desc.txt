@@ -1,9 +1,9 @@
 # ============================================================
-# DESCRIPTION REPORT  (2026-12-24 09:51 UTC)
-#   episode-specific: 772
-#   fixed show-blurb: 16  (hand-supplied, intentional)
-#   generic (blurb) : 110
-#   none            : 103
+# DESCRIPTION REPORT  (2026-12-25 09:54 UTC)
+#   episode-specific: 781
+#   fixed show-blurb: 14  (hand-supplied, intentional)
+#   generic (blurb) : 123
+#   none            : 78
 # These programmes do NOT have an episode-specific description.
 # Reason is given after each line, with the feed episodeNumber
 # (epNum=, blank = the API gave none). To set a real one, paste into
@@ -22,8 +22,15 @@
     ("Daughters of Darkness (1971)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Dbz Abridged Christmas Tree Of Might 1", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("Dbz Abridged Christmas Tree Of Might 2", "(no episode name)"): "",   # epNum=  no description found anywhere
+    ("Dexter's Laboratory", "Rude Removal"): "",   # epNum=142  no S/E resolved -> show-level blurb
+    ("Dexters laboratory - Ego trip", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
+    ("Dragon Ball Z", "Escape from Piccolo"): "",   # epNum=10  no S/E resolved -> show-level blurb
+    ("Dragon Ball Z", "Home for Infinite Losers"): "",   # epNum=8  no S/E resolved -> show-level blurb
+    ("Dragon Ball Z", "Princess Snake's Hospitality"): "",   # epNum=9  no S/E resolved -> show-level blurb
+    ("Dragon Ball Z", "Showdown in the Past"): "",   # epNum=11  no S/E resolved -> show-level blurb
     ("Dragon Ball Z", "The Arrival of Radditz"): "",   # epNum=1  no S/E resolved -> show-level blurb
     ("Dragon Ball Z", "The Worlds Strongest Team"): "",   # epNum=2  no S/E resolved -> show-level blurb
+    ("Dragon Ball Z", "Trouble on Arlia"): "",   # epNum=7  no S/E resolved -> show-level blurb
     ("Dragon Ball Z Abridged", "Freeza: The Final Cut Part 1"): "",   # epNum=29  no S/E resolved -> show-level blurb
     ("Dragon Ball Z Abridged", "Freeza: The Final Cut Part 2"): "",   # epNum=30  no S/E resolved -> show-level blurb
     ("Earthworm Jim For Whom the Jingle Bell Tolls", "(no episode name)"): "",   # epNum=  no description found anywhere
@@ -45,18 +52,21 @@
     ("I Am Weasel Happy Baboon Holidays", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("I Am Weasel I Rs first Bike", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("Interstella 5555: The 5tory of the 5ecret 5tar 5ystem (2003)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
-    ("Iron Man", "The Dream Master, If A Man Be Mad, Duel In Space"): "",   # epNum=12  no S/E resolved -> show-level blurb
     ("Johnny Bravo Twas the Night", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("Justice League Comfort and Joy", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("Lupin the Third: Part II", "Beauty and the Deceased"): "",   # epNum=66  no S/E resolved -> show-level blurb
-    ("Lupin the Third: Part II", "Return of the X Factor"): "",   # epNum=65  no S/E resolved -> show-level blurb
+    ("Lupin the Third: Part II", "Monkey King Business"): "",   # epNum=67  no S/E resolved -> show-level blurb
+    ("Mega Man", "Crime of the Century (Finale)"): "",   # epNum=27  no S/E resolved -> show-level blurb
     ("Miracle on 34th Street (1947)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Pokemon Holiday Hi-Jinx", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("Polar Express", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
-    ("Ranma ½", "Enter Kuno, the Night-Prowling Knight"): "",   # epNum=66  no S/E resolved -> show-level blurb
+    ("Ranma ½", "Eureka! The Desperate Move of Desperation"): "",   # epNum=68  no S/E resolved -> show-level blurb
     ("Ranma ½", "Ranma Gets Weak!"): "",   # epNum=67  no S/E resolved -> show-level blurb
     ("Rurouni Kenshin", "A Promise From the Heart, The Secret Sword Technique of Shiden"): "",   # epNum=16  no S/E resolved -> show-level blurb
-    ("Rurouni Kenshin", "Two Legendary Manslayers, Two Legendary Slashers"): "",   # epNum=15  no S/E resolved -> show-level blurb
+    ("Rurouni Kenshin", "Fly to Your Dreams Marimo, The Human Cannon"): "",   # epNum=17  no S/E resolved -> show-level blurb
+    ("Sailor Moon", "A Knight To Remember"): "",   # epNum=43  no S/E resolved -> show-level blurb
+    ("Sailor Moon", "So You Want To Be In Pictures"): "",   # epNum=42  no S/E resolved -> show-level blurb
+    ("Sailor Moon", "The Return Of Sailor Moon"): "",   # epNum=41  no S/E resolved -> show-level blurb
     ("Sailor Moon S Movie", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Space Ghost Christmas", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Teen Titans", "Episode 257-494"): "",   # epNum=40  no S/E resolved -> show-level blurb
@@ -65,5 +75,7 @@
     ("The Hobbit (1977)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("The Light Ray Robot", "(no episode name)"): "",   # epNum=  no description found anywhere
     ("The Space Frog Who Stole Christmas!", "(no episode name)"): "",   # epNum=  no description found anywhere
+    ("Trigun", "Vash the Stampede (Recap)"): "",   # epNum=13  no S/E resolved -> show-level blurb
+    ("Voltron", "The Green Medusa"): "",   # epNum=27  no S/E resolved -> show-level blurb
     ("What Would You Do? (1991)", "Eating Celebrities Leftovers"): "",   # epNum=20  S/E set but no DB/OMDb/TAM episode overview
-    ("What Would You Do? (1991)", "Mrs. Mom"): "",   # epNum=19  S/E set but no DB/OMDb/TAM episode overview
+    ("X-Men: The Animated Series", "Phoenix Saga (Part 2): The Dark Shroud"): "",   # epNum=30  no S/E resolved -> show-level blurb
