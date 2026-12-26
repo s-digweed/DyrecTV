@@ -329,7 +329,7 @@
  },
  "cn|.hack//SIGN (and friends)": {
   "desc": "",
-  "t": 1798269468.0652344
+  "t": 1798284290.5978365
  },
  "cn|2 Stupid Dogs/Super Secret Secret Squirrel": {
   "desc": "“Two Stupid Dogs” follows the lives of two dogs: the overly excited Little Dog (the dachshund) and easy-paced Big Dog (the sheepdog). These crazy canines don't know how to fit in the world, and they definitely don't have any know-how. They often find themselves in commonplace situations (going to the drive-in, walking through the mall, working on the farm), some not so common situations (stuck on a space shuttle, a contestant on a game show, getting mistaken for the prime minister) and even in some familiar situations (little red riding hood, Noah's ark, and Hanzel and Gretel). But no matter the situation, their stupidity usually leads them to calamitous results.",
@@ -685,7 +685,7 @@
  },
  "cn|Dragon Ball Z: Ocean Dub": {
   "desc": "",
-  "t": 1798269447.9466681
+  "t": 1798284265.0773938
  },
  "cn|Dragonball": {
   "desc": "Dragonball Gohanverse is a web-animated series based on the Dragon Ball franchise, created by Daitomodachi. It revolves around Emo Gohan, a depressed, foul-mouthed and hard-drinking version of Gohan from Universe 7DT.",
@@ -1353,7 +1353,7 @@
  },
  "cn|Scary Godmother": {
   "desc": "",
-  "t": 1798269458.3739982
+  "t": 1798284278.5766432
  },
  "cn|Scooby-Doo and Scrappy-Doo": {
   "desc": "The adventures of the mystery solving dog and his nephew.",
@@ -1585,7 +1585,7 @@
  },
  "cn|The Grim & Evil Show": {
   "desc": "",
-  "t": 1798269467.5617304
+  "t": 1798284289.9457014
  },
  "cn|The Grim Adventures of Billy and Mandy": {
   "desc": "The exploits of the Grim Reaper, who has been forced into being the best friend of two children. A spin-off of the show Grim & Evil.",
@@ -2317,7 +2317,7 @@
  "series|Dr. Seuss' How the Grinch Stole Christmas!": {
   "desc": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
   "show": "Dr. Seuss' How the Grinch Stole Christmas!",
-  "t": 1798269406.718599
+  "t": 1798284211.9359255
  },
  "series|Dr. Seuss' The Cat in the Hat": {
   "desc": "The Cat in the Hat is back -- and this time, he's teaching Sally and her brother, Nick, some awfully nifty things to think about!",
@@ -2674,6 +2674,11 @@
   "show": "Super Friends",
   "t": 1793577630.774576
  },
+ "series|Super Mario World": {
+  "desc": "Mario, Luigi and Princess Toadstool are living in Dinosaur Land and have a cute always hungry dinosaur named Yoshi as a pet and a caveman child as a friend. They must stop evil King Koopa and his minions the Koopalings.",
+  "show": "Super Mario World",
+  "t": 1798284212.0863352
+ },
  "series|Sym-Bionic Titan": {
   "desc": "Three young alien beings with the ability to form a giant robotic warrior attempt to blend into suburbia, all while battling the tyrannical forces that ravaged their home world.",
   "show": "Sym-Bionic Titan",
@@ -2878,6 +2883,11 @@
   "desc": "The adventures of the basketball team as superheroes.",
   "show": "The Super Globetrotters",
   "t": 1793577630.507547
+ },
+ "series|The Super Mario Bros. Super Show!": {
+  "desc": "The Mario Brothers, Princess Toadstool, and Toad go on various adventures while battling the evil King Koopa.",
+  "show": "The Super Mario Bros. Super Show!",
+  "t": 1798284212.01156
  },
  "series|The Thanksgiving That Almost Wasn't": {
   "desc": "A talking squirrel must save the holiday by rescuing a young Pilgrim boy and a young Native American boy that has gone missing in the woods on Thanksgiving day.",
