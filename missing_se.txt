@@ -1,18 +1,18 @@
 # ============================================================
-# RUN STATUS  (2026-12-25 09:54 UTC)
+# RUN STATUS  (2026-12-26 09:26 UTC)
 #   SIMKL resolver   : ON — 0 extra S/E this run
 #   OMDb descriptions: ON
-#   descriptions     : 781 episode-specific, 14 fixed show-blurb, 123 generic, 78 none (see generic_desc.txt)
+#   descriptions     : 864 episode-specific, 12 fixed show-blurb, 132 generic, 24 none (see generic_desc.txt)
 #   TAM index        : loaded
-#   S/E by name      : 400  (manual pins: 4)
-#   S/E by absolute  : 10
-#   S/E + desc / TAM : 37  (name+S/E+synopsis taken straight from TAM)
-#   master map       : 29  (S/E from your hand-verified sheet)
-#   episode guide    : 169  (authoritative IMDb/TMDB/wiki guide, keyed by absolute #)
-#   abs-resolve Snick: 105  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
-#   repeat-fill      : 12  (re-airings backfilled from a named sibling by episodeNumber)
-#   names from TAM   : 219
-#   S/E withheld     : 65  (listed below)
+#   S/E by name      : 481  (manual pins: 4)
+#   S/E by absolute  : 4
+#   S/E + desc / TAM : 49  (name+S/E+synopsis taken straight from TAM)
+#   master map       : 38  (S/E from your hand-verified sheet)
+#   episode guide    : 172  (authoritative IMDb/TMDB/wiki guide, keyed by absolute #)
+#   abs-resolve Snick: 103  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
+#   repeat-fill      : 0  (re-airings backfilled from a named sibling by episodeNumber)
+#   names from TAM   : 214
+#   S/E withheld     : 80  (listed below)
 # ============================================================
 # NEEDS S/E: we have the correct episode NAME (from the feed or
 # TAM) + description, but couldn't confidently resolve a season/
@@ -23,31 +23,33 @@
 # gave none, so a guide can't key on it).
 # ============================================================
     ("Dexter's Laboratory", "Rude Removal"): (, ),   # epNum=142
+    ("Dragon Ball Z", "A Black Day for the Planet Earth"): (, ),   # epNum=15
+    ("Dragon Ball Z", "A Fight Against Gravity... Catch Bubbles!"): (, ),   # epNum=13
     ("Dragon Ball Z", "Escape from Piccolo"): (, ),   # epNum=10
-    ("Dragon Ball Z", "Gohan makes a Friend"): (, ),   # epNum=6
-    ("Dragon Ball Z", "Gohan's Hidden Powers"): (, ),   # epNum=3
-    ("Dragon Ball Z", "Gohan's Metamorphosis"): (, ),   # epNum=5
-    ("Dragon Ball Z", "Goku's Unusual Journey"): (, ),   # epNum=4
     ("Dragon Ball Z", "Home for Infinite Losers"): (, ),   # epNum=8
     ("Dragon Ball Z", "Princess Snake's Hospitality"): (, ),   # epNum=9
     ("Dragon Ball Z", "Showdown in the Past"): (, ),   # epNum=11
-    ("Dragon Ball Z", "The Arrival of Radditz"): (, ),   # epNum=1
-    ("Dragon Ball Z", "The Worlds Strongest Team"): (, ),   # epNum=2
+    ("Dragon Ball Z", "The Battle Begins... Goku where are you?"): (, ),   # epNum=16
+    ("Dragon Ball Z", "The Legend of the Saiyans"): (, ),   # epNum=14
     ("Dragon Ball Z", "Trouble on Arlia"): (, ),   # epNum=7
     ("Fantastic Four", "The Deadly Director"): (, ),   # epNum=19
     ("Lupin the Third: Part II", "Beauty and the Deceased"): (, ),   # epNum=66
+    ("Lupin the Third: Part II", "Games of Chance"): (, ),   # epNum=68
     ("Lupin the Third: Part II", "Monkey King Business"): (, ),   # epNum=67
     ("Mega Man", "Crime of the Century (Finale)"): (, ),   # epNum=27
     ("Ranma ½", "Eureka! The Desperate Move of Desperation"): (, ),   # epNum=68
     ("Ranma ½", "Ranma Gets Weak!"): (, ),   # epNum=67
+    ("Ranma ½", "Showdown! Can Ranma Make a Comeback?"): (, ),   # epNum=69
     ("Rurouni Kenshin", "A Promise From the Heart, The Secret Sword Technique of Shiden"): (, ),   # epNum=16
     ("Rurouni Kenshin", "Fly to Your Dreams Marimo, The Human Cannon"): (, ),   # epNum=17
     ("Sailor Moon", "A Knight To Remember"): (, ),   # epNum=43
-    ("Sailor Moon", "Day of Destiny"): (, ),   # epNum=40
+    ("Sailor Moon", "Cherry Blossom Time"): (, ),   # epNum=45
     ("Sailor Moon", "So You Want To Be In Pictures"): (, ),   # epNum=42
-    ("Sailor Moon", "The Past Returns"): (, ),   # epNum=39
     ("Sailor Moon", "The Return Of Sailor Moon"): (, ),   # epNum=41
+    ("Sailor Moon", "VR Madness"): (, ),   # epNum=44
     ("Teen Titans", "Episode 257-494"): (, ),   # epNum=40
     ("Trigun", "Vash the Stampede (Recap)"): (, ),   # epNum=13
     ("Voltron", "The Green Medusa"): (, ),   # epNum=27
+    ("Voltron", "Treasure of Planet Tyrus"): (, ),   # epNum=28
     ("X-Men: The Animated Series", "Phoenix Saga (Part 2): The Dark Shroud"): (, ),   # epNum=30
+    ("X-Men: The Animated Series", "Phoenix Saga (Part 3): The Cry of the Banshee"): (, ),   # epNum=31
