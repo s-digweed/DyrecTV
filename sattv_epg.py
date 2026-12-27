@@ -40,7 +40,37 @@ DAYS = 2                      # sat.tv publishes about 2 days ahead
 PAUSE = 6                     # seconds between requests
 RETRIES = 3                   # per request, on 429 / 5xx / network errors
 GIVE_UP = 3                   # failed pages in a row -> stop that language (blocked, not slow)
-LONDON = ZoneInfo("Europe/London")
+
+
+class _UKTime(dt.tzinfo):
+    """Europe/London without a tz database (Termux's Python has none): GMT, and BST (+1)
+    from 01:00 UTC on the last Sunday of March to 01:00 UTC on the last Sunday of October."""
+
+    @staticmethod
+    def _last_sunday(year, month):
+        d = dt.date(year, month, 31)
+        return d - dt.timedelta(days=(d.weekday() + 1) % 7)
+
+    def _is_bst(self, local):
+        start = dt.datetime.combine(self._last_sunday(local.year, 3), dt.time(1))   # 01:00 GMT
+        end = dt.datetime.combine(self._last_sunday(local.year, 10), dt.time(1))    # 01:00 GMT (02:00 BST)
+        naive = local.replace(tzinfo=None)
+        return start + dt.timedelta(hours=1) <= naive < end + dt.timedelta(hours=1)
+
+    def utcoffset(self, d):
+        return dt.timedelta(hours=1) if self._is_bst(d) else dt.timedelta(0)
+
+    def dst(self, d):
+        return dt.timedelta(hours=1) if self._is_bst(d) else dt.timedelta(0)
+
+    def tzname(self, d):
+        return "BST" if self._is_bst(d) else "GMT"
+
+
+try:
+    LONDON = ZoneInfo("Europe/London")
+except Exception:                                            # no tz database (Termux): built-in UK rules
+    LONDON = _UKTime()
 UA = "sattv_epg/1.1 (personal TV guide; +https://github.com/s-digweed/DyrecTV)"
 CHANNEL_LISTS = "https://raw.githubusercontent.com/iptv-org/epg/master/sites/sat.tv/sat.tv_{lang}.channels.xml"
 
