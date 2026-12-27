@@ -1,5 +1,13 @@
 #!/usr/bin/env python3
-"""sat.tv EPG -> SATTV_EN.xml.gz + SATTV_AR.xml.gz (needs `playwright` + its Chromium).
+"""sat.tv EPG -> SATTV_EN.xml.gz + SATTV_AR.xml.gz.
+
+Two ways to fetch, same output:
+  * browser (default when Playwright is installed, e.g. GitHub Actions): real headless Chromium.
+  * direct (`--direct`, or automatic when Playwright isn't installed, e.g. Termux at home): a plain
+    form request to the same schedule endpoint, the way iptv-org's sat.tv grabber does it. Standard
+    library only, honestly identified as a script. Cloudflare refuses datacenter IPs (GitHub runners)
+    outright, so this mode is meant for a home connection; if it's refused there too, it stops and
+    the previous files are kept. No attempt is made to get around Cloudflare.
 
 sat.tv turns away anything that isn't a real browser (Cloudflare 403 to requests/curl/axios), so
 this drives real headless Chromium with Playwright, honestly identified (no faked browser name, no
@@ -20,6 +28,8 @@ import os
 import re
 import sys
 import time
+import urllib.error
+import urllib.parse
 import urllib.request
 from zoneinfo import ZoneInfo
 
@@ -31,6 +41,7 @@ PAUSE = 6                     # seconds between requests
 RETRIES = 3                   # per request, on 429 / 5xx / network errors
 GIVE_UP = 3                   # failed pages in a row -> stop that language (blocked, not slow)
 LONDON = ZoneInfo("Europe/London")
+UA = "sattv_epg/1.1 (personal TV guide; +https://github.com/s-digweed/DyrecTV)"
 CHANNEL_LISTS = "https://raw.githubusercontent.com/iptv-org/epg/master/sites/sat.tv/sat.tv_{lang}.channels.xml"
 
 # (satellite, lineup) packages, from iptv-org's sat.tv config
@@ -143,6 +154,71 @@ class Browser:
             pass
 
 
+class Direct:
+    """Plain HTTP (stdlib): POST the schedule form, as iptv-org's sat.tv grabber does.
+    Same fetch() as Browser, so grab() doesn't care which one it gets."""
+
+    def __init__(self):
+        self.refused = set()
+
+    def fetch(self, lang, sat, lineup, day):
+        if lang in self.refused:
+            return None
+        data = {"dateFiltre": day.isoformat(), "hoursFiltre": "0", "satLineup": str(lineup), "satSatellite": str(sat),
+                "userDateTime": str(int(dt.datetime(day.year, day.month, day.day, tzinfo=dt.timezone.utc).timestamp() * 1000)),
+                "userTimezone": "Europe/London"}
+        body = urllib.parse.urlencode(data).encode()
+        headers = {"Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+                   "Cookie": f"pll_language={lang}",                  # the site's own language switch
+                   "User-Agent": UA, "Accept": "text/html, */*",
+                   "Referer": GUIDE_PAGE[lang]}
+        for attempt in range(RETRIES):
+            status, text = 0, ""
+            try:
+                req = urllib.request.Request(URL, data=body, headers=headers, method="POST")
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    status, text = r.status, r.read().decode("utf-8", "replace")
+            except urllib.error.HTTPError as e:
+                status = e.code
+                try:
+                    text = e.read().decode("utf-8", "replace")
+                except Exception:
+                    text = ""
+            except Exception as e:
+                print(f"  {lang} {sat}#{lineup} {day}: {str(e)[:160]}")
+            if status == 200 and "channel-title" in text:
+                return text
+            if status:
+                cf = "Cloudflare" in text[:3000] or "Attention Required" in text[:3000]
+                print(f"  {lang} {sat}#{lineup} {day}: HTTP {status}" + (" (Cloudflare page)" if cf else ""))
+                if status == 403 and cf:
+                    print(f"  sat.tv refused this connection ({lang}). From a home connection this usually works;"
+                          " from a datacenter or VPN IP it won't. Stopping - previous files kept.")
+                    self.refused.add(lang)
+                    return None
+                if status not in (429, 500, 502, 503, 504):
+                    return None
+            if attempt + 1 < RETRIES:
+                time.sleep(20 * (attempt + 1))               # back off: 20 s, 40 s
+        return None
+
+    def close(self):
+        pass
+
+
+def make_fetcher():
+    """--direct forces plain HTTP; otherwise Playwright if it's installed, else plain HTTP."""
+    if "--direct" not in sys.argv:
+        try:
+            import playwright.sync_api  # noqa: F401
+            print("mode: browser (Playwright Chromium)")
+            return Browser()
+        except ImportError:
+            pass
+    print("mode: direct (plain HTTP, no browser)")
+    return Direct()
+
+
 def text_of(block, cls):
     m = re.search(rf"<span class='{cls}'[^>]*>(.*?)</span>", block, re.S)
     return html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip() if m else ""
@@ -250,7 +326,7 @@ def unique_ids(names, make):
 def main():
     lineups = pick_lineups()
     print(f"packages: {len(lineups)} of {len(LINEUPS)} -> {lineups}")
-    browser = Browser()
+    browser = make_fetcher()
     try:
         en = grab(browser, "en", lineups)
         ar = grab(browser, "ar", lineups)
