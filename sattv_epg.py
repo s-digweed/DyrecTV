@@ -168,7 +168,9 @@ def parse(page, day):
     """-> {name: {"logo": url, "progs": [(start_utc, stop_utc, title, desc, category, image)]}}"""
     out = {}
     body = page[page.find("main-container-channels-events"):]
-    for block in re.split(r"<div class='container-channel-events ?'>", body)[1:]:
+    # every channel block: plain, "channel-hidden" (shown by the site's Load more button) and "no-events";
+    # not the "-arrows" buttons inside each block
+    for block in re.split(r"<div class='container-channel-events(?:\s+[^'\-][^']*|\s*)'>", body)[1:]:
         name = text_of(block, "channel-title")
         if not name:
             continue
@@ -213,7 +215,9 @@ def grab(fetcher, lang, lineups):
             c["logo"] = c["logo"] or ch["logo"]
             for p in ch["progs"]:
                 c["progs"].setdefault(p[0], p)                # one programme per start time
-    print(f"sat.tv {lang}: {got}/{len(pages)} pages, {len(chans)} channels, "
+    listed = len(chans)
+    chans = {n: c for n, c in chans.items() if c["progs"]}     # sat.tv lists many channels with no schedule
+    print(f"sat.tv {lang}: {got}/{len(pages)} pages, {len(chans)} channels with programmes ({listed} listed), "
           f"{sum(len(c['progs']) for c in chans.values())} programmes")
     return chans
 
