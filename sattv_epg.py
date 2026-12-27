@@ -1,25 +1,16 @@
 #!/usr/bin/env python3
-"""sat.tv EPG -> SATTV_EN.xml.gz + SATTV_AR.xml.gz.
+"""sat.tv EPG -> SATTV_EN.xml.gz + SATTV_AR.xml.gz. Run from a home connection (Termux: sattv.sh).
 
-Two ways to fetch, same output:
-  * browser (default when Playwright is installed, e.g. GitHub Actions): real headless Chromium.
-  * direct (`--direct`, or automatic when Playwright isn't installed, e.g. Termux at home): a plain
-    form request to the same schedule endpoint, the way iptv-org's sat.tv grabber does it. Standard
-    library only, honestly identified as a script. Cloudflare refuses datacenter IPs (GitHub runners)
-    outright, so this mode is meant for a home connection; if it's refused there too, it stops and
-    the previous files are kept. No attempt is made to get around Cloudflare.
-
-sat.tv turns away anything that isn't a real browser (Cloudflare 403 to requests/curl/axios), so
-this drives real headless Chromium with Playwright, honestly identified (no faked browser name, no
-stealth add-ons). It opens sat.tv's guide page like a visitor, then asks the page for each
-satellite package's schedule (the same request the page's own date/package controls make), once
-per day per language with a pause between requests. If even real Chromium is refused, the run
-stops and the previous files are kept.
+A plain form request to sat.tv's schedule endpoint, the way iptv-org's sat.tv grabber does it:
+standard library only, honestly identified as a script, once per package per day per language with a
+pause between requests. Cloudflare refuses datacenter IPs (GitHub runners, VPNs) outright; if this
+connection is refused too, the run stops and the previous files are kept. No attempt is made to get
+around Cloudflare.
 
 Channel ids are English: a slug of the English name + ".EN" (MBC1.EN). Arabic channels are paired
 with their English twin by the channel logo, which sat.tv shares between its English and Arabic
 pages, and get the same name + ".AR" (MBC1.AR); unpaired ones get a romanized slug + ".AR".
-sattv_ar_matches.txt lists every pairing. Times on the site are Europe/London; output is UTC.
+Times on the site are Europe/London; output is UTC.
 """
 import datetime as dt
 import gzip
@@ -117,76 +108,8 @@ def pick_lineups():
     return chosen or LINEUPS
 
 
-class Browser:
-    """Real headless Chromium (Playwright). One page per language, opened on sat.tv's guide page;
-    schedules are then requested from inside that page, exactly as its own controls do."""
-
-    def __init__(self):
-        from playwright.sync_api import sync_playwright
-        self._pw = sync_playwright().start()
-        self._browser = self._pw.chromium.launch(headless=True)
-        self._pages = {}
-
-    def open(self, lang):
-        if lang in self._pages:
-            return self._pages[lang]
-        ctx = self._browser.new_context(locale="ar" if lang == "ar" else "en-GB")
-        ctx.add_cookies([{"name": "pll_language", "value": lang, "domain": ".sat.tv", "path": "/"}])  # the site's own language switch
-        page = ctx.new_page()
-        status, title = 0, ""
-        for url in dict.fromkeys([GUIDE_PAGE[lang], GUIDE_PAGE["en"]]):   # Arabic page, else English page + Arabic cookie
-            try:
-                resp = page.goto(url, wait_until="domcontentloaded", timeout=90000)
-                status, title = (resp.status if resp else 0), page.title()
-            except Exception as e:
-                status, title = 0, str(e)[:120]
-            if status == 200:
-                break
-        print(f"  {lang} guide page: HTTP {status}, title: {title[:80]}")
-        if status != 200 or "Attention Required" in title or "Just a moment" in title:
-            page = None                                      # refused even as a real browser
-        self._pages[lang] = page
-        return page
-
-    def fetch(self, lang, sat, lineup, day):
-        page = self.open(lang)
-        if page is None:
-            return None
-        data = {"dateFiltre": day.isoformat(), "hoursFiltre": "0", "satLineup": str(lineup), "satSatellite": str(sat),
-                "userDateTime": str(int(dt.datetime(day.year, day.month, day.day, tzinfo=dt.timezone.utc).timestamp() * 1000)),
-                "userTimezone": "Europe/London"}
-        for attempt in range(RETRIES):
-            try:
-                res = page.evaluate("""async ([url, data]) => {
-                    const r = await fetch(url, {method: 'POST', credentials: 'include',
-                        headers: {'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8'},
-                        body: new URLSearchParams(data).toString()});
-                    return [r.status, await r.text()];
-                }""", [URL, data])
-                status, text = res
-                if status == 200 and "channel-title" in text:
-                    return text
-                print(f"  {lang} {sat}#{lineup} {day}: HTTP {status}"
-                      + (" (Cloudflare page)" if "Cloudflare" in text[:2000] else ""))
-                if status not in (429, 500, 502, 503, 504):
-                    return None
-            except Exception as e:
-                print(f"  {lang} {sat}#{lineup} {day}: {str(e)[:160]}")
-            if attempt + 1 < RETRIES:
-                time.sleep(20 * (attempt + 1))               # back off: 20 s, 40 s
-        return None
-
-    def close(self):
-        try:
-            self._browser.close()
-            self._pw.stop()
-        except Exception:
-            pass
-
-
 class Direct:
-    """Plain HTTP (stdlib): POST the schedule form, as iptv-org's sat.tv grabber does.
-    Same fetch() as Browser, so grab() doesn't care which one it gets."""
+    """Plain HTTP (stdlib): POST the schedule form, as iptv-org's sat.tv grabber does."""
 
     def __init__(self):
         self.refused = set()
@@ -236,19 +159,6 @@ class Direct:
         pass
 
 
-def make_fetcher():
-    """--direct forces plain HTTP; otherwise Playwright if it's installed, else plain HTTP."""
-    if "--direct" not in sys.argv:
-        try:
-            import playwright.sync_api  # noqa: F401
-            print("mode: browser (Playwright Chromium)")
-            return Browser()
-        except ImportError:
-            pass
-    print("mode: direct (plain HTTP, no browser)")
-    return Direct()
-
-
 def text_of(block, cls):
     m = re.search(rf"<span class='{cls}'[^>]*>(.*?)</span>", block, re.S)
     return html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip() if m else ""
@@ -283,7 +193,7 @@ def parse(page, day):
     return out
 
 
-def grab(browser, lang, lineups):
+def grab(fetcher, lang, lineups):
     chans, got, failed = {}, 0, 0
     today = dt.datetime.now(dt.timezone.utc).date()
     pages = [(sat, lu, today + dt.timedelta(days=n)) for sat, lu in lineups for n in range(DAYS)]
@@ -291,7 +201,7 @@ def grab(browser, lang, lineups):
         if failed >= GIVE_UP:
             print(f"sat.tv {lang}: {GIVE_UP} pages failed in a row - looks blocked, stopping {lang}")
             break
-        page = browser.fetch(lang, sat, lu, day)
+        page = fetcher.fetch(lang, sat, lu, day)
         time.sleep(PAUSE)
         if not page:
             failed += 1
@@ -356,12 +266,9 @@ def unique_ids(names, make):
 def main():
     lineups = pick_lineups()
     print(f"packages: {len(lineups)} of {len(LINEUPS)} -> {lineups}")
-    browser = make_fetcher()
-    try:
-        en = grab(browser, "en", lineups)
-        ar = grab(browser, "ar", lineups)
-    finally:
-        browser.close()
+    fetcher = Direct()
+    en = grab(fetcher, "en", lineups)
+    ar = grab(fetcher, "ar", lineups)
 
     en_ids = unique_ids(en, lambda n: slug(n) + ".EN")
     by_logo = {}
@@ -377,14 +284,6 @@ def main():
         print("no English programmes - keeping the previous SATTV_EN.xml.gz")
     if any(c["progs"] for c in ar.values()):
         write("SATTV_AR.xml.gz", ar, ar_ids, "ar")
-        paired = sorted((n for n in ar if twin.get(n)), key=lambda n: ar_ids[n].lower())
-        alone = sorted((n for n in ar if not twin.get(n)), key=lambda n: ar_ids[n].lower())
-        with open("sattv_ar_matches.txt", "w", encoding="utf-8") as f:
-            f.write(f"sat.tv Arabic channels: {len(paired)} paired with their English twin by logo, "
-                    f"{len(alone)} romanized\n\nPAIRED (id, Arabic name <- English name)\n")
-            f.writelines(f"{ar_ids[n]}\t{n}\t<- {twin[n]}\n" for n in paired)
-            f.write("\nROMANIZED (no English twin)\n")
-            f.writelines(f"{ar_ids[n]}\t{n}\n" for n in alone)
     else:
         print("no Arabic programmes - keeping the previous SATTV_AR.xml.gz")
     if not any(c["progs"] for c in en.values()) and not any(c["progs"] for c in ar.values()):
