@@ -1,7 +1,6 @@
 #!/data/data/com.termux/files/usr/bin/bash
 # sat.tv EPG from home (Termux). Runs sattv_epg.py in direct mode over your home
-# connection, then uploads SATTV_EN.xml.gz, SATTV_AR.xml.gz and sattv_ar_matches.txt
-# to the DyrecTV repo. GitHub's own runners can't do this: Cloudflare refuses them.
+# connection, then uploads SATTV_EN.xml.gz and SATTV_AR.xml.gz to the DyrecTV repo. GitHub's own runners can't do this: Cloudflare refuses them.
 #
 # One-time setup:  pkg install python curl jq git
 #                  token (Contents: read/write on DyrecTV only) in ~/.sattv_token
@@ -10,7 +9,7 @@ set -u
 REPO="s-digweed/DyrecTV"
 WORK="$HOME/sattv"
 TOKEN_FILE="$HOME/.sattv_token"
-FILES="SATTV_EN.xml.gz SATTV_AR.xml.gz sattv_ar_matches.txt"
+FILES="SATTV_EN.xml.gz SATTV_AR.xml.gz"
 
 mkdir -p "$WORK" && cd "$WORK" || exit 1
 echo "== sat.tv EPG $(date '+%Y-%m-%d %H:%M')"
@@ -32,7 +31,7 @@ else
 fi
 
 # 2. grab - direct mode, no browser
-python3 -u sattv_epg.py --direct
+python3 -u sattv_epg.py
 rc=$?
 [ $rc -eq 0 ] || echo "  grabber exit code $rc (refused or nothing new) - uploading only what was written"
 
