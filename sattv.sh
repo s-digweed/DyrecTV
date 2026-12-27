@@ -20,9 +20,10 @@ TOKEN=$(tr -d ' \r\n' < "$TOKEN_FILE")
 API="https://api.github.com/repos/$REPO/contents"
 AUTH=(-H "Authorization: Bearer $TOKEN" -H "Accept: application/vnd.github+json")
 
-# 1. latest grabber from the repo (keeps the old copy if the download fails)
-if curl -fsS -m 60 -o sattv_epg.py.new "https://raw.githubusercontent.com/$REPO/main/sattv_epg.py" \
-   && head -1 sattv_epg.py.new | grep -q python; then
+# 1. latest grabber from the repo, via the API (raw.githubusercontent.com can serve a stale copy
+#    for several minutes after a change); keeps the old copy if the download fails
+if curl -fsS -m 60 "${AUTH[@]/application\/vnd.github+json/application/vnd.github.raw}" -o sattv_epg.py.new \
+        "$API/sattv_epg.py" && head -1 sattv_epg.py.new | grep -q python; then
     mv sattv_epg.py.new sattv_epg.py
 else
     rm -f sattv_epg.py.new
