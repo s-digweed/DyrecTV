@@ -404,6 +404,10 @@
 "n": "What Was Blue's Dream About?",
 "o": "In this episode, we explore the dreams of the various characters. We also learn that if you try hard enough, sometimes you can change your dream. That way, if you're scared by something, you can make it go away. Additionally, we find out that if you try hard enough, sometimes dreams can come true."
 },
+"10821|2|9": {
+"n": "Blue's Birthday",
+"o": "Today is Blue's birthday, but we've shown up a little early, so we help to set things up. As we get things set up, we notice things that are out of place or missing and help to make things right. We also play party games and help Steve look for presents in a special skiddoo segment. Many guests come and we watch Blue unwrap presents and also receive some celebrity greetings.\n\nTo learn more about the video bonus segment for this episode, check the Recap section."
+},
 "10821|3|19": {
 "n": "Blue's Big Musical",
 "o": "Steve needs to figure out who can be Blue's singing partner for the \"You Can Be Anything You Want to Be\" show. Steve, Blue and the viewers also put together costumes, set up a stage and learn how to put together a song."
@@ -20414,6 +20418,10 @@
 "nm": "",
 "ov": ""
 },
+"blue s clues|2|9": {
+"nm": "",
+"ov": ""
+},
 "blue s clues|3|19": {
 "nm": "Blue's Play",
 "ov": "We're putting on a play in the living room and everyone has a part -- Steve is the mouse, Blue is the hippo and we are the cow! Only we're not sure how the play should end, so we play Blue's Clues to figure it out."
@@ -35549,6 +35557,7 @@
 "home movies": null,
 "i am weasel": null,
 "i dream of jeannie": null,
+"i spy 1965": null,
 "initial d first stage": null,
 "inspector gadget": null,
 "iron man": null,
@@ -51621,6 +51630,136 @@
 "your iq s like 5 right": [
 1,
 23
+]
+},
+"439260": {
+"after hotel rwanda part 1 the trap": [
+5,
+1
+],
+"after hotel rwanda part 2 the backstory": [
+5,
+2
+],
+"after hotel rwanda part 3 the campaign": [
+5,
+3
+],
+"after hotel rwanda part 4 the homecoming": [
+5,
+4
+],
+"the analyst": [
+2,
+8
+],
+"the art dealer": [
+1,
+5
+],
+"the bookseller": [
+2,
+6
+],
+"the cassandra": [
+3,
+7
+],
+"the cassandra part 2": [
+3,
+8
+],
+"the chaperone": [
+2,
+3
+],
+"the counterspy": [
+1,
+4
+],
+"the handler": [
+4,
+4
+],
+"the hellraiser": [
+3,
+5
+],
+"the infiltrator": [
+3,
+4
+],
+"the interrogator": [
+3,
+3
+],
+"the investigator": [
+4,
+5
+],
+"the jumper": [
+1,
+6
+],
+"the man with the antidote": [
+1,
+3
+],
+"the master of disguise": [
+1,
+1
+],
+"the narc": [
+3,
+1
+],
+"the narc part 2": [
+3,
+2
+],
+"the operative": [
+2,
+7
+],
+"the skeptic": [
+4,
+6
+],
+"the sleeper agent": [
+1,
+2
+],
+"the special agent": [
+3,
+6
+],
+"the spycatcher": [
+4,
+2
+],
+"the spycatcher part 2": [
+4,
+3
+],
+"the survivor": [
+2,
+1
+],
+"the targeter": [
+2,
+2
+],
+"the trainer": [
+4,
+1
+],
+"the whistleblower": [
+2,
+4
+],
+"the widow spy": [
+2,
+5
 ]
 },
 "444568": {
@@ -108976,6 +109115,7 @@
 "i am weasel i rs first bike": null,
 "i dream of jeannie": "77388",
 "i love lucy": "70584",
+"i spy (1965)": "439260",
 "initial d": "70900",
 "initial d: first stage": "70900",
 "inspector gadget": "73693",

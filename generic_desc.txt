@@ -1,8 +1,8 @@
 # ============================================================
-# DESCRIPTION REPORT  (2026-12-27 09:49 UTC)
-#   episode-specific: 879
+# DESCRIPTION REPORT  (2026-12-27 13:24 UTC)
+#   episode-specific: 903
 #   fixed show-blurb: 13  (hand-supplied, intentional)
-#   generic (blurb) : 129
+#   generic (blurb) : 105
 #   none            : 8
 # These programmes do NOT have an episode-specific description.
 # Reason is given after each line, with the feed episodeNumber
@@ -13,11 +13,8 @@
     ("Dexter's Laboratory", "Rude Removal"): "",   # epNum=142  no S/E resolved -> show-level blurb
     ("Dexters laboratory - Ego trip", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Dragon Ball Z", "A Black Day for the Planet Earth"): "",   # epNum=15  no S/E resolved -> show-level blurb
-    ("Dragon Ball Z", "A Fight Against Gravity... Catch Bubbles!"): "",   # epNum=13  no S/E resolved -> show-level blurb
     ("Dragon Ball Z", "Nappa... The Invincible?"): "",   # epNum=18  no S/E resolved -> show-level blurb
-    ("Dragon Ball Z", "Showdown in the Past"): "",   # epNum=11  no S/E resolved -> show-level blurb
     ("Dragon Ball Z", "The Battle Begins... Goku where are you?"): "",   # epNum=16  no S/E resolved -> show-level blurb
-    ("Dragon Ball Z", "The Legend of the Saiyans"): "",   # epNum=14  no S/E resolved -> show-level blurb
     ("Dragon Ball Z", "The Siabamen Attack"): "",   # epNum=17  no S/E resolved -> show-level blurb
     ("Dragon Ball Z", "Tien goes all out!"): "",   # epNum=19  no S/E resolved -> show-level blurb
     ("Dragon Ball Z", "Time's Up!"): "",   # epNum=20  no S/E resolved -> show-level blurb
@@ -47,12 +44,9 @@
     ("Ranma ½", "Showdown! Can Ranma Make a Comeback?"): "",   # epNum=69  no S/E resolved -> show-level blurb
     ("Rurouni Kenshin", "Fly to Your Dreams Marimo, The Human Cannon"): "",   # epNum=17  no S/E resolved -> show-level blurb
     ("Rurouni Kenshin", "Raijuta's Ambition: The Fantasy of the Forbidden Kingdom"): "",   # epNum=19  no S/E resolved -> show-level blurb
-    ("Sailor Moon", "A Knight To Remember"): "",   # epNum=43  no S/E resolved -> show-level blurb
     ("Sailor Moon", "Cherry Blossom Time"): "",   # epNum=45  no S/E resolved -> show-level blurb
     ("Sailor Moon", "Kindergarten Chaos"): "",   # epNum=46  no S/E resolved -> show-level blurb
     ("Sailor Moon", "Much Ado About Babysitting"): "",   # epNum=47  no S/E resolved -> show-level blurb
-    ("Sailor Moon", "So You Want To Be In Pictures"): "",   # epNum=42  no S/E resolved -> show-level blurb
-    ("Sailor Moon", "The Return Of Sailor Moon"): "",   # epNum=41  no S/E resolved -> show-level blurb
     ("Sailor Moon", "VR Madness"): "",   # epNum=44  no S/E resolved -> show-level blurb
     ("Sgt. Frog", "Ghost Kiss-perer! (Tsunami Walls)"): "",   # epNum=6  no S/E resolved -> show-level blurb
     ("Teen Titans", "Episode 257-494"): "",   # epNum=40  no S/E resolved -> show-level blurb
@@ -60,7 +54,6 @@
     ("The Littl' Bits", "Storm Baby"): "",   # epNum=14  S/E set but no DB/OMDb/TAM episode overview
     ("Trigun", "Vash the Stampede (Recap)"): "",   # epNum=13  no S/E resolved -> show-level blurb
     ("Voltron", "Magnetic Attraction"): "",   # epNum=29  no S/E resolved -> show-level blurb
-    ("Voltron", "The Green Medusa"): "",   # epNum=27  no S/E resolved -> show-level blurb
     ("Voltron", "Treasure of Planet Tyrus"): "",   # epNum=28  no S/E resolved -> show-level blurb
     ("What Would You Do? (1991)", "Eating Celebrities Leftovers"): "",   # epNum=20  S/E set but no DB/OMDb/TAM episode overview
     ("What Would You Do? (1991)", "Pie Pendulum Debut"): "",   # epNum=21  S/E set but no DB/OMDb/TAM episode overview

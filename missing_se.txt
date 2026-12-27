@@ -1,18 +1,18 @@
 # ============================================================
-# RUN STATUS  (2026-12-27 09:49 UTC)
+# RUN STATUS  (2026-12-27 13:24 UTC)
 #   SIMKL resolver   : ON — 0 extra S/E this run
 #   OMDb descriptions: ON
-#   descriptions     : 879 episode-specific, 13 fixed show-blurb, 129 generic, 8 none (see generic_desc.txt)
+#   descriptions     : 903 episode-specific, 13 fixed show-blurb, 105 generic, 8 none (see generic_desc.txt)
 #   TAM index        : loaded
-#   S/E by name      : 496  (manual pins: 4)
-#   S/E by absolute  : 5
-#   S/E + desc / TAM : 31  (name+S/E+synopsis taken straight from TAM)
+#   S/E by name      : 525  (manual pins: 4)
+#   S/E by absolute  : 7
+#   S/E + desc / TAM : 57  (name+S/E+synopsis taken straight from TAM)
 #   master map       : 45  (S/E from your hand-verified sheet)
 #   episode guide    : 163  (authoritative IMDb/TMDB/wiki guide, keyed by absolute #)
-#   abs-resolve Snick: 113  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
-#   repeat-fill      : 8  (re-airings backfilled from a named sibling by episodeNumber)
-#   names from TAM   : 182
-#   S/E withheld     : 97  (listed below)
+#   abs-resolve Snick: 82  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
+#   repeat-fill      : 6  (re-airings backfilled from a named sibling by episodeNumber)
+#   names from TAM   : 239
+#   S/E withheld     : 71  (listed below)
 # ============================================================
 # NEEDS S/E: we have the correct episode NAME (from the feed or
 # TAM) + description, but couldn't confidently resolve a season/
@@ -25,17 +25,13 @@
     ("Dexter's Laboratory", "Rude Removal"): (, ),   # epNum=142
     ("Dragon Ball Z", "A Black Day for the Planet Earth"): (, ),   # epNum=15
     ("Dragon Ball Z", "A Fight Against Gravity... Catch Bubbles!"): (, ),   # epNum=13
-    ("Dragon Ball Z", "Escape from Piccolo"): (, ),   # epNum=10
-    ("Dragon Ball Z", "Home for Infinite Losers"): (, ),   # epNum=8
     ("Dragon Ball Z", "Nappa... The Invincible?"): (, ),   # epNum=18
-    ("Dragon Ball Z", "Princess Snake's Hospitality"): (, ),   # epNum=9
     ("Dragon Ball Z", "Showdown in the Past"): (, ),   # epNum=11
     ("Dragon Ball Z", "The Battle Begins... Goku where are you?"): (, ),   # epNum=16
     ("Dragon Ball Z", "The Legend of the Saiyans"): (, ),   # epNum=14
     ("Dragon Ball Z", "The Siabamen Attack"): (, ),   # epNum=17
     ("Dragon Ball Z", "Tien goes all out!"): (, ),   # epNum=19
     ("Dragon Ball Z", "Time's Up!"): (, ),   # epNum=20
-    ("Dragon Ball Z", "Trouble on Arlia"): (, ),   # epNum=7
     ("Lupin the Third: Part II", "Can't Beat the Classics"): (, ),   # epNum=69
     ("Lupin the Third: Part II", "Games of Chance"): (, ),   # epNum=68
     ("Lupin the Third: Part II", "Monkey King Business"): (, ),   # epNum=67
@@ -44,18 +40,14 @@
     ("Ranma ½", "Showdown! Can Ranma Make a Comeback?"): (, ),   # epNum=69
     ("Rurouni Kenshin", "Fly to Your Dreams Marimo, The Human Cannon"): (, ),   # epNum=17
     ("Rurouni Kenshin", "Raijuta's Ambition: The Fantasy of the Forbidden Kingdom"): (, ),   # epNum=19
-    ("Sailor Moon", "A Knight To Remember"): (, ),   # epNum=43
     ("Sailor Moon", "Cherry Blossom Time"): (, ),   # epNum=45
     ("Sailor Moon", "Kindergarten Chaos"): (, ),   # epNum=46
     ("Sailor Moon", "Much Ado About Babysitting"): (, ),   # epNum=47
-    ("Sailor Moon", "So You Want To Be In Pictures"): (, ),   # epNum=42
-    ("Sailor Moon", "The Return Of Sailor Moon"): (, ),   # epNum=41
     ("Sailor Moon", "VR Madness"): (, ),   # epNum=44
     ("Sgt. Frog", "Ghost Kiss-perer! (Tsunami Walls)"): (, ),   # epNum=6
     ("Teen Titans", "Episode 257-494"): (, ),   # epNum=40
     ("Trigun", "Vash the Stampede (Recap)"): (, ),   # epNum=13
     ("Voltron", "Magnetic Attraction"): (, ),   # epNum=29
-    ("Voltron", "The Green Medusa"): (, ),   # epNum=27
     ("Voltron", "Treasure of Planet Tyrus"): (, ),   # epNum=28
     ("X-Men: The Animated Series", "Phoenix Saga (Part 2): The Dark Shroud"): (, ),   # epNum=30
     ("X-Men: The Animated Series", "Phoenix Saga (Part 3): The Cry of the Banshee"): (, ),   # epNum=31
