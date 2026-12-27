@@ -1,8 +1,9 @@
 name: Grab sat.tv EPG (EN + AR)
 
-# Separate from grab.yml (DirecTV / ART / Toonami / beIN): sat.tv is slow on
-# purpose (one request every few seconds, to stay under its rate limit) and a
-# blocked or failed sat.tv run never touches the other guides.
+# Separate from grab.yml (DirecTV / ART / Toonami / beIN). sat.tv turns away
+# non-browser tools, so sattv_epg.py drives real headless Chromium (Playwright),
+# honestly identified. A refused or failed run stops within minutes, keeps the
+# previous SATTV files and never touches the other guides.
 on:
   schedule:
     - cron: '40 1,13 * * *'      # 4:40 AM / PM Jeddah; sat.tv only publishes ~2 days ahead
@@ -15,7 +16,7 @@ concurrency:
 jobs:
   grab:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 60
     permissions:
       contents: write
     steps:
@@ -25,10 +26,13 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Grab sat.tv guides
+      - name: Install Playwright + Chromium
         run: |
-          pip install -q requests
-          python3 -u sattv_epg.py
+          pip install -q playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Grab sat.tv guides
+        run: python3 -u sattv_epg.py
 
       - name: Commit results
         if: always()
