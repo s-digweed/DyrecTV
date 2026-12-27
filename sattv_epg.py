@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""sat.tv EPG -> SATTV_EN.xml.gz + SATTV_AR.xml.gz (needs `requests`).
+"""sat.tv EPG -> SATTV_EN.xml.gz + SATTV_AR.xml.gz (needs `playwright` + its Chromium).
 
-Replaces iptv-org's sat.tv grabber, which sends one request per channel per day (~4,400 a run)
-although every sat.tv request already returns the whole schedule of one satellite package; that
-got the run rate-limited (HTTP 429). Here each package page is fetched once per day per language,
-with a pause between requests, and every channel is read from it.
+sat.tv turns away anything that isn't a real browser (Cloudflare 403 to requests/curl/axios), so
+this drives real headless Chromium with Playwright, honestly identified (no faked browser name, no
+stealth add-ons). It opens sat.tv's guide page like a visitor, then asks the page for each
+satellite package's schedule (the same request the page's own date/package controls make), once
+per day per language with a pause between requests. If even real Chromium is refused, the run
+stops and the previous files are kept.
 
 Channel ids are English: a slug of the English name + ".EN" (MBC1.EN). Arabic channels are paired
 with their English twin by the channel logo, which sat.tv shares between its English and Arabic
 pages, and get the same name + ".AR" (MBC1.AR); unpaired ones get a romanized slug + ".AR".
 sattv_ar_matches.txt lists every pairing. Times on the site are Europe/London; output is UTC.
-If a run gets nothing (blocked), the previous files are kept.
 """
 import datetime as dt
 import gzip
@@ -19,11 +20,11 @@ import os
 import re
 import sys
 import time
+import urllib.request
 from zoneinfo import ZoneInfo
 
-import requests
-
 URL = "https://www.sat.tv/wp-content/themes/twentytwenty-child/ajax_chaines.php"
+GUIDE_PAGE = {"en": "https://www.sat.tv/tv-channels/", "ar": "https://www.sat.tv/ar/tv-channels/"}
 SITE = "https://sat.tv"
 DAYS = 2                      # sat.tv publishes about 2 days ahead
 PAUSE = 6                     # seconds between requests
@@ -36,9 +37,6 @@ CHANNEL_LISTS = "https://raw.githubusercontent.com/iptv-org/epg/master/sites/sat
 LINEUPS = [(2, 55), (2, 58), (2, 53), (2, 57), (2, 54), (2, 56), (1, 48), (1, 44), (1, 42), (1, 39), (1, 37),
            (1, 38), (1, 68), (1, 47), (1, 41), (1, 49), (1, 46), (1, 35), (1, 43), (1, 45), (1, 50), (1, 71),
            (1, 40), (1, 72), (1, 33), (8, 62), (8, 63), (8, 64), (8, 65), (8, 66), (8, 67)]
-
-HEADERS = {"Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
-           "Accept": "application/json, text/plain, */*", "User-Agent": "axios/1.7.7"}
 
 AR2LAT = {"ا": "a", "أ": "a", "إ": "i", "آ": "a", "ء": "", "ؤ": "u", "ئ": "i", "ب": "b", "ت": "t", "ث": "th",
           "ج": "j", "ح": "h", "خ": "kh", "د": "d", "ذ": "dh", "ر": "r", "ز": "z", "س": "s", "ش": "sh", "ص": "s",
@@ -59,7 +57,8 @@ def pick_lineups():
     members = {lu: set() for lu in LINEUPS}
     try:
         for lang in ("en", "ar"):
-            text = requests.get(CHANNEL_LISTS.format(lang=lang), timeout=60).text
+            with urllib.request.urlopen(CHANNEL_LISTS.format(lang=lang), timeout=60) as r:
+                text = r.read().decode("utf-8")
             for sat, lu, name in re.findall(r'site_id="(\d+)#(\d+)#([^"]*)"', text):
                 key = (int(sat), int(lu))
                 if key in members:
@@ -77,24 +76,71 @@ def pick_lineups():
     return chosen or LINEUPS
 
 
-def fetch(session, lang, sat, lineup, day):
-    data = {"dateFiltre": day.isoformat(), "hoursFiltre": "0", "satLineup": str(lineup), "satSatellite": str(sat),
-            "userDateTime": str(int(dt.datetime(day.year, day.month, day.day, tzinfo=dt.timezone.utc).timestamp() * 1000)),
-            "userTimezone": "Europe/London"}
-    for attempt in range(RETRIES):
+class Browser:
+    """Real headless Chromium (Playwright). One page per language, opened on sat.tv's guide page;
+    schedules are then requested from inside that page, exactly as its own controls do."""
+
+    def __init__(self):
+        from playwright.sync_api import sync_playwright
+        self._pw = sync_playwright().start()
+        self._browser = self._pw.chromium.launch(headless=True)
+        self._pages = {}
+
+    def open(self, lang):
+        if lang in self._pages:
+            return self._pages[lang]
+        ctx = self._browser.new_context(locale="ar" if lang == "ar" else "en-GB")
+        ctx.add_cookies([{"name": "pll_language", "value": lang, "domain": ".sat.tv", "path": "/"}])  # the site's own language switch
+        page = ctx.new_page()
+        status, title = 0, ""
+        for url in dict.fromkeys([GUIDE_PAGE[lang], GUIDE_PAGE["en"]]):   # Arabic page, else English page + Arabic cookie
+            try:
+                resp = page.goto(url, wait_until="domcontentloaded", timeout=90000)
+                status, title = (resp.status if resp else 0), page.title()
+            except Exception as e:
+                status, title = 0, str(e)[:120]
+            if status == 200:
+                break
+        print(f"  {lang} guide page: HTTP {status}, title: {title[:80]}")
+        if status != 200 or "Attention Required" in title or "Just a moment" in title:
+            page = None                                      # refused even as a real browser
+        self._pages[lang] = page
+        return page
+
+    def fetch(self, lang, sat, lineup, day):
+        page = self.open(lang)
+        if page is None:
+            return None
+        data = {"dateFiltre": day.isoformat(), "hoursFiltre": "0", "satLineup": str(lineup), "satSatellite": str(sat),
+                "userDateTime": str(int(dt.datetime(day.year, day.month, day.day, tzinfo=dt.timezone.utc).timestamp() * 1000)),
+                "userTimezone": "Europe/London"}
+        for attempt in range(RETRIES):
+            try:
+                res = page.evaluate("""async ([url, data]) => {
+                    const r = await fetch(url, {method: 'POST', credentials: 'include',
+                        headers: {'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8'},
+                        body: new URLSearchParams(data).toString()});
+                    return [r.status, await r.text()];
+                }""", [URL, data])
+                status, text = res
+                if status == 200 and "channel-title" in text:
+                    return text
+                print(f"  {lang} {sat}#{lineup} {day}: HTTP {status}"
+                      + (" (Cloudflare page)" if "Cloudflare" in text[:2000] else ""))
+                if status not in (429, 500, 502, 503, 504):
+                    return None
+            except Exception as e:
+                print(f"  {lang} {sat}#{lineup} {day}: {str(e)[:160]}")
+            if attempt + 1 < RETRIES:
+                time.sleep(20 * (attempt + 1))               # back off: 20 s, 40 s
+        return None
+
+    def close(self):
         try:
-            r = session.post(URL, data=data, headers={**HEADERS, "Cookie": f"pll_language={lang}"}, timeout=90)
-            if r.status_code == 200 and "channel-title" in r.text:
-                return r.text
-            print(f"  {lang} {sat}#{lineup} {day}: HTTP {r.status_code}"
-                  + (" (Cloudflare page)" if "Cloudflare" in r.text[:2000] else ""))
-            if r.status_code not in (429, 500, 502, 503, 504):
-                return None
-        except requests.RequestException as e:
-            print(f"  {lang} {sat}#{lineup} {day}: {e}")
-        if attempt + 1 < RETRIES:
-            time.sleep(20 * (attempt + 1))                   # back off: 20 s, 40 s
-    return None
+            self._browser.close()
+            self._pw.stop()
+        except Exception:
+            pass
 
 
 def text_of(block, cls):
@@ -131,15 +177,15 @@ def parse(page, day):
     return out
 
 
-def grab(lang, lineups):
-    session, chans, got, failed = requests.Session(), {}, 0, 0
+def grab(browser, lang, lineups):
+    chans, got, failed = {}, 0, 0
     today = dt.datetime.now(dt.timezone.utc).date()
     pages = [(sat, lu, today + dt.timedelta(days=n)) for sat, lu in lineups for n in range(DAYS)]
     for sat, lu, day in pages:
         if failed >= GIVE_UP:
             print(f"sat.tv {lang}: {GIVE_UP} pages failed in a row - looks blocked, stopping {lang}")
             break
-        page = fetch(session, lang, sat, lu, day)
+        page = browser.fetch(lang, sat, lu, day)
         time.sleep(PAUSE)
         if not page:
             failed += 1
@@ -204,8 +250,12 @@ def unique_ids(names, make):
 def main():
     lineups = pick_lineups()
     print(f"packages: {len(lineups)} of {len(LINEUPS)} -> {lineups}")
-    en = grab("en", lineups)
-    ar = grab("ar", lineups)
+    browser = Browser()
+    try:
+        en = grab(browser, "en", lineups)
+        ar = grab(browser, "ar", lineups)
+    finally:
+        browser.close()
 
     en_ids = unique_ids(en, lambda n: slug(n) + ".EN")
     by_logo = {}
