@@ -5,8 +5,10 @@ name: Grab sat.tv EPG (EN + AR)
 # honestly identified. A refused or failed run stops within minutes, keeps the
 # previous SATTV files and never touches the other guides.
 on:
-  schedule:
-    - cron: '40 1,13 * * *'      # 4:40 AM / PM Jeddah; sat.tv only publishes ~2 days ahead
+  # Schedule off (Dec 2026): Cloudflare refuses GitHub's datacenter IPs, so this never gets data.
+  # The guides come from Taqi's phone instead (Termux: sattv.sh, 4:40 AM / PM Jeddah).
+  # schedule:
+  #   - cron: '40 1,13 * * *'
   workflow_dispatch:
 
 concurrency:
