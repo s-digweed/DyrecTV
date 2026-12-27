@@ -1,4 +1,4 @@
-name: Grab DirecTV + ART + Toonami + beIN + sat.tv EPG
+name: Grab DirecTV + ART + Toonami + beIN EPG
 
 on:
   schedule:
@@ -161,52 +161,6 @@ jobs:
             echo "BEIN_AR.xml not generated"
           fi
 
-      # ── sat.tv English + Arabic (separate guides) ─────────
-      # iptv-org lists every channel once per satellite lineup and most have no
-      # xmltv_id; sattv_channels.py dedupes by name and gives English ids
-      # (MBC1.EN). sattv_ar_ids.py then gives each Arabic channel its English
-      # twin's id (MBC1.AR) by matching schedules; report: sattv_ar_matches.txt.
-      # sat.tv only publishes 2 days ahead. Sits behind Cloudflare: if a run is
-      # blocked, the old SATTV files are kept and nothing else is affected.
-      - name: Build sat.tv channel lists
-        run: |
-          python3 sattv_channels.py en epg-src/sites/sat.tv/sat.tv_en.channels.xml epg-src/sattv_en.channels.xml
-          python3 sattv_channels.py ar epg-src/sites/sat.tv/sat.tv_ar.channels.xml epg-src/sattv_ar.channels.xml
-        continue-on-error: true
-
-      - name: Grab sat.tv EN guide
-        run: |
-          cd epg-src
-          npm run grab -- --channels=sattv_en.channels.xml --output=SATTV_EN.xml --days=2
-        continue-on-error: true
-
-      - name: Grab sat.tv AR guide
-        run: |
-          cd epg-src
-          npm run grab -- --channels=sattv_ar.channels.xml --output=SATTV_AR.xml --days=2
-        continue-on-error: true
-
-      - name: Give sat.tv AR channels English ids
-        run: |
-          if grep -q "<programme" epg-src/SATTV_EN.xml 2>/dev/null && grep -q "<programme" epg-src/SATTV_AR.xml 2>/dev/null; then
-            python3 sattv_ar_ids.py epg-src/SATTV_EN.xml epg-src/SATTV_AR.xml sattv_ar_matches.txt
-          else
-            echo "sat.tv EN/AR guide missing - AR ids left romanized"
-          fi
-        continue-on-error: true
-
-      - name: Move sat.tv
-        run: |
-          for L in EN AR; do
-            f=epg-src/SATTV_$L.xml
-            if [ -f "$f" ] && grep -q "<programme" "$f"; then
-              gzip -f "$f"
-              cp "$f.gz" "SATTV_$L.xml.gz"
-            else
-              echo "SATTV_$L.xml not generated or empty (Cloudflare block?) - keeping the previous file"
-            fi
-          done
-
 
       # ── Commit all results ────────────────────────────────
       - name: Commit results
@@ -214,7 +168,6 @@ jobs:
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add DIRECTV.xml.gz ART.xml.gz TOONAMIAM.xml.gz BEIN_EN.xml.gz BEIN_AR.xml.gz toonami_desc_cache.json
-          for f in SATTV_EN.xml.gz SATTV_AR.xml.gz sattv_ar_matches.txt; do [ -f "$f" ] && git add "$f"; done
           git add episode_guide.json 2>/dev/null || true
           git add missing_se.txt generic_desc.txt abs_snick.txt feed_index.tsv 2>/dev/null || true
           git commit -m "Update EPG files" || echo "No changes"

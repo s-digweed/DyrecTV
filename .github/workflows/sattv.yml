@@ -1,0 +1,41 @@
+name: Grab sat.tv EPG (EN + AR)
+
+# Separate from grab.yml (DirecTV / ART / Toonami / beIN): sat.tv is slow on
+# purpose (one request every few seconds, to stay under its rate limit) and a
+# blocked or failed sat.tv run never touches the other guides.
+on:
+  schedule:
+    - cron: '40 1,13 * * *'      # 4:40 AM / PM Jeddah; sat.tv only publishes ~2 days ahead
+  workflow_dispatch:
+
+concurrency:
+  group: sattv
+  cancel-in-progress: false
+
+jobs:
+  grab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Grab sat.tv guides
+        run: |
+          pip install -q requests
+          python3 -u sattv_epg.py
+
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          for f in SATTV_EN.xml.gz SATTV_AR.xml.gz sattv_ar_matches.txt; do [ -f "$f" ] && git add "$f"; done
+          git commit -m "Update sat.tv EPG" || echo "No changes"
+          git pull --rebase origin main
+          git push
