@@ -1,9 +1,9 @@
 # ============================================================
-# DESCRIPTION REPORT  (2026-12-30 10:18 UTC)
-#   episode-specific: 1017
+# DESCRIPTION REPORT  (2026-12-31 10:11 UTC)
+#   episode-specific: 902
 #   fixed show-blurb: 8  (hand-supplied, intentional)
-#   generic (blurb) : 209
-#   none            : 0
+#   generic (blurb) : 225
+#   none            : 2
 # These programmes do NOT have an episode-specific description.
 # Reason is given after each line, with the feed episodeNumber
 # (epNum=, blank = the API gave none). To set a real one, paste into
@@ -21,33 +21,33 @@
     ("Dragon Ball Z", "Vegeta... Saiyan Style"): "",   # epNum=24  no S/E resolved -> show-level blurb
     ("Dragon Ball Z Abridged", "Freeza: The Final Cut Part 3"): "",   # epNum=31  no S/E resolved -> show-level blurb
     ("Fantastic Four", "Menace Of The Mole Men"): "",   # epNum=1  no S/E resolved -> show-level blurb
+    ("Forever Young (1992)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("GaoGaiGar", "A Promise is the Light of another"): "",   # epNum=18  no S/E resolved -> show-level blurb
     ("GaoGaiGar", "The Destructive Right Arm"): "",   # epNum=19  S/E set but no DB/OMDb/TAM episode overview
     ("Ghost in the Shell", "DI: Latent Heat Source - EXCAVATION"): "",   # epNum=32  no S/E resolved -> show-level blurb
+    ("Ghost in the Shell", "DI: Vegetarian Dinner - FAKE FOOD"): "",   # epNum=34  no S/E resolved -> show-level blurb
+    ("Ghost in the Shell", "DU: The Rhapsodic Melody of a Bygone Nation Pu239/94"): "",   # epNum=33  no S/E resolved -> show-level blurb
     ("Ghost in the Shell", "IN: Those Who Have the Motive - INDUCTANCE"): "",   # epNum=31  no S/E resolved -> show-level blurb
     ("Home Movies", "Business and Pleasure"): "",   # epNum=17  no S/E resolved -> show-level blurb
     ("Hulk", "The Man Called Boomerang; Hulk Intervenes; Less Than Monster, More Than Man"): "",   # epNum=13  pinned cartoon: no synopsis supplied for this segment
     ("Interstella 5555: The 5tory of the 5ecret 5tar 5ystem (2003)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Iron Man", "Beauty and the Armor, Peril in Space, As A City Watches"): "",   # epNum=13  no S/E resolved -> show-level blurb
-    ("Kenan & Kel", "(no episode name)"): "",   # epNum=64  no S/E resolved -> show-level blurb
     ("Kenan & Kel", "(no episode name)"): "",   # epNum=65  no S/E resolved -> show-level blurb
     ("Lupin the Third: Part II", "Can't Beat the Classics"): "",   # epNum=69  no S/E resolved -> show-level blurb
     ("Lupin the Third: Part II", "Dangerous Dreamers"): "",   # epNum=71  no S/E resolved -> show-level blurb
-    ("Lupin the Third: Part II", "Games of Chance"): "",   # epNum=68  no S/E resolved -> show-level blurb
     ("Lupin the Third: Part II", "Zenigata Getcha into My Life"): "",   # epNum=70  no S/E resolved -> show-level blurb
     ("New Years Eve Special", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
-    ("Ranma ½", "Showdown! Can Ranma Make a Comeback?"): "",   # epNum=69  no S/E resolved -> show-level blurb
+    ("Royal Space Force - The Wings of Honneamise (1987)", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Rurouni Kenshin", "Dissolution of a Nightmare"): "",   # epNum=21  no S/E resolved -> show-level blurb
     ("Rurouni Kenshin", "Raijuta's Ambition: The Fantasy of the Forbidden Kingdom"): "",   # epNum=19  no S/E resolved -> show-level blurb
     ("Rurouni Kenshin", "Revival of the Killer Sword Shinko Style"): "",   # epNum=20  no S/E resolved -> show-level blurb
     ("Sailor Moon", "Food Fetish"): "",   # epNum=49  no S/E resolved -> show-level blurb
     ("Sailor Moon", "Mirror, Mirror On The Wall"): "",   # epNum=50  no S/E resolved -> show-level blurb
     ("Sailor Moon", "Much Ado About Babysitting"): "",   # epNum=47  no S/E resolved -> show-level blurb
-    ("Sailor Moon", "Raye's Day In The Spotlight"): "",   # epNum=48  no S/E resolved -> show-level blurb
     ("Sgt. Frog", "Ghost Kiss-perer! (Tsunami Walls)"): "",   # epNum=6  no S/E resolved -> show-level blurb
     ("The World's Strongest", "(no episode name)"): "",   # epNum=  no S/E resolved -> show-level blurb
     ("Voltron", "The Sleeping Princess"): "",   # epNum=30  no S/E resolved -> show-level blurb
     ("What Would You Do? (1991)", "Pie Pendulum Debut"): "",   # epNum=21  S/E set but no DB/OMDb/TAM episode overview
-    ("X-Men: The Animated Series", "Phoenix Saga (Part 3): The Cry of the Banshee"): "",   # epNum=31  no S/E resolved -> show-level blurb
     ("X-Men: The Animated Series", "Phoenix Saga (Part 4): The Starjammers"): "",   # epNum=32  no S/E resolved -> show-level blurb
     ("X-Men: The Animated Series", "Phoenix Saga (Part 5): Child of Light"): "",   # epNum=33  no S/E resolved -> show-level blurb
+    ("iRiff - DragonBall Evolution", "(no episode name)"): "",   # epNum=  no description found anywhere
