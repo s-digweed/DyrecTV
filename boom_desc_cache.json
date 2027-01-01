@@ -329,7 +329,7 @@
  },
  "cn|.hack//SIGN (and friends)": {
   "desc": "",
-  "t": 1798720847.041687
+  "t": 1798782933.9726176
  },
  "cn|2 Stupid Dogs/Super Secret Secret Squirrel": {
   "desc": "“Two Stupid Dogs” follows the lives of two dogs: the overly excited Little Dog (the dachshund) and easy-paced Big Dog (the sheepdog). These crazy canines don't know how to fit in the world, and they definitely don't have any know-how. They often find themselves in commonplace situations (going to the drive-in, walking through the mall, working on the farm), some not so common situations (stuck on a space shuttle, a contestant on a game show, getting mistaken for the prime minister) and even in some familiar situations (little red riding hood, Noah's ark, and Hanzel and Gretel). But no matter the situation, their stupidity usually leads them to calamitous results.",
@@ -685,7 +685,7 @@
  },
  "cn|Dragon Ball Z: Ocean Dub": {
   "desc": "",
-  "t": 1798720818.734022
+  "t": 1798782905.4227526
  },
  "cn|Dragonball": {
   "desc": "Dragonball Gohanverse is a web-animated series based on the Dragon Ball franchise, created by Daitomodachi. It revolves around Emo Gohan, a depressed, foul-mouthed and hard-drinking version of Gohan from Universe 7DT.",
@@ -1353,7 +1353,7 @@
  },
  "cn|Scary Godmother": {
   "desc": "",
-  "t": 1798720833.90769
+  "t": 1798782920.585243
  },
  "cn|Scooby-Doo and Scrappy-Doo": {
   "desc": "The adventures of the mystery solving dog and his nephew.",
@@ -1585,7 +1585,7 @@
  },
  "cn|The Grim & Evil Show": {
   "desc": "",
-  "t": 1798720846.3196206
+  "t": 1798782933.2462788
  },
  "cn|The Grim Adventures of Billy and Mandy": {
   "desc": "The exploits of the Grim Reaper, who has been forced into being the best friend of two children. A spin-off of the show Grim & Evil.",
@@ -2097,7 +2097,7 @@
  "movie|The Polar Express": {
   "desc": "On Christmas Eve, a young boy embarks on a magical adventure to the North Pole on the Polar Express, while learning about friendship, bravery, and the spirit of Christmas.",
   "show": "The Polar Express (2004)",
-  "t": 1793577632.588776
+  "t": 1798782841.9015946
  },
  "movie|The Powerpuff Girls: 'Twas the Fight Before Christmas": {
   "desc": "Princess tries to steal Christmas from the children of the world, and the Powerpuff Girls are to the rescue.",
@@ -2162,7 +2162,7 @@
  "series|2 Stupid Dogs": {
   "desc": "A not-too-bright canine duo get into all sorts of mischief and trouble.",
   "show": "2 Stupid Dogs",
-  "t": 1793577628.9923098
+  "t": 1798782841.0963247
  },
  "series|A Charlie Brown Thanksgiving": {
   "desc": "Peppermint Patty invites herself and her friends over to Charlie Brown's for Thanksgiving, and with Linus, Snoopy, and Woodstock, he attempts to throw together a Thanksgiving dinner.",
@@ -2208,6 +2208,11 @@
   "desc": "The Atom Ant/Secret Squirrel Show was an animated series which featured the pint sized hero Atom Ant and super-sleuth Secret Squirrel.",
   "show": "Atom Ant",
   "t": 1798577887.9489734
+ },
+ "series|Atomic Betty": {
+  "desc": "A smart, and sugary-sweet Canadian girl leads a double life as a defender of the galaxy.",
+  "show": "Atomic Betty",
+  "t": 1798782846.7487803
  },
  "series|Augie Doggie": {
   "desc": "The misadventures of Augie Doggie and Doggie Daddy.",
@@ -2302,7 +2307,7 @@
  "series|Courage the Cowardly Dog": {
   "desc": "The offbeat adventures of Courage, a cowardly dog who must overcome his own fears to heroically defend his unknowing farmer owners from all kinds of dangers, paranormal events and menaces that appear around their land.",
   "show": "Courage the Cowardly Dog",
-  "t": 1793577629.2654414
+  "t": 1798782841.3631482
  },
  "series|Daisy-Head Mayzie": {
   "desc": "The Cat in the Hat (the most famous Dr. Seuss character) narrates a story about a girl named Mayzie McGrew, who mysteriously has a daisy growing from her head. This happens during school hours, so she's ridiculed by her friends, a...",
@@ -2327,7 +2332,7 @@
  "series|Dr. Seuss' How the Grinch Stole Christmas!": {
   "desc": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
   "show": "Dr. Seuss' How the Grinch Stole Christmas!",
-  "t": 1798720760.2266476
+  "t": 1798782846.354001
  },
  "series|Dr. Seuss' The Cat in the Hat": {
   "desc": "The Cat in the Hat is back -- and this time, he's teaching Sally and her brother, Nick, some awfully nifty things to think about!",
@@ -2362,7 +2367,7 @@
  "series|Fantastic Four": {
   "desc": "Four costumed superheroes battle the world's most terrifying villains.",
   "show": "Fantastic Four",
-  "t": 1793577631.4076405
+  "t": 1798782841.994703
  },
  "series|Fender Bender 500": {
   "desc": "A revival of Wacky Races in the 1990s, in which the racers drove monster trucks made for racing. Using Hanna-Barbera's character library, each vehicle had a different theme, specific to its drivers.",
@@ -2387,7 +2392,7 @@
  "series|Frankenstein Jr. and the Impossibles": {
   "desc": "Three cartoons packed into one half hour. Frankenstein Jr. was a robot constructed by a boy-genius to fight crime, The Impossibles were undercover agents disguised as a rock group.",
   "show": "Frankenstein Jr. and the Impossibles",
-  "t": 1793577630.417337
+  "t": 1798782843.72082
  },
  "series|Frosty the Snowman": {
   "desc": "A living snowman and a little girl struggle to elude a greedy magician who is after the snowman's magic hat.",
@@ -2407,12 +2412,17 @@
  "series|Garfield and Friends": {
   "desc": "Stories about Garfield the cat, Odie the dog, their owner Jon and the trouble they get into, and Orson the Pig and his adventures on a farm with fellow farm animals.",
   "show": "Garfield and Friends",
-  "t": 1793577632.213352
+  "t": 1798782841.6294992
  },
  "series|Garfield's Thanksgiving": {
   "desc": "Jon falls for Garfield's veterinarian--who puts Garfield on a diet--and invites her to Thanksgiving dinner.",
   "show": "Garfield's Thanksgiving",
   "t": 1796352335.3183131
+ },
+ "series|Generator Rex": {
+  "desc": "In a future where humans are infected by untested, microscopic robots, a young man with the ability to control the bots helps a government agency control the tech's vicious creations.",
+  "show": "Generator Rex",
+  "t": 1798782847.3520913
  },
  "series|Heathcliff and the Catillac Cats": {
   "desc": "Heathcliff knows he is the best cat around! Never have we seen such self-confidence topped off with a heavy dose of vanity, cunning, ruthlessness, and a mischievous love of gags. He cruises and struts down the street and watch out any person, cat, or dog who gets in his way! Although he may terrorize the neighborhood, let an outsider try to push anyone around and he is a veritable tiger of defense. On the other side of town are The Catillac Cats, which typically revolve around leader Riff-Raff's get-rich-quick schemes or searches for food.",
@@ -2423,6 +2433,16 @@
   "desc": "Animated series centering on three bears who live in a zoo. Every now and then they try to sneak out of the zoo. So the zoo keeper and his assistant try to stop them or apprehend them when they do. They also have schemes which the zoo keeper has to take care of.",
   "show": "Help! It's the Hair Bear Bunch",
   "t": 1796354205.495249
+ },
+ "series|Hero: 108": {
+  "desc": "Big Green, a peacekeeping force of superhumans and animals, work to establish peace between the kingdoms of humans and animals.",
+  "show": "Hero: 108",
+  "t": 1798782847.1864295
+ },
+ "series|Hi Hi Puffy AmiYumi": {
+  "desc": "Hi Hi Puffy AmiYumi follows two famous Japanese rock stars reacting to event their lives, their fans, and the adventures they go on.",
+  "show": "Hi Hi Puffy AmiYumi",
+  "t": 1798782846.5455341
  },
  "series|Hokey Wolf": {
   "desc": "The plot is centered on the misadventures of Hokey and his friend, Ding-A-Ling, who try to trick different characters with their schemes to steal food or settle in one place without paying.",
@@ -2452,12 +2472,12 @@
  "series|Johnny Bravo": {
   "desc": "The misadventures of a dumb blond egomaniac who severely overestimates his own manliness and his supposed \"success\" with women.",
   "show": "Johnny Bravo",
-  "t": 1793577629.0807405
+  "t": 1798782841.1932812
  },
  "series|Johnny Test": {
   "desc": "The adventures of average suburban boy Johnny Test, who wittingly plays test subject for his genius twin sisters' various experiments, reluctantly fighting evil villains in the process.",
   "show": "Johnny Test",
-  "t": 1793577629.546052
+  "t": 1798782841.8088262
  },
  "series|Jonny Quest": {
   "desc": "The Quest family and their bodyguard investigate strange phenomena and battle villains around the world.",
@@ -2467,7 +2487,7 @@
  "series|Josie and the Pussycats": {
   "desc": "An up-and-coming pop-music group and its entourage get involved with strange mysteries while touring the world.",
   "show": "Josie and the Pussycats",
-  "t": 1793577628.1223307
+  "t": 1798782840.459457
  },
  "series|Kimba, the White Lion": {
   "desc": "The adventures of a brave and optimistic little white lion, moral leader for good animals in a jungle surrounded by dangers.",
@@ -2482,17 +2502,17 @@
  "series|Lippy the Lion and Hardy Har Har": {
   "desc": "The cartoon adventures of a Lion (Lippy) and his Hyena friend (Hardy Har Har)",
   "show": "Lippy the Lion and Hardy Har Har",
-  "t": 1793577626.450844
+  "t": 1798782843.350535
  },
  "series|Looney Tunes": {
   "desc": "The classic 1,034-short collection features Road Runner, Bugs Bunny, Daffy Duck, Porky Pig, Tweety, Speedy Gonzales, and much, much, much more. P.S. much, much, much more.",
   "show": "Looney Tunes",
-  "t": 1793577624.5172524
+  "t": 1798782842.6251051
  },
  "series|Loopy De Loop": {
   "desc": "The misadventures of Loopy De Loop, the kind, considerate and charming wolf, who tries to do good and change the bad reputation of his kind.",
   "show": "Loopy De Loop",
-  "t": 1793577626.1851113
+  "t": 1798782843.2578082
  },
  "series|MAD": {
   "desc": "The animated version of the classic humor magazine satirizes current pop culture.",
@@ -2502,7 +2522,7 @@
  "series|Magilla Gorilla": {
   "desc": "Magilla Gorilla is a gorilla who spends his time languishing in the front display window of Melvin Peebles' pet shop, eating bananas and being a drain on the businessman's finances.",
   "show": "Magilla Gorilla",
-  "t": 1793577625.3488479
+  "t": 1798782842.8952012
  },
  "series|Megas XLR": {
   "desc": "Two teenage slackers find a mecha from the future that had been lying in a New Jersey junkyard for nearly 60 years and make modifications much to the dismay of the robot's attractive creator.",
@@ -2522,7 +2542,7 @@
  "series|Moby Dick and Mighty Mightor": {
   "desc": "The adventures of a white whale who has become friends with two twelve-year-olds and a man endowed with incredible powers.",
   "show": "Moby Dick and Mighty Mightor",
-  "t": 1793577631.7662241
+  "t": 1798782842.3430245
  },
  "series|My Gym Partner's a Monkey": {
   "desc": "A clerical error sends 12-year-old Adam Lyon to a middle school for zoo animals, but his best friend, Jake the Monkey, is standing by him every step of the way to help him adjust.",
@@ -2542,7 +2562,7 @@
  "series|Pink Panther and Pals": {
   "desc": "An animated TV show about the adventures of a young Pink Panther and his friends.",
   "show": "Pink Panther and Pals",
-  "t": 1793577623.981997
+  "t": 1798782842.5407848
  },
  "series|Pixie and Dixie": {
   "desc": "The misadventures of a talking Cat and two talking mice.",
@@ -2552,12 +2572,12 @@
  "series|Pokémon: Diamond and Pearl": {
   "desc": "Covering the continuing adventures of series protagonist Ash Ketchum and Pikachu, and his best friend Brock, the two meet a new coordinator named Dawn, who travels with them through Sinnoh and enters Pokemon Contests.",
   "show": "Pokémon: Diamond and Pearl",
-  "t": 1793577625.0699978
+  "t": 1798782842.8034651
  },
  "series|Popeye": {
   "desc": "The continuing animated adventures of Olive Oyl, Wimpy, Swee'pea and Popeye.",
   "show": "Popeye",
-  "t": 1793577628.033951
+  "t": 1798782840.3646305
  },
  "series|Pound Puppies": {
   "desc": "A girl named Holly, who lives with her piggish relatives, has a series of fun adventures with her friends, a group of zany talking dogs called the Pound Puppies.",
@@ -2572,17 +2592,22 @@
  "series|Puppy in My Pocket: Adventures in Pocketville": {
   "desc": "Flo and Magic go to Pocketville and have many adventures. They help puppies, that are destined for certain children, come to the real world.",
   "show": "Puppy in My Pocket: Adventures in Pocketville",
-  "t": 1793577632.0375488
+  "t": 1798782841.4503748
  },
  "series|Quick Draw McGraw": {
   "desc": "Quick Draw Mcgraw was a dimwitted and lanky mustang (horse) who caused much chaos in the Old West. If he could get his own six shooter out of his holster at all, he would usually shoot the wrong man. His partner, a Mexican burro n...",
   "show": "Quick Draw McGraw",
   "t": 1793577625.44727
  },
+ "series|Redakai": {
+  "desc": "The series revolves around Ky, a 15-year-old student of ancient martial arts, who embarks on an epic quest to find the Kairu, a primordial alien energy source. Aided by his friends Maya and Boomer, Ky travels the world searching for the Kairu while attempting to make sure that his extraterrestrial teenage alien adversaries don't find it first.",
+  "show": "Redakai",
+  "t": 1798782847.0991337
+ },
  "series|Regular Show": {
   "desc": "The surreal misadventures of two best friends--a blue jay and a raccoon--as they seek to liven up their mundane jobs as groundskeepers at the local park.",
   "show": "Regular Show",
-  "t": 1793577629.7555044
+  "t": 1798782846.4452739
  },
  "series|Richie Rich": {
   "desc": "Richie Rich is just a normal kid. But, he has trillions of dollars. His life takes place in his newly built mansion with his dad, his sister Harper, Darcy, Murray, and Irona. He has mostly everything! Its just filled with fun and adventure!",
@@ -2597,7 +2622,7 @@
  "series|Ruff and Reddy": {
   "desc": "The Ruff and Reddy Show is a Hanna-Barbera animated series starring Ruff, a straight and smart cat voiced by Don Messick, and Reddy, a dumb and stupid dog voiced by Daws Butler. First broadcast in December 1957 on NBC, it was the first television show produced by Hanna-Barbera and presented by Screen Gems, the television arm of Columbia Pictures.",
   "show": "Ruff and Reddy",
-  "t": 1793577628.7166307
+  "t": 1798782840.8330605
  },
  "series|SWAT Kats: The Radical Squadron": {
   "desc": "In a world of anthropomorphic felines, two demoted fighter pilots battle evil as high flying masked vigilantes.",
@@ -2627,12 +2652,12 @@
  "series|Sealab 2020": {
   "desc": "Cartoon adventure series that focused on a group of Oceanauts in their experimental complex on the ocean floor.",
   "show": "Sealab 2020",
-  "t": 1793577631.0418174
+  "t": 1798782843.8124568
  },
  "series|Secret Squirrel": {
   "desc": "A bucktoothed squirrel is the James Bond of the rodent world.",
   "show": "Secret Squirrel",
-  "t": 1793577627.1312096
+  "t": 1798782843.440753
  },
  "series|Shaggy & Scooby-Doo Get a Clue!": {
   "desc": "Adventures of Mystery, Inc. members Shaggy and Scooby-Doo as they solve various crimes around the world with the help of inherited cash and inventions from Shaggy's uncle.",
@@ -2679,6 +2704,11 @@
   "show": "Speed Racer",
   "t": 1795025366.077434
  },
+ "series|Static Shock": {
+  "desc": "In the city of Dakota, a teenage boy with electricity based powers, with the help of his inventive friend, fights crime as a superhero.",
+  "show": "Static Shock",
+  "t": 1798782846.9202003
+ },
  "series|Steven Universe": {
   "desc": "A team of intergalactic warriors fight to protect the Earth, but the combination of three highly trained beings and one quirky young boy leaves the team struggling to overcome the dangerous scenarios that they face.",
   "show": "Steven Universe",
@@ -2702,7 +2732,7 @@
  "series|Teen Titans": {
   "desc": "A team of five teenaged superheroes save the world from many villains around their city while experiencing things normal teens face.",
   "show": "Teen Titans",
-  "t": 1793577632.6823711
+  "t": 1798782844.0986948
  },
  "series|Teen Titans Go!": {
   "desc": "Superhero roommates Robin, Cyborg, Starfire, Raven and Beast Boy love saving the day, but what happens when they're done fighting crime?",
@@ -2712,12 +2742,12 @@
  "series|The Adventures of Gulliver": {
   "desc": "The adventures of Gary Gulliver and his search for his missing father.",
   "show": "The Adventures of Gulliver",
-  "t": 1793577631.9475787
+  "t": 1798782842.4388611
  },
  "series|The Amazing World of Gumball": {
   "desc": "The life of a twelve-year-old boy who happens to be a blue cat as he lives with his family and other strange creatures.",
   "show": "The Amazing World of Gumball",
-  "t": 1793577629.8676322
+  "t": 1798782843.9063225
  },
  "series|The Banana Splits": {
   "desc": "The Banana Splits Adventure Hour was an hour-long, packaged television variety program featuring The Banana Splits, a fictional rock band composed of four funny animal characters. The series was produced by Hanna-Barbera, and ran for 31 episodes on NBC Saturday mornings, from September 7, 1968, to September 5, 1970.",
@@ -2732,27 +2762,27 @@
  "series|The Care Bears Family": {
   "desc": "The Care Bears live in a faraway place up in the clouds called Care-a-Lot. They travel around the world on Missions in Caring, whilst evil villains such as Lord No Heart, try to thwart their plans.",
   "show": "The Care Bears Family",
-  "t": 1793577632.1265314
+  "t": 1798782841.5403075
  },
  "series|The Flintstones": {
   "desc": "The misadventures of two modern-day Stone Age families, the Flintstones and the Rubbles.",
   "show": "The Flintstones",
-  "t": 1793577626.0929375
+  "t": 1798782843.1741154
  },
  "series|The Fonz and the Happy Days Gang": {
   "desc": "Arthur \"The Fonz\" Fonzarelli, Richie Cunningham, and Ralph Malph find themselves lost in time with their new friend, Cupcake, an alien from the future.",
   "show": "The Fonz and the Happy Days Gang",
-  "t": 1793577632.3032098
+  "t": 1798782841.7185125
  },
  "series|The Great Grape Ape": {
   "desc": "The tender, passionate relationship between a 40-foot purple ape and his wisecracking canine pal.",
   "show": "The Great Grape Ape",
-  "t": 1793577627.4185188
+  "t": 1798782843.5281618
  },
  "series|The Grim Adventures of Billy & Mandy": {
   "desc": "The ill-tempered Grim Reaper gets into a wager that forces him to become the life-long companions of two scheming youngsters after he loses.",
   "show": "The Grim Adventures of Billy & Mandy",
-  "t": 1793577629.1779077
+  "t": 1798782841.277254
  },
  "series|The Grinch Grinches the Cat in the Hat": {
   "desc": "The Grinch leaves home in a foul mood, looking for trouble. He runs into the Cat in the Hat and decides to make the cat's life unbearable.",
@@ -2762,7 +2792,7 @@
  "series|The Herculoids": {
   "desc": "King Zandor and a group of bizarre creatures protect their futuristic kingdom from creatures from other galaxies.",
   "show": "The Herculoids",
-  "t": 1793577632.7744868
+  "t": 1798782843.62564
  },
  "series|The High Fructose Adventures of Annoying Orange": {
   "desc": "A television series of the popular YouTube series ''Annoying Orange''. Where Orange (Dane Boedigheimer) goes on an adventure with his friends. His weird friend Nerville (Toby Turner) basically played by a YouTuber has a fear of aliens. So Orange and his friends is the one that can stop the adventure.",
@@ -2787,7 +2817,7 @@
  "series|The Looney Tunes Show": {
   "desc": "An updated iteration of the classic Looney Tunes characters focusing on their satirical misadventures living in suburbia.",
   "show": "The Looney Tunes Show",
-  "t": 1793577625.718526
+  "t": 1798782843.0824263
  },
  "series|The Madagascar Penguins in a Christmas Caper": {
   "desc": "The penguins of the Central Park Zoo have an adventure in the city on Christmas Eve.",
@@ -2797,7 +2827,7 @@
  "series|The Mighty Hercules": {
   "desc": "The adventures of the heroic demigod of Greek mythology.",
   "show": "The Mighty Hercules",
-  "t": 1793577631.496044
+  "t": 1798782842.0818384
  },
  "series|The New Adventures of Flash Gordon": {
   "desc": "The adventures of the comic strip space hero and his friends as they battle the tyranny of Ming the Merciless on the planet Mongo.",
@@ -2837,17 +2867,17 @@
  "series|The New Yogi Bear Show": {
   "desc": "The further misadventures of Yogi Bear and his friends.",
   "show": "The New Yogi Bear Show",
-  "t": 1793577632.862499
+  "t": 1798782842.9895713
  },
  "series|The Pebbles and Bamm-Bamm Show": {
   "desc": "The misadventures of the children of the Flintstones and the Rubbles as teenagers.",
   "show": "The Pebbles and Bamm-Bamm Show",
-  "t": 1793577628.2297297
+  "t": 1798782840.5552914
  },
  "series|The Pink Panther Show": {
   "desc": "A classy, resourceful panther has plenty of hilarious misadventures, outwitting those who annoy him with his clever tricks.",
   "show": "The Pink Panther Show",
-  "t": 1793577627.6053765
+  "t": 1798782839.885007
  },
  "series|The Plastic Man Comedy/Adventure Show": {
   "desc": "The Plastic Man Comedy/Adventure Show is an animated television series produced by Ruby-Spears Productions from 1979 to 1981; it was shown right after Super Friends on the ABC Network. It featured various adventures of the DC Comics superhero Plastic Man. The show features many adventures in different segments: Plastic Man, Baby Plas, Plastic Family, Mighty Man and Yukk, Fangface and Fangpuss, and Rickety Rocket. The show was repackaged by Arlington Television into 130 half-hour episodes, and released into national, first-run-off-network daily syndication in 1984. The Plastic Man Comedy Show was produced and directed by Steve Whiting and featured a live-action \"Plastic Man\", played by Taylor Marks.",
@@ -2872,7 +2902,12 @@
  "series|The Rocky and Bullwinkle Show": {
   "desc": "A variety show, with the main feature being the serialized adventures of the two title characters, the anthropomorphic moose Bullwinkle and flying squirrel Rocky. The main adversaries in most of their adventures are the Russian-like spies Boris Badenov and Natasha Fatale. Supporting segments include Dudley Do-Right, Peabody's Improbable History, and Fractured Fairy Tales, among others.",
   "show": "The Rocky and Bullwinkle Show",
-  "t": 1793577627.9369097
+  "t": 1798782840.2759552
+ },
+ "series|The Secret Saturdays": {
+  "desc": "An adventuresome family of experts in the field of creatures known as cryptids attempts to protect their secrets and powers from the forces of evil.",
+  "show": "The Secret Saturdays",
+  "t": 1798782847.2680845
  },
  "series|The Smurfs Christmas Special": {
   "desc": "",
@@ -2944,6 +2979,11 @@
   "show": "Total Drama",
   "t": 1795101778.3991194
  },
+ "series|Totally Spies!": {
+  "desc": "A trio of boy-crazy, fashionista teen girls from Beverly Hills balance their personal and school lives with their work as super-spies.",
+  "show": "Totally Spies!",
+  "t": 1798782846.6486647
+ },
  "series|Underdog": {
   "desc": "The adventures of a rhyming canine superhero.",
   "show": "Underdog",
@@ -2969,15 +3009,20 @@
   "show": "Where's Huddles?",
   "t": 1795101778.2903967
  },
+ "series|Xiaolin Showdown": {
+  "desc": "A young Xiaolin monk named Omi with a giant yellow head leads a trio of other students to collect powerful items known as Shen Gong Wu while battling the evil Jack Spicer who is also after the artifacts",
+  "show": "Xiaolin Showdown",
+  "t": 1798782846.836255
+ },
  "series|Yo Yogi!": {
   "desc": "Non-canon update of Yogi Bear and friends, this time as teenage detectives in the local mall.",
   "show": "Yo Yogi!",
-  "t": 1793577628.8068779
+  "t": 1798782840.92223
  },
  "series|Yogi Bear": {
   "desc": "Yogi, a smooth, talkative forest bear looks to raid park goers' picnic baskets, while Park Ranger Smith tries to stop him.",
   "show": "Yogi Bear",
-  "t": 1793577625.5378058
+  "t": 1798782843.9999495
  },
  "series|Yogi Bear's All Star Comedy Christmas Caper": {
   "desc": "In this Christmas Special, Yogi escapes from Jellystone and hides out in a department store, posing as the Store's Santa. He helps a little girl to rediscover her faith in Christmas.",
@@ -2987,12 +3032,12 @@
  "series|Yogi's Gang": {
   "desc": "Spinning off of the smash hit ABC Saturday Superstar Movie, Yogi's Ark Lark, Yogi's Gang took Yogi Bear and crew to the airwaves weekly to continue their environmentally minded missions.",
   "show": "Yogi's Gang",
-  "t": 1793577628.8994343
+  "t": 1798782841.0047295
  },
  "series|Yogi's Space Race": {
   "desc": "Yogi Bear and his friends enter a race to different galaxies in space, but must battle a variety of space creatures out to see that they don't finish the race.",
   "show": "Yogi's Space Race",
-  "t": 1793577624.7952142
+  "t": 1798782842.708906
  },
  "series|Yogi's Treasure Hunt": {
   "desc": "Yogi and the gang go on treasure hunts all around the world, as assigned by Top Cat. They travel on board their ship, the S.S. Jelly Roger. Dick Dastardly and Muttley follow them with their ship, the S.S. Dirty Tricks, and try to beat Yogi and his friends to the treasure by engaging in their usual dirty tricks.",
