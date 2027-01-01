@@ -329,7 +329,7 @@
  },
  "cn|.hack//SIGN (and friends)": {
   "desc": "",
-  "t": 1798791553.7564588
+  "t": 1798808419.3112144
  },
  "cn|2 Stupid Dogs/Super Secret Secret Squirrel": {
   "desc": "“Two Stupid Dogs” follows the lives of two dogs: the overly excited Little Dog (the dachshund) and easy-paced Big Dog (the sheepdog). These crazy canines don't know how to fit in the world, and they definitely don't have any know-how. They often find themselves in commonplace situations (going to the drive-in, walking through the mall, working on the farm), some not so common situations (stuck on a space shuttle, a contestant on a game show, getting mistaken for the prime minister) and even in some familiar situations (little red riding hood, Noah's ark, and Hanzel and Gretel). But no matter the situation, their stupidity usually leads them to calamitous results.",
@@ -685,7 +685,7 @@
  },
  "cn|Dragon Ball Z: Ocean Dub": {
   "desc": "",
-  "t": 1798791534.3388088
+  "t": 1798808393.7176342
  },
  "cn|Dragonball": {
   "desc": "Dragonball Gohanverse is a web-animated series based on the Dragon Ball franchise, created by Daitomodachi. It revolves around Emo Gohan, a depressed, foul-mouthed and hard-drinking version of Gohan from Universe 7DT.",
@@ -1353,7 +1353,7 @@
  },
  "cn|Scary Godmother": {
   "desc": "",
-  "t": 1798791544.5860388
+  "t": 1798808407.3484864
  },
  "cn|Scooby-Doo and Scrappy-Doo": {
   "desc": "The adventures of the mystery solving dog and his nephew.",
@@ -1585,7 +1585,7 @@
  },
  "cn|The Grim & Evil Show": {
   "desc": "",
-  "t": 1798791553.2395618
+  "t": 1798808418.6397295
  },
  "cn|The Grim Adventures of Billy and Mandy": {
   "desc": "The exploits of the Grim Reaper, who has been forced into being the best friend of two children. A spin-off of the show Grim & Evil.",
@@ -1934,6 +1934,11 @@
   "show": "Grandma Got Run Over by a Reindeer (2000)",
   "t": 1797367984.7981632
  },
+ "movie|Happy Feet": {
+  "desc": "Into the world of the Emperor Penguins, who find their soul mates through song, a penguin is born who cannot sing. But he can tap dance something fierce!",
+  "show": "Happy Feet (2006)",
+  "t": 1798808342.3782969
+ },
  "movie|He-Man & She-Ra: A Christmas Special": {
   "desc": "He-Man and She-Ra join together to stop Horde Prime from ruining Christmas for some Earth children stranded on Eternia.",
   "show": "He-Man & She-Ra: A Christmas Special (1985)",
@@ -1968,6 +1973,11 @@
   "desc": "In this one-hour Christmas-themed special, the Mane Six and Spike are each hoping to find the best gift ever for Hearth's Warming.",
   "show": "My Little Pony: Best Gift Ever (2018)",
   "t": 1796412690.96353
+ },
+ "movie|My Little Pony: Equestria Girls": {
+  "desc": "Via a magic mirror, Twilight Sparkle travels into an alternate universe in order to recover a crown that was stolen from the Crystal Empire. Upon her arrival she is horrified to learn that she has turned into a human.",
+  "show": "My Little Pony: Equestria Girls (2016)",
+  "t": 1798808342.3006003
  },
  "movie|My Little Pony: Equestria Girls – Forgotten Friendship": {
   "desc": "When Sunset Shimmer finds out that her friends have no memory of her, Sunset is determined to recoup her friends' memories of her and find the perpetrator responsible.",
@@ -2332,7 +2342,7 @@
  "series|Dr. Seuss' How the Grinch Stole Christmas!": {
   "desc": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
   "show": "Dr. Seuss' How the Grinch Stole Christmas!",
-  "t": 1798791495.318955
+  "t": 1798808342.2114816
  },
  "series|Dr. Seuss' The Cat in the Hat": {
   "desc": "The Cat in the Hat is back -- and this time, he's teaching Sally and her brother, Nick, some awfully nifty things to think about!",
@@ -2492,7 +2502,7 @@
  "series|Kimba, the White Lion": {
   "desc": "The adventures of a brave and optimistic little white lion, moral leader for good animals in a jungle surrounded by dangers.",
   "show": "Kimba, the White Lion",
-  "t": 1793623421.2326863
+  "t": 1798808340.198093
  },
  "series|Krypto the Superdog": {
   "desc": "The adventures of the Kryptonian superhero dog and his friends.",
@@ -2987,7 +2997,7 @@
  "series|Underdog": {
   "desc": "The adventures of a rhyming canine superhero.",
   "show": "Underdog",
-  "t": 1793623421.3339016
+  "t": 1798808340.2700226
  },
  "series|Unikitty!": {
   "desc": "The fan-favorite cat-unicorn hybrid from The Lego Movie (2014) has adventures with her four other pals -- brother Puppycorn, scientist Dr. Fox, bodyguard Hawkodile, and boring, grey 1x3 Lego brick Richard.",
