@@ -1,18 +1,18 @@
 # ============================================================
-# RUN STATUS  (2027-01-01 10:42 UTC)
+# RUN STATUS  (2027-01-02 09:54 UTC)
 #   SIMKL resolver   : ON — 0 extra S/E this run
 #   OMDb descriptions: ON
-#   descriptions     : 879 episode-specific, 10 fixed show-blurb, 215 generic, 2 none (see generic_desc.txt)
+#   descriptions     : 874 episode-specific, 10 fixed show-blurb, 110 generic, 2 none (see generic_desc.txt)
 #   TAM index        : loaded
-#   S/E by name      : 470  (manual pins: 4)
-#   S/E by absolute  : 12
-#   S/E + desc / TAM : 35  (name+S/E+synopsis taken straight from TAM)
-#   master map       : 34  (S/E from your hand-verified sheet)
-#   episode guide    : 160  (authoritative IMDb/TMDB/wiki guide, keyed by absolute #)
-#   abs-resolve Snick: 128  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
+#   S/E by name      : 482  (manual pins: 4)
+#   S/E by absolute  : 8
+#   S/E + desc / TAM : 19  (name+S/E+synopsis taken straight from TAM)
+#   master map       : 27  (S/E from your hand-verified sheet)
+#   episode guide    : 162  (authoritative IMDb/TMDB/wiki guide, keyed by absolute #)
+#   abs-resolve Snick: 132  (nameless slots auto-filled from episodeNumber -> see abs_snick.txt)
 #   repeat-fill      : 6  (re-airings backfilled from a named sibling by episodeNumber)
-#   names from TAM   : 221
-#   S/E withheld     : 69  (listed below)
+#   names from TAM   : 215
+#   S/E withheld     : 88  (listed below)
 # ============================================================
 # NEEDS S/E: we have the correct episode NAME (from the feed or
 # TAM) + description, but couldn't confidently resolve a season/
@@ -23,31 +23,35 @@
 # gave none, so a guide can't key on it).
 # ============================================================
     ("2 Stupid Dogs", "Egg"): (, ),   # epNum=8
-    ("Animaniacs", "Baloney & Kids / Super Buttons / Katie Ka-Boom: The Driving Lesson"): (, ),   # epNum=61
     ("Dragon Ball Z", "A New Goal Namek!"): (, ),   # epNum=27
     ("Dragon Ball Z", "Battle's End"): (, ),   # epNum=26
+    ("Dragon Ball Z", "Escape from Dodoria"): (, ),   # epNum=36
+    ("Dragon Ball Z", "Face Off on Namek"): (, ),   # epNum=33
     ("Dragon Ball Z", "Goku vs. Vegeta... A Saiyan Duel"): (, ),   # epNum=23
     ("Dragon Ball Z", "Hunt for a Dragon Ball"): (, ),   # epNum=30
     ("Dragon Ball Z", "Journey to Namek"): (, ),   # epNum=28
     ("Dragon Ball Z", "Stop Vegeta Now!!"): (, ),   # epNum=25
+    ("Dragon Ball Z", "The Nameks vs. Frieza"): (, ),   # epNum=35
+    ("Dragon Ball Z", "The Ruthless Frieza"): (, ),   # epNum=34
     ("Dragon Ball Z", "Touchdown on Namek"): (, ),   # epNum=32
     ("Dragon Ball Z", "Vegeta... Saiyan Style"): (, ),   # epNum=24
     ("Dragon Ball Z", "Who's Who?"): (, ),   # epNum=31
-    ("Fantastic Four", "Menace Of The Mole Men"): (, ),   # epNum=1
     ("GaoGaiGar", "A Promise is the Light of another"): (, ),   # epNum=18
     ("Home Movies", "Business and Pleasure"): (, ),   # epNum=17
-    ("Iron Man", "Beauty and the Armor, Peril in Space, As A City Watches"): (, ),   # epNum=13
     ("Lupin the Third: Part II", "Dangerous Dreamers"): (, ),   # epNum=71
+    ("Lupin the Third: Part II", "It's a Purloin-a-Palooza!"): (, ),   # epNum=73
     ("Lupin the Third: Part II", "You're Sapphired!"): (, ),   # epNum=72
-    ("Lupin the Third: Part II", "Zenigata Getcha into My Life"): (, ),   # epNum=70
     ("Men in Black: The Series", "The Endgame Syndrome (Part 1)"): (, ),   # epNum=50
+    ("Men in Black: The Series", "The Endgame Syndrome (Part 2)"): (, ),   # epNum=51
     ("Rurouni Kenshin", "Danger on a Runaway Locomotive"): (, ),   # epNum=22
     ("Rurouni Kenshin", "Dissolution of a Nightmare"): (, ),   # epNum=21
-    ("Rurouni Kenshin", "Revival of the Killer Sword Shinko Style"): (, ),   # epNum=20
+    ("Rurouni Kenshin", "Sanosuke's Betrayal"): (, ),   # epNum=23
     ("Sailor Moon", "Detention Doldrums"): (, ),   # epNum=51
     ("Sailor Moon", "Food Fetish"): (, ),   # epNum=49
     ("Sailor Moon", "Mirror, Mirror On The Wall"): (, ),   # epNum=50
-    ("Sailor Moon", "Much Ado About Babysitting"): (, ),   # epNum=47
     ("Sailor Moon", "Secret Garden"): (, ),   # epNum=52
+    ("Sailor Moon", "Serena Times Two"): (, ),   # epNum=54
+    ("Sailor Moon", "The Cosmetic Caper"): (, ),   # epNum=55
     ("Sailor Moon", "Treed"): (, ),   # epNum=53
     ("Voltron", "A Transplant for Blue Lion"): (, ),   # epNum=32
+    ("Voltron", "Attack of the Fierce Frogs"): (, ),   # epNum=33
