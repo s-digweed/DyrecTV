@@ -329,7 +329,7 @@
  },
  "cn|.hack//SIGN (and friends)": {
   "desc": "",
-  "t": 1798893247.596881
+  "t": 1798923122.180958
  },
  "cn|2 Stupid Dogs/Super Secret Secret Squirrel": {
   "desc": "“Two Stupid Dogs” follows the lives of two dogs: the overly excited Little Dog (the dachshund) and easy-paced Big Dog (the sheepdog). These crazy canines don't know how to fit in the world, and they definitely don't have any know-how. They often find themselves in commonplace situations (going to the drive-in, walking through the mall, working on the farm), some not so common situations (stuck on a space shuttle, a contestant on a game show, getting mistaken for the prime minister) and even in some familiar situations (little red riding hood, Noah's ark, and Hanzel and Gretel). But no matter the situation, their stupidity usually leads them to calamitous results.",
@@ -685,7 +685,7 @@
  },
  "cn|Dragon Ball Z: Ocean Dub": {
   "desc": "",
-  "t": 1798893218.8894506
+  "t": 1798923096.7444978
  },
  "cn|Dragonball": {
   "desc": "Dragonball Gohanverse is a web-animated series based on the Dragon Ball franchise, created by Daitomodachi. It revolves around Emo Gohan, a depressed, foul-mouthed and hard-drinking version of Gohan from Universe 7DT.",
@@ -1353,7 +1353,7 @@
  },
  "cn|Scary Godmother": {
   "desc": "",
-  "t": 1798893234.0121114
+  "t": 1798923110.144354
  },
  "cn|Scooby-Doo and Scrappy-Doo": {
   "desc": "The adventures of the mystery solving dog and his nephew.",
@@ -1585,7 +1585,7 @@
  },
  "cn|The Grim & Evil Show": {
   "desc": "",
-  "t": 1798893246.75838
+  "t": 1798923121.536073
  },
  "cn|The Grim Adventures of Billy and Mandy": {
   "desc": "The exploits of the Grim Reaper, who has been forced into being the best friend of two children. A spin-off of the show Grim & Evil.",
@@ -1929,6 +1929,11 @@
   "show": "Ghostbusters II (1989)",
   "t": 1798667145.1104243
  },
+ "movie|Ghostbusters: Afterlife": {
+  "desc": "When a single mom and her two kids arrive in a small town, they begin to discover their connection to the original Ghostbusters and the secret legacy their grandfather left behind.",
+  "show": "Ghostbusters: Afterlife (2021)",
+  "t": 1798923044.3431113
+ },
  "movie|Grandma Got Run Over by a Reindeer": {
   "desc": "A youth embarks on a journey to find his missing grandmother and prove that Santa Claus is real.",
   "show": "Grandma Got Run Over by a Reindeer (2000)",
@@ -2058,6 +2063,11 @@
   "desc": "The show was made up of four different cartoon segments, these being: Space Ghost, The Herculoids, Teen Force, and Astro and the Space Mutts.",
   "show": "Space Stars",
   "t": 1793711100.0198646
+ },
+ "movie|Spider-Man: Across the Spider-Verse": {
+  "desc": "Traveling across the multiverse, Miles Morales meets a new team of Spider-People, made up of heroes from different dimensions. But when the heroes clash over how to deal with a new threat, Miles finds himself at a crossroads.",
+  "show": "Spider-Man: Across the Spider-Verse (2023)",
+  "t": 1798923044.436055
  },
  "movie|Spirit Riding Free: Spirit of Christmas": {
   "desc": "Lucky and her friends embark on a Christmas Eve adventure into the city to find the perfect gift, but their return to Miradero for the holiday festivities are ruined when an avalanche derails their plans",
@@ -2342,7 +2352,7 @@
  "series|Dr. Seuss' How the Grinch Stole Christmas!": {
   "desc": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
   "show": "Dr. Seuss' How the Grinch Stole Christmas!",
-  "t": 1798893158.5361676
+  "t": 1798923044.2666268
  },
  "series|Dr. Seuss' The Cat in the Hat": {
   "desc": "The Cat in the Hat is back -- and this time, he's teaching Sally and her brother, Nick, some awfully nifty things to think about!",
@@ -2597,7 +2607,7 @@
  "series|Powerpuff Girls Z": {
   "desc": "Three ordinary girls gain superpowers and protect their home city from a variety of villains.",
   "show": "Powerpuff Girls Z",
-  "t": 1793711100.0925436
+  "t": 1798923042.2170446
  },
  "series|Puppy in My Pocket: Adventures in Pocketville": {
   "desc": "Flo and Magic go to Pocketville and have many adventures. They help puppies, that are destined for certain children, come to the real world.",
